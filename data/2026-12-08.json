@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-08",
+  "tradingDay": true,
+  "title": "Podsumowanie dzisiejszej sesji",
+  "titleSource": null,
+  "politicaUS": [],
+  "politicaPolska": [],
+  "politicaEurope": [],
+  "economyUS": [],
+  "economyEU": [],
+  "economyIntl": [],
+  "indices": [],
+  "myStocks": {
+    "NVDA": {
+      "change": "-5.72%",
+      "price": "$130.87"
+    },
+    "ASML": {
+      "change": "+0.77%",
+      "price": "$1,333.57"
+    },
+    "AMD": {
+      "change": "-4.98%",
+      "price": "$428.69"
+    },
+    "OSCR": {
+      "change": "-4.48%",
+      "price": "$24.54"
+    },
+    "AMZN": {
+      "change": "+0.29%",
+      "price": "$255.26"
+    },
+    "ELF": {
+      "change": "-3.14%",
+      "price": "$119.77"
+    },
+    "NOW": {
+      "change": "-1.15%",
+      "price": "$83.49"
+    },
+    "GOOG": {
+      "change": "+0.79%",
+      "price": "$283.98"
+    },
+    "TTWO": {
+      "change": "-0.15%",
+      "price": "$232.03"
+    },
+    "BTC": {
+      "change": "-1.55%",
+      "price": "$47,457.90"
+    },
+    "XRP": {
+      "change": "-0.72%",
+      "price": "$0.79"
+    },
+    "META": {
+      "change": "+3.98%",
+      "price": "$650.60"
+    },
+    "SOFI": {
+      "change": "-1.93%",
+      "price": "$12.69"
+    }
+  },
+  "worldStocks": {
+    "TSM": {
+      "change": "-4.91%",
+      "price": "$340.80"
+    },
+    "NVO": {
+      "change": "-0.78%",
+      "price": "$40.91"
+    },
+    "TM": {
+      "change": "-0.19%",
+      "price": "$216.81"
+    },
+    "SAP": {
+      "change": "+0.45%",
+      "price": "$205.39"
+    },
+    "BABA": {
+      "change": "+1.24%",
+      "price": "$86.44"
+    },
+    "AZN": {
+      "change": "+0.09%",
+      "price": "$189.30"
+    },
+    "AAPL": {
+      "change": "+1.04%",
+      "price": "$349.46"
+    },
+    "MSFT": {
+      "change": "+1.90%",
+      "price": "$458.57"
+    },
+    "TSLA": {
+      "change": "-10.36%",
+      "price": "$368.12"
+    },
+    "AVGO": {
+      "change": "-2.19%",
+      "price": "$310.22"
+    },
+    "LLY": {
+      "change": "+0.31%",
+      "price": "$1,428.54"
+    },
+    "JPM": {
+      "change": "-0.97%",
+      "price": "$314.78"
+    },
+    "WMT": {
+      "change": "-0.82%",
+      "price": "$125.72"
+    },
+    "PLTR": {
+      "change": "-0.20%",
+      "price": "$177.56"
+    },
+    "NFLX": {
+      "change": "+1.72%",
+      "price": "$58.98"
+    },
+    "ORCL": {
+      "change": "-2.79%",
+      "price": "$94.80"
+    },
+    "COST": {
+      "change": "-0.75%",
+      "price": "$1,096.73"
+    }
+  },
+  "marketNews": []
+}
