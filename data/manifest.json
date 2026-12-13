@@ -347,7 +347,10 @@
     },
     "2026-12-12": {
       "tradingDay": false
+    },
+    "2026-12-13": {
+      "tradingDay": false
     }
   },
-  "lastUpdated": "2026-12-12T23:39:18.702948Z"
+  "lastUpdated": "2026-12-13T09:30:52.602882Z"
 }
