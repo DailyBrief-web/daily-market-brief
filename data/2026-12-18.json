@@ -10,7 +10,20 @@
   "economyUS": [],
   "economyEU": [],
   "economyIntl": [],
-  "indices": [],
+  "indices": [
+    {
+      "name": "S&P 500",
+      "value": "ETF SPY",
+      "change": "+3.30%",
+      "type": "up"
+    },
+    {
+      "name": "NASDAQ",
+      "value": "ETF QQQ",
+      "change": "+4.45%",
+      "type": "up"
+    }
+  ],
   "myStocks": {
     "NVDA": {
       "change": "+11.75%",
