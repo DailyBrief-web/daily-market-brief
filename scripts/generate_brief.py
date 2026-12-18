@@ -107,6 +107,7 @@ def build_brief_for_today() -> dict:
         )
     if already_complete:
         print("Dzisiejszy brief jest juz kompletny - nic do zrobienia.")
+        existing["complete"] = True
         return existing
 
     # POLITYKA I GOSPODARKA - pobieramy ZAWSZE, niezaleznie od tego czy dzis
@@ -172,7 +173,15 @@ def build_brief_for_today() -> dict:
 
     title, title_source = pick_title(news, is_trading_day)
 
+    # "complete" = sa realne newsy (polityka USA + Polska), a w dni sesyjne
+    # takze wiadomosci rynkowe. Frontend nie pokazuje niekompletnego dnia
+    # jako "dzisiejszego" briefu, a kolejny cron ponawia probe.
+    complete = not is_empty(news.get("politicaUS")) and not is_empty(news.get("politicaPolska"))
+    if is_trading_day:
+        complete = complete and not is_empty(news.get("marketNews"))
+
     return {
+        "complete": complete,
         "date": today_str,
         "tradingDay": is_trading_day,
         "title": title,
@@ -190,14 +199,14 @@ def build_brief_for_today() -> dict:
     }
 
 
-def update_manifest(new_date: str, trading_day: bool):
+def update_manifest(new_date: str, trading_day: bool, complete: bool = True):
     os.makedirs(DATA_DIR, exist_ok=True)
     manifest_path = os.path.join(DATA_DIR, "manifest.json")
     manifest = {"dates": {}}
     if os.path.exists(manifest_path):
         with open(manifest_path, "r", encoding="utf-8") as f:
             manifest = json.load(f)
-    manifest["dates"][new_date] = {"tradingDay": trading_day}
+    manifest["dates"][new_date] = {"tradingDay": trading_day, "complete": complete}
     manifest["lastUpdated"] = datetime.utcnow().isoformat() + "Z"
     with open(manifest_path, "w", encoding="utf-8") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=2)
@@ -209,7 +218,7 @@ def main():
     out_path = os.path.join(DATA_DIR, f"{brief['date']}.json")
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(brief, f, ensure_ascii=False, indent=2)
-    update_manifest(brief["date"], brief["tradingDay"])
+    update_manifest(brief["date"], brief["tradingDay"], brief.get("complete", True))
     print(f"Zapisano {out_path}")
 
 

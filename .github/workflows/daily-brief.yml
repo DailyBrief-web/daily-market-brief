@@ -11,6 +11,13 @@ on:
     # uruchomienie zawiodlo z powodu jego wyczerpania.
     - cron: '0 22 * * *'   # 22:00 UTC - glowne, po zamknieciu sesji US
     - cron: '0 8 * * *'    # 08:00 UTC - zapasowe, po resecie limitu Gemini
+    # GitHub potrafi opoznic lub pominac zaplanowane uruchomienia nawet o kilka
+    # godzin, wiec dokladamy kolejne proby. Gdy brief jest juz kompletny,
+    # skrypt nic nie pobiera (nie zuzywa limitu Gemini) i nie tworzy commita.
+    - cron: '30 23 * * *'  # 23:30 UTC
+    - cron: '0 4 * * *'    # 04:00 UTC
+    - cron: '0 11 * * *'   # 11:00 UTC
+    - cron: '0 15 * * *'   # 15:00 UTC
   workflow_dispatch: {}   # pozwala odpalic recznie z zakladki Actions
 
 permissions:

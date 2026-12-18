@@ -1,370 +1,492 @@
 {
   "dates": {
     "2026-08-17": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-08-18": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-08-19": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-08-20": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-08-21": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-08-22": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": false
     },
     "2026-08-24": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-08-25": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-08-26": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-08-28": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-08-29": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-08-30": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-08-31": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-09-01": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-09-02": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-09-03": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-09-04": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-09-05": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-09-06": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-09-07": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-09-08": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-09-09": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-09-10": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-09-11": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-09-12": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-09-13": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-09-14": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-09-15": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-09-16": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-09-17": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-09-18": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-09-19": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-09-20": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-09-21": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-09-22": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-09-23": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": false
     },
     "2026-09-24": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": false
     },
     "2026-09-25": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-09-26": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-09-27": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-09-28": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": false
     },
     "2026-09-29": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": false
     },
     "2026-09-30": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-10-01": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": false
     },
     "2026-10-02": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-10-03": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-10-04": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-10-05": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": false
     },
     "2026-10-06": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": false
     },
     "2026-10-07": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": false
     },
     "2026-10-08": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-10-09": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": false
     },
     "2026-10-10": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-10-11": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-10-12": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-10-13": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": false
     },
     "2026-10-14": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": false
     },
     "2026-10-15": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": false
     },
     "2026-10-16": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-10-17": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-10-18": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-10-19": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-10-20": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-10-21": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": false
     },
     "2026-10-22": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-10-23": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-10-24": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-10-25": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-10-26": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-10-27": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-10-28": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-10-29": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-10-30": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-10-31": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": false
     },
     "2026-11-01": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-11-02": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-11-03": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-11-04": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-11-05": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-11-06": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-11-07": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-11-08": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-11-09": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-11-10": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-11-11": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-11-12": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-11-13": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-11-14": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-11-15": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-11-16": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-11-17": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": false
     },
     "2026-11-18": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": false
     },
     "2026-11-19": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": false
     },
     "2026-11-20": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-11-21": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-11-22": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-11-23": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-11-24": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-11-25": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-11-26": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": false
     },
     "2026-11-27": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-11-28": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-11-29": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-11-30": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-12-01": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": false
     },
     "2026-12-02": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-12-03": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-12-04": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-12-05": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-12-06": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-12-07": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-12-08": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-12-09": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-12-10": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": false
     },
     "2026-12-11": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": false
     },
     "2026-12-12": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-12-13": {
-      "tradingDay": false
+      "tradingDay": false,
+      "complete": true
     },
     "2026-12-14": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": false
     },
     "2026-12-15": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-12-16": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-12-17": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": true
     },
     "2026-12-18": {
-      "tradingDay": true
+      "tradingDay": true,
+      "complete": false
     }
   },
   "lastUpdated": "2026-12-18T01:23:43.140762Z"

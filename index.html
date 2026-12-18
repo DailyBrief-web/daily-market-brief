@@ -846,7 +846,8 @@
 
         // ============ KALENDARZ ============
         const now = new Date();
-        const TODAY_KEY = now.toISOString().split('T')[0];
+        // Data w strefie Europe/Warsaw (toISOString dawalo date UTC - miedzy 00:00 a 01:00 w Polsce wskazywalo wczoraj)
+        const TODAY_KEY = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Warsaw' }).format(now);
         let calYear = now.getFullYear();
         let calMonth = now.getMonth(); // 0-indexed
         let selectedDate = TODAY_KEY;
@@ -922,6 +923,15 @@
         });
 
         // ============ START ============
+        function showPendingNotice(todayKey, shownKey) {
+            const el = document.createElement('div');
+            el.id = 'pendingNotice';
+            el.style.cssText = 'margin:12px 16px;padding:10px 14px;border-radius:10px;background:rgba(255,193,7,.15);border:1px solid rgba(255,193,7,.5);font-size:14px;line-height:1.4;';
+            el.textContent = 'Brief na ' + fmtDate(todayKey).split(' • ')[0] + ' jest jeszcze w przygotowaniu — pokazuję ostatni kompletny dzień (' + shownKey + ').';
+            const host = document.getElementById('headerDate');
+            host.parentNode.insertBefore(el, host);
+        }
+
         async function init() {
             try {
                 await loadManifest();
@@ -933,9 +943,15 @@
 
             // Jeśli dzisiejsza data nie ma jeszcze zapisanego briefu (np. jeszcze się nie wygenerował),
             // pokaż najnowszy dostępny dzień.
-            if (!MANIFEST.dates[TODAY_KEY]) {
-                const availableDates = Object.keys(MANIFEST.dates).sort().reverse();
+            const todayEntry = MANIFEST.dates[TODAY_KEY];
+            if (!todayEntry || todayEntry.complete === false) {
+                // Brak briefu na dzis albo jest niekompletny (np. Gemini nie odpowiedzialo) -
+                // pokaz ostatni KOMPLETNY dzien i poinformuj o tym.
+                const availableDates = Object.keys(MANIFEST.dates)
+                    .filter(k => k !== TODAY_KEY && MANIFEST.dates[k].complete !== false)
+                    .sort().reverse();
                 selectedDate = availableDates[0] || TODAY_KEY;
+                if (availableDates[0]) showPendingNotice(TODAY_KEY, availableDates[0]);
                 const [y, m] = selectedDate.split('-').map(Number);
                 if (!isNaN(y)) { calYear = y; calMonth = m - 1; }
             }
