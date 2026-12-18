@@ -131,7 +131,7 @@ def collect_raw_headlines() -> dict:
     return collected
 
 
-def summarize_with_gemini(headlines_by_category: dict, api_key: str, tries: int = 4) -> dict:
+def summarize_with_gemini(headlines_by_category: dict, api_key: str, tries: int = 6) -> dict:
     """
     Wysyla zebrane naglowki do Gemini i prosi o gotowe, wyselekcjonowane
     wiadomosci po polsku w strukturze zgodnej ze strona.
@@ -274,7 +274,8 @@ Zwroc WYLACZNIE poprawny JSON w formacie:
             return json.loads(text)
         except Exception as err:
             last_error = err
-            time.sleep(5 + attempt * 10)  # 5s, 15s, 25s, 35s - coraz dluzsza przerwa
+            # 503/429 zwykle mijaja po minucie-dwóch: 10s, 30s, 60s, 90s, 120s
+            time.sleep([10, 30, 60, 90, 120][min(attempt, 4)])
 
     raise RuntimeError(f"Gemini nie odpowiedział po {tries} probach: {last_error}")
 

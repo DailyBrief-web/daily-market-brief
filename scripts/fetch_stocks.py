@@ -170,34 +170,69 @@ Zwroc WYLACZNIE czysty JSON (bez markdown, bez ```), w formacie:
     return data
 
 
+# Symbole indeksow na Stooq (darmowe CSV bez klucza) oraz zapasowe ETF-y z Finnhub
+# (SPY/QQQ sledza S&P 500/NASDAQ-100 - zmiana % jest niemal identyczna, ale
+# wartosc w punktach jest inna, wiec dla ETF-ow pokazujemy tylko procent).
+STOOQ_INDEX = {"S&P 500": "^spx", "NASDAQ": "^ndq", "WIG20": "wig20"}
+FINNHUB_INDEX_PROXY = {"S&P 500": "SPY", "NASDAQ": "QQQ"}
+
+
+def _stooq_index(symbol: str):
+    """Ostatnie dwa zamkniecia ze Stooq -> (wartosc, zmiana %) albo None."""
+    import csv, io
+    url = f"https://stooq.com/q/d/l/?s={symbol}&i=d"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            rows = list(csv.DictReader(io.StringIO(resp.read().decode("utf-8", "replace"))))
+        rows = [r for r in rows if r.get("Close") not in (None, "", "null")]
+        if len(rows) < 2:
+            return None
+        last, prev = float(rows[-1]["Close"]), float(rows[-2]["Close"])
+        return last, (last / prev - 1) * 100
+    except Exception as err:
+        print(f"INFO (Stooq {symbol}): {err}")
+        return None
+
+
+def _index_entry(name: str, value, pct: float) -> dict:
+    sign = "+" if pct >= 0 else ""
+    return {
+        "name": name,
+        "value": value,
+        "change": f"{sign}{pct:.2f}%",
+        "type": "up" if pct >= 0 else "down",
+    }
+
+
 def fetch_indices() -> list[dict]:
-    """Indeksy pobieramy bezposrednio przez Gemini z wlaczonym wyszukiwaniem -
-    Finnhub na darmowym planie i tak zwykle nie ma indeksow, wiec pomijamy ten
-    krok i pytamy od razu, zeby nie tracic czasu na próbę, która i tak
-    najczesciej zawiedzie."""
-    gemini_key = os.environ.get("GEMINI_API_KEY")
-    if not gemini_key:
-        raise RuntimeError("Brak GEMINI_API_KEY w zmiennych srodowiskowych")
-
-    names = list(INDEX_SYMBOLS.keys())
-    all_data = _ask_gemini_for_all_indices(names, gemini_key)
-
-    out = []
-    for name in names:
-        entry = all_data.get(name)
-        if not entry or entry.get("value") is None:
-            print(f"INFO (indeks '{name}'): Gemini nie znalazlo wiarygodnych danych.")
+    """Indeksy BEZ Gemini (jego limit zuzywaja newsy): 1) Stooq, 2) ETF z Finnhub,
+    3) dopiero na koncu Gemini z wyszukiwaniem - tylko dla brakujacych indeksow."""
+    out, missing = {}, []
+    finnhub_key = os.environ.get("FINNHUB_API_KEY")
+    for name in INDEX_SYMBOLS:
+        res = _stooq_index(STOOQ_INDEX[name])
+        if res:
+            out[name] = _index_entry(name, f"{res[0]:,.2f}", res[1])
             continue
-        current = entry["value"]
-        pct = entry.get("change_pct") or 0
-        sign = "+" if pct >= 0 else ""
-        out.append({
-            "name": name,
-            "value": f"{current:,.2f}",
-            "change": f"{sign}{pct:.2f}%",
-            "type": "up" if pct >= 0 else "down",
-        })
-    return out
+        proxy = FINNHUB_INDEX_PROXY.get(name)
+        if proxy and finnhub_key:
+            q = _fetch_quote(proxy, finnhub_key)
+            if q:
+                out[name] = _index_entry(name, f"ETF {proxy}", q.get("dp", 0) or 0)
+                continue
+        missing.append(name)
+
+    gemini_key = os.environ.get("GEMINI_API_KEY")
+    if missing and gemini_key:
+        data = _ask_gemini_for_all_indices(missing, gemini_key)
+        for name in missing:
+            entry = data.get(name)
+            if entry and entry.get("value") is not None:
+                out[name] = _index_entry(name, f"{entry['value']:,.2f}", entry.get("change_pct") or 0)
+            else:
+                print(f"INFO (indeks '{name}'): brak wiarygodnych danych.")
+    return [out[n] for n in INDEX_SYMBOLS if n in out]
 
 
 if __name__ == "__main__":
