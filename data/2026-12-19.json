@@ -1,15 +1,33 @@
 {
-  "complete": false,
+  "complete": true,
   "date": "2026-12-19",
   "tradingDay": false,
-  "title": "Gieldy zamkniete — brak dzisiejszej sesji",
-  "titleSource": null,
-  "politicaUS": [],
-  "politicaPolska": [],
-  "politicaEurope": [],
-  "economyUS": [],
-  "economyEU": [],
-  "economyIntl": [],
+  "title": "Polski Sejm podjął ostateczną decyzję w sprawie ustawy budżetowej na 2027 rok, przegłosowując senackie poprawki i obniżając budżet Kancelarii Prezydenta Karola Nawrockiego o niemal 27 milionów złotych. Premier Donald Tusk ocenił te przesunięcia finansowe jako odpowiedź na wcześniejsze weta prezydenta, podczas gdy Instytut Pamięci Narodowej uniknął planowanych cięć.",
+  "titleSource": "🏛️ Polityka — Polska",
+  "politicaUS": [
+    "Amerykański Kongres przegłosował odrzucenie weta prezydenta Donalda Trumpa wobec ustawy nakazującej publikację akt związanych ze sprawą Jeffreya Epsteina. Zarówno Izba Reprezentantów, jak i Senat uzyskały wymaganą większość dwóch trzecich głosów, co sprawiło, że projekt stał się obowiązującym prawem wbrew woli Białego Domu. Jest to znacząca porażka polityczna prezydenta, przeciwko któremu wystąpiła część jego własnej Partii Republikańskiej. Ustawa ma na celu odtajnienie i ujawnienie dokumentów procesowych oraz śledczych dotyczących przestępstw seksualnych i sieci powiązań Epsteina.",
+    "Amerykański Senat oraz Izba Reprezentantów uchwaliły nową, pięcioletnią ustawę rolną (Farm Bill), która m.in. odracza o dwa lata planowane cięcia w federalnym programie pomocy żywnościowej SNAP. Nowe przepisy zapewniają stabilizację finansową dla amerykańskiego sektora rolniczego i kończą wielomiesięczne opóźnienia w legislacji rolniczej. Mimo sprzeciwu części republikańskich polityków z Florydy, w tym Ashley Moody i Ricka Scotta, ustawa trafiła bezpośrednio na biurko prezydenta do podpisu."
+  ],
+  "politicaPolska": [
+    "Polski Sejm podjął ostateczną decyzję w sprawie ustawy budżetowej na 2027 rok, przegłosowując senackie poprawki i obniżając budżet Kancelarii Prezydenta Karola Nawrockiego o niemal 27 milionów złotych. Premier Donald Tusk ocenił te przesunięcia finansowe jako odpowiedź na wcześniejsze weta prezydenta, podczas gdy Instytut Pamięci Narodowej uniknął planowanych cięć. Eksperci oraz politycy opozycji krytykują te działania jako odwet polityczny, wskazując, że obcięte kwoty nie stanowią znaczącej pozycji w skali całego budżetu państwa.",
+    "Sejm uchwalił niemal jednogłośnie nową ustawę mającą na celu ograniczenie dzieciom i młodzieży dostępu do treści pornograficznych w internecie. Nowe regulacje nakładają na dostawców serwisów dla dorosłych obowiązek wprowadzenia skutecznych technicznych mechanizmów weryfikacji wieku użytkowników. Żaden z posłów obecnych na sali plenarnej nie zagłosował przeciwko projektowi, co potwierdza pełny konsensus polityczny w sprawie ochrony nieletnich w sieci."
+  ],
+  "politicaEurope": [
+    "Unia Europejska oficjalnie otworzyła z Ukrainą i Mołdawią negocjacje w zakresie ostatnich rozdziałów akcesyjnych, co stanowi przełomowy krok na drodze obu państw do członkostwa we wspólnocie. Władze w Kijowie z zadowoleniem przyjęły decyzję Brukseli i zadeklarowały chęć sprawnego zakończenia rozmów technicznych. Krok ten potwierdza zaangażowanie Unii Europejskiej we wspieranie wschodnich partnerów oraz integrację regionu w obliczu wyzwań geopolitycznych.",
+    "Unia Europejska nałożyła na platformę TikTok karę w wysokości 2 miliardów dolarów oraz zobowiązała spółkę ByteDance do przeprojektowania aplikacji pod kątem wyeliminowania mechanizmu nieskończonego przewijania (infinite scroll). Przełomowa decyzja europejskich regulatorów ma na celu ograniczenie cyfrowego uzależnienia wśród nieletnich użytkowników. Decyzja ta wpisuje się w szersze działania Unii Europejskiej egzekwujące przestrzeganie aktu o usługach cyfrowych (DSA)."
+  ],
+  "economyUS": [
+    "Przedstawiciele Rezerwy Federalnej, w tym John Williams oraz Robert Kaplan z Goldman Sachs, ostrzegają przed uporczywą inflacją popytową oraz ryzykiem inflacyjnym wynikającym z masowych inwestycji w sztuczną inteligencję (AI). Z kolei Biuro Budżetowe Kongresu (CBO) podniosło prognozy wzrostu gospodarczego i inflacji, przewidując, że Fed podniesie stopy procentowe do poziomu 4,5% w drugim kwartale 2027 roku. Analitycy rynkowi, w tym Torsten Sløk z Apollo, krytykują Rezerwę Federalną za zbytnie skupianie się na historycznych danych zamiast na prognozach wyprzedzających.",
+    "Amerykański Departament Handlu uruchomił nową inicjatywę ukierunkowaną na pomiar podziału korzyści ze wzrostu gospodarczego wśród poszczególnych grup społecznych. Choć ogólny wzrost PKB USA pozostaje stabilny, utrzymujące się wysokie oprocentowanie kredytów hipotecznych i inflacja wywierają ciągłą presję na budżety domowe Amerykanów. Eksperci zwracają również uwagę na rosnące ryzyka rynkowe związane z polityką taryfową oraz wyzwaniami w finansowaniu kapitałochłonnych projektów przemysłowych."
+  ],
+  "economyEU": [
+    "Europejski Bank Centralny (EBC) podjął decyzję o kolejnej podwyżce głównych stóp procentowych o 25 punktów bazowych w odpowiedzi na przedłużający się szok energetyczny i utrzymującą się presję inflacyjną. Jest to trzecia podwyżka kosztu pieniądza w tym roku, a analitycy wskazują na możliwość kolejnych ruchów w 2027 roku. W reakcji na te jastrzębie sygnały europejskie giełdy odnotowały umiarkowane wzrosty, napędzane głównie przez spółki z sektora finansowego i przemysłowego.",
+    "Unia Europejska podjęła decyzję o przedłużeniu sankcji gospodarczych wobec Rosji o kolejne trzy lata, rozszerzając obostrzenia na banki, sektor kryptowalutowy oraz flotę tankowców. W konsekwencji narastającego nacisku regulacyjnego były kanclerz Niemiec Gerhard Schröder rezygnował ze stanowisk w rosyjskich spółkach energetycznych. Dodatkowo Bruksela ogłosiła całkowity zakaz działalności sektora krypto w Kirgistanie w ramach walki z obchodzeniem sankcji."
+  ],
+  "economyIntl": [
+    "Indie ogłosiły podpisanie trzech kluczowych umów handlowych w ciągu jednego tygodnia, w tym z USA, Unią Europejską i Kanadą, co ma napędzić eksport o wartości 150 miliardów dolarów i stworzyć ponad 4 miliony nowych miejsc pracy. Rząd w Nowym Delhi koncentruje się na budowie krajowej infrastruktury przemysłowej, łańcuchów dostaw oraz podnoszeniu kwalifikacji pracowników. Ten szeroko zakrojony program ma ugruntować pozycję Indii jako jednego z głównych motorów napędowych globalnego handlu.",
+    "Władze w Pekinie wystosowały oficjalny protest przeciwko podpisaniu paktu handlowego między Japonią a Tajwanem, co wywołało narastający spór dyplomatyczny na linii Tokio-Pekin. Chiny ostrzegają, że zacieśnianie relacji gospodarczych z Tajpej narusza zasadę jednych Chin i zagraża stabilności regionalnej. Tymczasem Japonia zmaga się z wyzwaniami gospodarczymi oraz podnosi stopy procentowe do najwyższego poziomu od 31 lat."
+  ],
   "indices": [],
   "myStocks": {},
   "worldStocks": {},
