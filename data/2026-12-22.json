@@ -1,0 +1,152 @@
+{
+  "complete": false,
+  "date": "2026-12-22",
+  "tradingDay": true,
+  "title": "Podsumowanie dzisiejszej sesji",
+  "titleSource": null,
+  "politicaUS": [],
+  "politicaPolska": [],
+  "politicaEurope": [],
+  "economyUS": [],
+  "economyEU": [],
+  "economyIntl": [],
+  "indices": [
+    {
+      "name": "S&P 500",
+      "value": "ETF SPY",
+      "change": "+0.56%",
+      "type": "up"
+    },
+    {
+      "name": "NASDAQ",
+      "value": "ETF QQQ",
+      "change": "+0.01%",
+      "type": "up"
+    }
+  ],
+  "myStocks": {
+    "NVDA": {
+      "change": "+0.16%",
+      "price": "$141.44"
+    },
+    "ASML": {
+      "change": "-1.80%",
+      "price": "$1,408.56"
+    },
+    "AMD": {
+      "change": "-1.54%",
+      "price": "$504.94"
+    },
+    "OSCR": {
+      "change": "+4.78%",
+      "price": "$26.29"
+    },
+    "AMZN": {
+      "change": "+1.98%",
+      "price": "$269.62"
+    },
+    "ELF": {
+      "change": "-9.40%",
+      "price": "$101.29"
+    },
+    "NOW": {
+      "change": "-1.13%",
+      "price": "$78.59"
+    },
+    "GOOG": {
+      "change": "+2.61%",
+      "price": "$285.87"
+    },
+    "TTWO": {
+      "change": "-0.02%",
+      "price": "$209.97"
+    },
+    "BTC": {
+      "change": "-0.36%",
+      "price": "$45,607.55"
+    },
+    "XRP": {
+      "change": "-1.63%",
+      "price": "$0.76"
+    },
+    "META": {
+      "change": "+1.41%",
+      "price": "$722.49"
+    },
+    "SOFI": {
+      "change": "-0.53%",
+      "price": "$13.06"
+    }
+  },
+  "worldStocks": {
+    "TSM": {
+      "change": "+0.84%",
+      "price": "$358.04"
+    },
+    "NVO": {
+      "change": "-0.91%",
+      "price": "$38.14"
+    },
+    "TM": {
+      "change": "+5.48%",
+      "price": "$217.56"
+    },
+    "SAP": {
+      "change": "+0.67%",
+      "price": "$201.15"
+    },
+    "BABA": {
+      "change": "+1.29%",
+      "price": "$84.72"
+    },
+    "AZN": {
+      "change": "+0.32%",
+      "price": "$173.85"
+    },
+    "AAPL": {
+      "change": "+1.26%",
+      "price": "$342.01"
+    },
+    "MSFT": {
+      "change": "+1.46%",
+      "price": "$458.76"
+    },
+    "TSLA": {
+      "change": "-0.46%",
+      "price": "$391.54"
+    },
+    "AVGO": {
+      "change": "+2.23%",
+      "price": "$399.79"
+    },
+    "LLY": {
+      "change": "-0.04%",
+      "price": "$1,314.47"
+    },
+    "JPM": {
+      "change": "+0.56%",
+      "price": "$305.93"
+    },
+    "WMT": {
+      "change": "-0.10%",
+      "price": "$121.66"
+    },
+    "PLTR": {
+      "change": "+1.36%",
+      "price": "$207.04"
+    },
+    "NFLX": {
+      "change": "+2.50%",
+      "price": "$63.07"
+    },
+    "ORCL": {
+      "change": "+0.43%",
+      "price": "$120.98"
+    },
+    "COST": {
+      "change": "-1.00%",
+      "price": "$1,030.56"
+    }
+  },
+  "marketNews": []
+}
