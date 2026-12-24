@@ -7,12 +7,13 @@
 Wymaga zmiennej srodowiskowej GEMINI_API_KEY (darmowy klucz z aistudio.google.com).
 """
 import json
-import os
-import time
+import re
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
+
+from gemini import ask_json
 
 def _google_news_rss(query: str, lang: str = "pl", country: str = "PL") -> str:
     """Buduje URL do wyszukiwarki Google News RSS - darmowe, stabilne, bez klucza API.
@@ -65,11 +66,6 @@ RSS_FEEDS = {
         _google_news_rss("stock market earnings Wall Street", "en", "US"),
     ],
 }
-
-GEMINI_URL = (
-    "https://generativelanguage.googleapis.com/v1beta/models/"
-    "gemini-3.6-flash:generateContent?key={api_key}"
-)
 
 
 def _fetch_rss(url: str, limit: int = 10, max_age_hours: int = 30) -> list[str]:
@@ -131,7 +127,7 @@ def collect_raw_headlines() -> dict:
     return collected
 
 
-def summarize_with_gemini(headlines_by_category: dict, api_key: str, tries: int = 6) -> dict:
+def summarize_with_gemini(headlines_by_category: dict) -> dict:
     """
     Wysyla zebrane naglowki do Gemini i prosi o gotowe, wyselekcjonowane
     wiadomosci po polsku w strukturze zgodnej ze strona.
@@ -242,50 +238,47 @@ Wymagania:
 Zrodlowe naglowki:
 {json.dumps(headlines_by_category, ensure_ascii=False, indent=2)}
 
+FORMAT TYTULOW (obowiazkowe):
+- "slogan": tytul calego dnia. JEDNO zdanie, jeden slogan, najwyzej 8 slow i 60 znakow,
+  o najwazniejszym wydarzeniu dnia. Bez kropki, bez cudzyslowow, bez objasniania czym jest firma.
+  Dobrze: "Nvidia odbija, Dow znow powyzej 50 000". Zle: "Palo Alto Networks, amerykanskie
+  przedsiebiorstwo specjalizujace sie w dostarczaniu rozwiazan, opublikowalo wyniki".
+- Kazda wiadomosc to obiekt z "title" (jedno krotkie zdanie, do 9 slow, bez kropki) i "text" (pelna tresc).
+  "text" nie powtarza tytulu doslownie.
+
 Zwroc WYLACZNIE poprawny JSON w formacie:
 {{
-  "politicaUS": ["..."],
-  "politicaPolska": ["..."],
-  "politicaEurope": ["..."],
-  "economyUS": ["..."],
-  "economyEU": ["..."],
-  "economyIntl": ["..."],
-  "marketNews": ["...", "...", "...", "...", "..."]
+  "slogan": "...",
+  "politicaUS": [{{"title": "...", "text": "..."}}],
+  "politicaPolska": [...],
+  "politicaEurope": [...],
+  "economyUS": [...],
+  "economyEU": [...],
+  "economyIntl": [...],
+  "marketNews": [... dokladnie 5 ...]
 }}
 """
-    body = json.dumps({
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": 0.4, "responseMimeType": "application/json"},
-    }).encode("utf-8")
+    return ask_json(prompt)
 
-    req = urllib.request.Request(
-        GEMINI_URL.format(api_key=api_key),
-        data=body,
-        headers={"Content-Type": "application/json"},
-        method="POST",
-    )
 
-    last_error = None
-    for attempt in range(tries):
-        try:
-            with urllib.request.urlopen(req, timeout=75) as resp:
-                result = json.loads(resp.read().decode("utf-8"))
-            text = result["candidates"][0]["content"]["parts"][0]["text"]
-            return json.loads(text)
-        except Exception as err:
-            last_error = err
-            # 503/429 zwykle mijaja po minucie-dwóch: 10s, 30s, 60s, 90s, 120s
-            time.sleep([10, 30, 60, 90, 120][min(attempt, 4)])
-
-    raise RuntimeError(f"Gemini nie odpowiedział po {tries} probach: {last_error}")
+def short_title(text: str, limit: int = 64) -> str:
+    """Awaryjny tytul, gdy model go nie poda: poczatek pierwszego zdania, bez uciecia slowa."""
+    title = re.split(r"(?<=[.!?])\s", text.strip())[0].rstrip(".")
+    if len(title) <= limit:
+        return title
+    clause = title.split(",")[0]
+    if 20 <= len(clause) <= limit:
+        return clause
+    return title[:limit].rsplit(" ", 1)[0].rstrip(",;:") + "…"
 
 
 def build_news_sections() -> dict:
-    api_key = os.environ.get("GEMINI_API_KEY")
-    if not api_key:
-        raise RuntimeError("Brak GEMINI_API_KEY w zmiennych srodowiskowych")
-    headlines = collect_raw_headlines()
-    return summarize_with_gemini(headlines, api_key)
+    news = summarize_with_gemini(collect_raw_headlines())
+    for category in RSS_FEEDS:
+        items = [{"text": i} if isinstance(i, str) else i for i in news.get(category) or []]
+        news[category] = [{"title": (i.get("title") or short_title(i["text"])).rstrip("."), "text": i["text"]}
+                          for i in items if i.get("text")]
+    return news
 
 
 if __name__ == "__main__":

@@ -2,43 +2,90 @@
   "complete": true,
   "date": "2026-12-24",
   "tradingDay": true,
-  "title": "Palo Alto Networks, amerykańskie przedsiębiorstwo specjalizujące się w dostarczaniu rozwiązań z zakresu cyberbezpieczeństwa i oprogramowania ochronnego, opublikowało najnowsze wyniki finansowe. Raport kwartalny spółki wywołał duże zainteresowanie inwestorów giełdowych ze względu na wzrost przychodów w kluczowych segmentach chmurowych.",
-  "titleSource": "💼 Giełda — Wiadomości rynkowe",
+  "title": "Nvidia odbija, a Dow znów powyżej 50 000",
   "politicaUS": [
-    "Izba Reprezentantów jednogłośnie uchwaliła ustawę zaostrzającą kontrolę eksportu zaawansowanych układów scalonych do Chin, co wywołało natychmiastowy sprzeciw Unii Europejskiej oraz Holandii. Prezydent Donald Trump publicznie skrytykował ten projekt legislacyjny, ostrzegając, że nowe przepisy grożą wybuchem pełnoskalowej wojny handlowej z Pekinem oraz spadkami cen akcji na amerykańskiej giełdzie. Mimo poparcia Kongresu dla obostrzeń technologicznych, stanowisko Białego Domu skomplikowało dalszy proces legislacyjny w Senacie. Sojusznicy USA obawiają się negatywnego wpływu amerykańskich regulacji na globalne łańcuchy dostaw półprzewodników. Izba Handlowa ostrzega z kolei przed retorsjami ze strony chińskich władz.",
-    "Fundacja budująca bibliotekę prezydencką Donalda Trumpa ogłosiła zakup budynku głównej siedziby Amerykańskiego Czerwonego Krzyża w Waszyngtonie. Transakcja ta ma na celu pozyskanie przestrzeni pod planowaną rozbudowę infrastruktury Białego Domu oraz stworzenie nowego zaplecza reprezentacyjnego. Sprawa wywołała spore kontrowersje polityczne w Kongresie oraz żądania przedstawicieli Partii Demokratycznej dotyczące ujawnienia szczegółów finansowania projektu. Demokraci domagają się od grupy odpowiedzialnej za zbiórkę funduszy pełnej przejrzystości w zakresie źródeł pochodzenia kapitału. Przedstawiciele Czerwonego Krzyża nie ujawnili jeszcze ostatecznej kwoty sprzedaży nieruchomości."
+    {
+      "title": "Izba Reprezentantów ogranicza eksport czipów do Chin",
+      "text": "Izba Reprezentantów jednogłośnie uchwaliła ustawę zaostrzającą kontrolę eksportu zaawansowanych układów scalonych do Chin, co wywołało natychmiastowy sprzeciw Unii Europejskiej oraz Holandii. Prezydent Donald Trump publicznie skrytykował ten projekt legislacyjny, ostrzegając, że nowe przepisy grożą wybuchem pełnoskalowej wojny handlowej z Pekinem oraz spadkami cen akcji na amerykańskiej giełdzie. Mimo poparcia Kongresu dla obostrzeń technologicznych, stanowisko Białego Domu skomplikowało dalszy proces legislacyjny w Senacie. Sojusznicy USA obawiają się negatywnego wpływu amerykańskich regulacji na globalne łańcuchy dostaw półprzewodników. Izba Handlowa ostrzega z kolei przed retorsjami ze strony chińskich władz."
+    },
+    {
+      "title": "Fundacja Trumpa kupuje siedzibę Czerwonego Krzyża",
+      "text": "Fundacja budująca bibliotekę prezydencką Donalda Trumpa ogłosiła zakup budynku głównej siedziby Amerykańskiego Czerwonego Krzyża w Waszyngtonie. Transakcja ta ma na celu pozyskanie przestrzeni pod planowaną rozbudowę infrastruktury Białego Domu oraz stworzenie nowego zaplecza reprezentacyjnego. Sprawa wywołała spore kontrowersje polityczne w Kongresie oraz żądania przedstawicieli Partii Demokratycznej dotyczące ujawnienia szczegółów finansowania projektu. Demokraci domagają się od grupy odpowiedzialnej za zbiórkę funduszy pełnej przejrzystości w zakresie źródeł pochodzenia kapitału. Przedstawiciele Czerwonego Krzyża nie ujawnili jeszcze ostatecznej kwoty sprzedaży nieruchomości."
+    }
   ],
   "politicaPolska": [
-    "Prezydent Karol Nawrocki oficjalnie podpisał ustawę budżetową na 2027 rok, która zakłada deficyt budżetowy na poziomie 281,2 miliarda złotych. Ogłaszając decyzję, głowa państwa podkreśliła, że krok ten nie oznacza akceptacji polityki finansowej rządu, lecz wynika z braku możliwości skutecznego skierowania ustawy do Trybunału Konstytucyjnego. Prezydent zażądał jednoczesnego przedstawienia przez gabinet Donalda Tuska kompleksowego planu naprawy finansów publicznych. Znaczną część wydatków stanowią nakłady na obronność, które w 2027 roku mają wynieść blisko 200 miliardów złotych na rozbudowę armii i modernizację sprzętową. Decyzja ta kończy wielotygodniowe spekulacje dotyczące ewentualnego weta prezydenckiego lub skierowania budżetu do oceny prawnej.",
-    "W Sądzie Najwyższym nasilają się obawy przed potencjalnym siłowym przejęciem instytucji w związku z planowanymi zmianami legislacyjnymi rządu dotyczącymi weryfikacji sędziów. Sędzia Waldemar Żurek oraz przedstawiciele resortu sprawiedliwości krytykują dotychczasowy stan prawny, podczas gdy druga strona zarzuca władzy wykonawczej obsesję polityczną. W tle sporu ustrojowego Sąd Najwyższy wydaje kluczowe orzeczenia, w tym decyzję pozwalającą na podwyższenie wybranych świadczeń emerytalnych nawet o tysiąc złotych. Sytuacja prawna pozostaje niezwykle napięta, a eksperci wskazują na ryzyko dalszego pogłębienia chaosu w polskim wymiarze sprawiedliwości. Konflikt wpływa również na postrzeganie stabilności prawnej Polski przez inwestorów zagranicznych."
+    {
+      "title": "Nawrocki podpisał budżet na 2027 rok",
+      "text": "Prezydent Karol Nawrocki oficjalnie podpisał ustawę budżetową na 2027 rok, która zakłada deficyt budżetowy na poziomie 281,2 miliarda złotych. Ogłaszając decyzję, głowa państwa podkreśliła, że krok ten nie oznacza akceptacji polityki finansowej rządu, lecz wynika z braku możliwości skutecznego skierowania ustawy do Trybunału Konstytucyjnego. Prezydent zażądał jednoczesnego przedstawienia przez gabinet Donalda Tuska kompleksowego planu naprawy finansów publicznych. Znaczną część wydatków stanowią nakłady na obronność, które w 2027 roku mają wynieść blisko 200 miliardów złotych na rozbudowę armii i modernizację sprzętową. Decyzja ta kończy wielotygodniowe spekulacje dotyczące ewentualnego weta prezydenckiego lub skierowania budżetu do oceny prawnej."
+    },
+    {
+      "title": "Spór o Sąd Najwyższy coraz ostrzejszy",
+      "text": "W Sądzie Najwyższym nasilają się obawy przed potencjalnym siłowym przejęciem instytucji w związku z planowanymi zmianami legislacyjnymi rządu dotyczącymi weryfikacji sędziów. Sędzia Waldemar Żurek oraz przedstawiciele resortu sprawiedliwości krytykują dotychczasowy stan prawny, podczas gdy druga strona zarzuca władzy wykonawczej obsesję polityczną. W tle sporu ustrojowego Sąd Najwyższy wydaje kluczowe orzeczenia, w tym decyzję pozwalającą na podwyższenie wybranych świadczeń emerytalnych nawet o tysiąc złotych. Sytuacja prawna pozostaje niezwykle napięta, a eksperci wskazują na ryzyko dalszego pogłębienia chaosu w polskim wymiarze sprawiedliwości. Konflikt wpływa również na postrzeganie stabilności prawnej Polski przez inwestorów zagranicznych."
+    }
   ],
   "politicaEurope": [
-    "Unia Europejska uzgodniła oficjalną mapę drogową mającą na celu odbudowę i zresetowanie relacji z Izraelem po powołaniu nowego rządu pod przewodnictwem Gadiego Eisenkota. Bruksela zaproponowała przywrócenie wstrzymanych dotąd funduszy unijnych oraz wznowienie ścisłej współpracy w ramach programów badawczych i naukowych. Władze UE rozważają również ponowne przeanalizowanie oraz ewentualne zniesienie części dotychczasowych sankcji dyplomatycznych nakładanych na władze w Jerozolimie. Przełom w relacjach stał się możliwy po ustąpieniu ze stanowiska premiera Benjamina Netanjahu i zmianie układu sił w Knesecie. Decyzja ta oznacza wyraźny zwrot w dotychczasowej polityce zagranicznej Unii wobec Bliskiego Wschodu.",
-    "Komisja Europejska oraz rząd Holandii wyraziły zdecydowany sprzeciw wobec nowych, jednostronnych obostrzeń eksportowych wprowadzanych przez Stany Zjednoczone w sektorze półprzewodników. Europejscy liderzy apelują do Waszyngtonu o poszanowanie zasad uczciwej konkurencji i przestrzegają przed zaburzeniami w globalnym handlu technologicznym. Holandia, będąca kluczowym producentem zaawansowanych maszyn litograficznych do produkcji czipów, obawia się strat dla własnego sektora technologicznego. Unia Europejska podkreśla dążenie do zachowania suwerenności gospodarczej oraz ochrony interesów europejskich przedsiębiorstw. Rozmowy dyplomatyczne między Brukselą a Waszyngtonem w tej sprawie mają być kontynuowane."
+    {
+      "title": "Unia wraca do współpracy z Izraelem",
+      "text": "Unia Europejska uzgodniła oficjalną mapę drogową mającą na celu odbudowę i zresetowanie relacji z Izraelem po powołaniu nowego rządu pod przewodnictwem Gadiego Eisenkota. Bruksela zaproponowała przywrócenie wstrzymanych dotąd funduszy unijnych oraz wznowienie ścisłej współpracy w ramach programów badawczych i naukowych. Władze UE rozważają również ponowne przeanalizowanie oraz ewentualne zniesienie części dotychczasowych sankcji dyplomatycznych nakładanych na władze w Jerozolimie. Przełom w relacjach stał się możliwy po ustąpieniu ze stanowiska premiera Benjamina Netanjahu i zmianie układu sił w Knesecie. Decyzja ta oznacza wyraźny zwrot w dotychczasowej polityce zagranicznej Unii wobec Bliskiego Wschodu."
+    },
+    {
+      "title": "Bruksela i Haga przeciw amerykańskim limitom na czipy",
+      "text": "Komisja Europejska oraz rząd Holandii wyraziły zdecydowany sprzeciw wobec nowych, jednostronnych obostrzeń eksportowych wprowadzanych przez Stany Zjednoczone w sektorze półprzewodników. Europejscy liderzy apelują do Waszyngtonu o poszanowanie zasad uczciwej konkurencji i przestrzegają przed zaburzeniami w globalnym handlu technologicznym. Holandia, będąca kluczowym producentem zaawansowanych maszyn litograficznych do produkcji czipów, obawia się strat dla własnego sektora technologicznego. Unia Europejska podkreśla dążenie do zachowania suwerenności gospodarczej oraz ochrony interesów europejskich przedsiębiorstw. Rozmowy dyplomatyczne między Brukselą a Waszyngtonem w tej sprawie mają być kontynuowane."
+    }
   ],
   "economyUS": [
-    "Wskaźnik inflacji PCE, będący ulubioną miarą Rezerwy Federalnej (Fed), wzrósł w zeszłym miesiącu do poziomu 3,8% w ujęciu rocznym, osiągając najwyższy poziom od trzech lat. Zaskakująco wysokie odczyty cenowe, połączone ze stabilnym wzrostem gospodarczym i silną konsumpcją, znacząco zwiększyły prawdopodobieństwo podwyżki stóp procentowych już podczas styczniowego posiedzenia Fed. Pod przewodnictwem Kevina Warsha bank centralny stanowczo utrzymuje cel inflacyjny na poziomie 2%, nie ulegając naciskom politycznym. Analitycy giełdowi zwracają uwagę, że uporczywa inflacja utrudnia łagodne lądowanie amerykańskiej gospodarki. Rynki finansowe zareagowały spadkami indeksów na wizję dalszego zacieśniania polityki pieniężnej.",
-    "Amerykański Urząd Skarbowy (IRS) oraz Departament Skarbu wprowadziły ostateczne regulacje ograniczające dostęp imigrantom bez pełnego statusu do wybranych ulg podatkowych podlegających zwrotowi. Nowe zasady uniemożliwiają ubieganie się o zwroty w ramach czterech kluczowych ulg, co ma na celu uszczelnienie systemu fiskalnego państwa. W odpowiedzi organizacje pozarządowe złożyły pozwy sądowe przeciwko IRS, zarzucając instytucjom dyskryminację i pokrzywdzenie najuboższych rodzin. Zwolennicy zmian argumentują natomiast, że ograniczenia są konieczne dla ochrony dochodów budżetowych państwa. Sprawa trafi teraz do rozpoznania przez sądy federalne."
+    {
+      "title": "Inflacja PCE najwyższa od trzech lat",
+      "text": "Wskaźnik inflacji PCE, będący ulubioną miarą Rezerwy Federalnej (Fed), wzrósł w zeszłym miesiącu do poziomu 3,8% w ujęciu rocznym, osiągając najwyższy poziom od trzech lat. Zaskakująco wysokie odczyty cenowe, połączone ze stabilnym wzrostem gospodarczym i silną konsumpcją, znacząco zwiększyły prawdopodobieństwo podwyżki stóp procentowych już podczas styczniowego posiedzenia Fed. Pod przewodnictwem Kevina Warsha bank centralny stanowczo utrzymuje cel inflacyjny na poziomie 2%, nie ulegając naciskom politycznym. Analitycy giełdowi zwracają uwagę, że uporczywa inflacja utrudnia łagodne lądowanie amerykańskiej gospodarki. Rynki finansowe zareagowały spadkami indeksów na wizję dalszego zacieśniania polityki pieniężnej."
+    },
+    {
+      "title": "IRS ogranicza ulgi podatkowe dla imigrantów",
+      "text": "Amerykański Urząd Skarbowy (IRS) oraz Departament Skarbu wprowadziły ostateczne regulacje ograniczające dostęp imigrantom bez pełnego statusu do wybranych ulg podatkowych podlegających zwrotowi. Nowe zasady uniemożliwiają ubieganie się o zwroty w ramach czterech kluczowych ulg, co ma na celu uszczelnienie systemu fiskalnego państwa. W odpowiedzi organizacje pozarządowe złożyły pozwy sądowe przeciwko IRS, zarzucając instytucjom dyskryminację i pokrzywdzenie najuboższych rodzin. Zwolennicy zmian argumentują natomiast, że ograniczenia są konieczne dla ochrony dochodów budżetowych państwa. Sprawa trafi teraz do rozpoznania przez sądy federalne."
+    }
   ],
   "economyEU": [
-    "Do Polski trafił rekordowy przelew środków finansowych z Krajowego Planu Odbudowy (KPO), co stanowi kluczowe wsparcie dla inwestycji strukturalnych. Równocześnie Komisja Europejska oficjalnie zaakceptowała unijne dofinansowanie dla programu „Czyste Powietrze”, co ma umożliwić masową termomodernizację domów i obniżenie rachunków za energię. Polska pozostaje największym beneficjentem projektowanego budżetu Unii Europejskiej, choć w Brukseli trwają negocjacje dotyczące ostatecznych kompromisów finansowych. Przyznane fundusze mają zasilić m.in. transformację energetyczną oraz rozwój nowoczesnej infrastruktury transportowej, w tym budowę szybkiej kolei. Przełomowe wypłaty potwierdzają przyspieszenie realizacji unijnych zobowiązań inwestycyjnych.",
-    "Unia Europejska formalnie zatwierdziła 22. pakiet sankcji gospodarczych wymierzonych w Federację Rosyjską w odpowiedzi na kontynuowanie działań wojennych. Nowe regulacje wprowadzają dalsze ograniczenia handlowe, obejmujące m.in. zakazy eksportu kluczowych technologii oraz uszczelnienie procedur zapobiegających omijaniu dotychczasowych restrykcji. Projekt wpisuje się w szerszą strategię dywersyfikacji dostaw oraz zmniejszania zależności handlowej Europy od państw trzecich. Unijne instytucje kładą nacisk na rygorystyczne egzekwowanie nowych przepisów przez wszystkie kraje członkowskie. Celem restrykcji jest dalsze osłabienie potencjału przemysłowego i finansowego agresora."
+    {
+      "title": "Rekordowy przelew z KPO dla Polski",
+      "text": "Do Polski trafił rekordowy przelew środków finansowych z Krajowego Planu Odbudowy (KPO), co stanowi kluczowe wsparcie dla inwestycji strukturalnych. Równocześnie Komisja Europejska oficjalnie zaakceptowała unijne dofinansowanie dla programu „Czyste Powietrze”, co ma umożliwić masową termomodernizację domów i obniżenie rachunków za energię. Polska pozostaje największym beneficjentem projektowanego budżetu Unii Europejskiej, choć w Brukseli trwają negocjacje dotyczące ostatecznych kompromisów finansowych. Przyznane fundusze mają zasilić m.in. transformację energetyczną oraz rozwój nowoczesnej infrastruktury transportowej, w tym budowę szybkiej kolei. Przełomowe wypłaty potwierdzają przyspieszenie realizacji unijnych zobowiązań inwestycyjnych."
+    },
+    {
+      "title": "Unia zatwierdza 22. pakiet sankcji na Rosję",
+      "text": "Unia Europejska formalnie zatwierdziła 22. pakiet sankcji gospodarczych wymierzonych w Federację Rosyjską w odpowiedzi na kontynuowanie działań wojennych. Nowe regulacje wprowadzają dalsze ograniczenia handlowe, obejmujące m.in. zakazy eksportu kluczowych technologii oraz uszczelnienie procedur zapobiegających omijaniu dotychczasowych restrykcji. Projekt wpisuje się w szerszą strategię dywersyfikacji dostaw oraz zmniejszania zależności handlowej Europy od państw trzecich. Unijne instytucje kładą nacisk na rygorystyczne egzekwowanie nowych przepisów przez wszystkie kraje członkowskie. Celem restrykcji jest dalsze osłabienie potencjału przemysłowego i finansowego agresora."
+    }
   ],
   "economyIntl": [
-    "Władze w Pekinie nałożyły rekordowo wysokie kary finansowe na japońskie przedsiębiorstwa za nielegalny eksport minerałów o znaczeniu krytycznym, wykorzystywanych w technologiach wojskowych. Działanie to stanowi odpowiedź na rosnące napięcia polityczne oraz handel technologiczny w regionie Azji i Pacyfiku. Analitycy wskazują jednak, że obecne obostrzenia handlowe są dla Tokio mniej dotkliwe niż bojkoty gospodarcze z lat 2012–2013. Strona japońska dąży do odbudowy stabilnych fundamentów dyplomatycznych i powrotu do normalizacji relacji handlowych z Chinami. Decyzja Pekinu wywołała niepokój wśród globalnych producentów elektroniki zależnych od dostaw surowców.",
-    "Stany Zjednoczone oraz Chiny formalnie uzgodniły przedłużenie tymczasowego rozejmu w wojnie handlowej o kolejne sześć miesięcy. Decyzja ta ma na celu zapobieżenie dalszej eskalacji ceł oraz stabilizację relacji gospodarczych w obliczu utrzymujących się napięć wokół eksportu zaawansowanych technologii. Pomimo przedłużenia porozumienia, inwestorzy pozostają ostrożni ze względu na zapowiedzi wprowadzenia nowych ustaw ograniczających dostęp Chin do amerykańskich czipów AI. Obydwa mocarstwa deklarują wolę kontynuowania rozmów na najwyższym szczeblu państwowym. Przedłużenie rozejmu zostało pozytywnie przyjęte przez rynki azjatyckie."
+    {
+      "title": "Chiny karzą japońskie firmy za minerały krytyczne",
+      "text": "Władze w Pekinie nałożyły rekordowo wysokie kary finansowe na japońskie przedsiębiorstwa za nielegalny eksport minerałów o znaczeniu krytycznym, wykorzystywanych w technologiach wojskowych. Działanie to stanowi odpowiedź na rosnące napięcia polityczne oraz handel technologiczny w regionie Azji i Pacyfiku. Analitycy wskazują jednak, że obecne obostrzenia handlowe są dla Tokio mniej dotkliwe niż bojkoty gospodarcze z lat 2012–2013. Strona japońska dąży do odbudowy stabilnych fundamentów dyplomatycznych i powrotu do normalizacji relacji handlowych z Chinami. Decyzja Pekinu wywołała niepokój wśród globalnych producentów elektroniki zależnych od dostaw surowców."
+    },
+    {
+      "title": "USA i Chiny przedłużają rozejm handlowy o pół roku",
+      "text": "Stany Zjednoczone oraz Chiny formalnie uzgodniły przedłużenie tymczasowego rozejmu w wojnie handlowej o kolejne sześć miesięcy. Decyzja ta ma na celu zapobieżenie dalszej eskalacji ceł oraz stabilizację relacji gospodarczych w obliczu utrzymujących się napięć wokół eksportu zaawansowanych technologii. Pomimo przedłużenia porozumienia, inwestorzy pozostają ostrożni ze względu na zapowiedzi wprowadzenia nowych ustaw ograniczających dostęp Chin do amerykańskich czipów AI. Obydwa mocarstwa deklarują wolę kontynuowania rozmów na najwyższym szczeblu państwowym. Przedłużenie rozejmu zostało pozytywnie przyjęte przez rynki azjatyckie."
+    }
   ],
   "indices": [
     {
       "name": "S&P 500",
-      "value": "ETF SPY",
-      "change": "+0.79%",
+      "value": "7 378,44",
+      "change": "+0,82%",
       "type": "up"
     },
     {
       "name": "NASDAQ",
-      "value": "ETF QQQ",
-      "change": "+1.21%",
+      "value": "25 028,96",
+      "change": "+1,14%",
+      "type": "up"
+    },
+    {
+      "name": "Dow Jones",
+      "value": "50 106,46",
+      "change": "+0,65%",
+      "type": "up"
+    },
+    {
+      "name": "WIG20",
+      "value": "4 116,81",
+      "change": "+1,00%",
       "type": "up"
     }
   ],
@@ -167,10 +214,2332 @@
     }
   },
   "marketNews": [
-    "Palo Alto Networks, amerykańskie przedsiębiorstwo specjalizujące się w dostarczaniu rozwiązań z zakresu cyberbezpieczeństwa i oprogramowania ochronnego, opublikowało najnowsze wyniki finansowe. Raport kwartalny spółki wywołał duże zainteresowanie inwestorów giełdowych ze względu na wzrost przychodów w kluczowych segmentach chmurowych. Eksperci rynkowi zwracają uwagę, że precyzyjna analiza sprawozdań spółki pozwalała na przewidzenie pozytywnej reakcji kursu akcji. Firma stale rozbudowuje swoją ofertę w oparciu o narzędzia sztucznej inteligencji służące do automatycznego wykrywania zagrożeń w sieci. Dobra kondycja finansowa Palo Alto Networks potwierdza rosnący popyt na zaawansowane usługi cyberochrony wśród korporacji.",
-    "Netflix, globalny dostawca usług medialnych i czołowy operator platformy streamingowej, znajduje się w centrum uwagi analityków przewidujących układ sił na giełdzie. Według najnowszych prognoz rynkowych spółka ma szansę stać się jednym z głównych liderów wzrostów giełdowych w nadchodzących latach. Wzrost wyceny kapitałowej firmy napędzany jest skutecznym wprowadzaniem planów subskrypcji z reklamami oraz walką z nielegalnym współdzieleniem kont. Dodatkowo Netflix dynamicznie inwestuje w rozwój własnych produkcji filmowych oraz licencje na transmisje wydarzeń sportowych na żywo. Dzięki stałemu przyrostowi liczby abonentów na rynkach międzynarodowych inwestorzy postrzegają spółkę jako stabilny podmiot o dużym potencjale wzrostowym.",
-    "KB Home, jedno z największych amerykańskich przedsiębiorstw deweloperskich zajmujących się budownictwem mieszkaniowym, zanotowało spadek kursu akcji do poziomów z 2023 roku. Wyprzedaż walorów spółki nastąpiła bezpośrednio po publikacji wyników kwartalnych, które ukazały spadek marży operacyjnej pod wpływem wysokich stóp procentowych. Analitycy giełdowi zastanawiają się, czy obecna przecena akcji stanowi dobrą okazję do zakupu papierów wartościowych po okazyjnej cenie. Wysokie koszty kredytów hipotecznych w USA wciąż wywierają presję na popyt na nowe domy jednorodzinne. KB Home próbuje dostosować swoją ofertę poprzez wprowadzanie mniejszych i bardziej przystępnych cenowo lokali mieszkaniowych.",
-    "Meta Platforms, amerykański gigant technologiczny będący właścicielem serwisów społecznościowych Facebook, Instagram oraz WhatsApp, jest obiektem optymistycznych prognoz cenowych. Według opublikowanych analiz kurs akcji spółki może w niedalekiej przyszłości osiągnąć poziom 1000 dolarów za sztukę. Kluczowym czynnikiem wzrostu wyceny jest wysoka efektywność monetyzacji powierzchni reklamowych oraz udane wdrożenia algorytmów sztucznej inteligencji. Meta konsekwentnie optymalizuje swoje wydatki operacyjne, jednocześnie inwestując znaczne środki w rozwój autorskich modeli językowych. Inwestorzy doceniają zdolność firmy do generowania silnych przepływów pieniężnych mimo wyzwań regulacyjnych.",
-    "Główne indeksy na amerykańskiej giełdzie Wall Street zanotowały sesję o zmiennym przebiegu przy umiarkowanym wolumenie obrotów pod koniec tygodnia handlowego. Inwestorzy zachowują ostrożność w oczekiwaniu na dalsze decyzje Rezerwy Federalnej dotyczące stóp procentowych oraz publikacje kluczowych danych makroekonomicznych. Mimo rynkowego zastoju, analitycy wskazują na potencjał wybranych spółek technologicznych, które mogą stać się największymi beneficjentami rewolucji AI w perspektywie pięciu lat. Rynek wykazuje rosnącą selektywność, premiując podmioty o solidnych fundamentach finansowych i realnych przychodach z technologii sztucznej inteligencji. Większość inwestorów powstrzymuje się od gwałtownych ruchów przed kolejnymi odczytami inflacyjnymi."
-  ]
+    {
+      "title": "Palo Alto Networks zyskuje na chmurze",
+      "text": "Palo Alto Networks, amerykańskie przedsiębiorstwo specjalizujące się w dostarczaniu rozwiązań z zakresu cyberbezpieczeństwa i oprogramowania ochronnego, opublikowało najnowsze wyniki finansowe. Raport kwartalny spółki wywołał duże zainteresowanie inwestorów giełdowych ze względu na wzrost przychodów w kluczowych segmentach chmurowych. Eksperci rynkowi zwracają uwagę, że precyzyjna analiza sprawozdań spółki pozwalała na przewidzenie pozytywnej reakcji kursu akcji. Firma stale rozbudowuje swoją ofertę w oparciu o narzędzia sztucznej inteligencji służące do automatycznego wykrywania zagrożeń w sieci. Dobra kondycja finansowa Palo Alto Networks potwierdza rosnący popyt na zaawansowane usługi cyberochrony wśród korporacji."
+    },
+    {
+      "title": "Netflix wśród faworytów analityków",
+      "text": "Netflix, globalny dostawca usług medialnych i czołowy operator platformy streamingowej, znajduje się w centrum uwagi analityków przewidujących układ sił na giełdzie. Według najnowszych prognoz rynkowych spółka ma szansę stać się jednym z głównych liderów wzrostów giełdowych w nadchodzących latach. Wzrost wyceny kapitałowej firmy napędzany jest skutecznym wprowadzaniem planów subskrypcji z reklamami oraz walką z nielegalnym współdzieleniem kont. Dodatkowo Netflix dynamicznie inwestuje w rozwój własnych produkcji filmowych oraz licencje na transmisje wydarzeń sportowych na żywo. Dzięki stałemu przyrostowi liczby abonentów na rynkach międzynarodowych inwestorzy postrzegają spółkę jako stabilny podmiot o dużym potencjale wzrostowym."
+    },
+    {
+      "title": "KB Home najtańsze od 2023 roku",
+      "text": "KB Home, jedno z największych amerykańskich przedsiębiorstw deweloperskich zajmujących się budownictwem mieszkaniowym, zanotowało spadek kursu akcji do poziomów z 2023 roku. Wyprzedaż walorów spółki nastąpiła bezpośrednio po publikacji wyników kwartalnych, które ukazały spadek marży operacyjnej pod wpływem wysokich stóp procentowych. Analitycy giełdowi zastanawiają się, czy obecna przecena akcji stanowi dobrą okazję do zakupu papierów wartościowych po okazyjnej cenie. Wysokie koszty kredytów hipotecznych w USA wciąż wywierają presję na popyt na nowe domy jednorodzinne. KB Home próbuje dostosować swoją ofertę poprzez wprowadzanie mniejszych i bardziej przystępnych cenowo lokali mieszkaniowych."
+    },
+    {
+      "title": "Prognozy dla Mety sięgają 1000 dolarów",
+      "text": "Meta Platforms, amerykański gigant technologiczny będący właścicielem serwisów społecznościowych Facebook, Instagram oraz WhatsApp, jest obiektem optymistycznych prognoz cenowych. Według opublikowanych analiz kurs akcji spółki może w niedalekiej przyszłości osiągnąć poziom 1000 dolarów za sztukę. Kluczowym czynnikiem wzrostu wyceny jest wysoka efektywność monetyzacji powierzchni reklamowych oraz udane wdrożenia algorytmów sztucznej inteligencji. Meta konsekwentnie optymalizuje swoje wydatki operacyjne, jednocześnie inwestując znaczne środki w rozwój autorskich modeli językowych. Inwestorzy doceniają zdolność firmy do generowania silnych przepływów pieniężnych mimo wyzwań regulacyjnych."
+    },
+    {
+      "title": "Wall Street ostrożna przed końcem roku",
+      "text": "Główne indeksy na amerykańskiej giełdzie Wall Street zanotowały sesję o zmiennym przebiegu przy umiarkowanym wolumenie obrotów pod koniec tygodnia handlowego. Inwestorzy zachowują ostrożność w oczekiwaniu na dalsze decyzje Rezerwy Federalnej dotyczące stóp procentowych oraz publikacje kluczowych danych makroekonomicznych. Mimo rynkowego zastoju, analitycy wskazują na potencjał wybranych spółek technologicznych, które mogą stać się największymi beneficjentami rewolucji AI w perspektywie pięciu lat. Rynek wykazuje rosnącą selektywność, premiując podmioty o solidnych fundamentach finansowych i realnych przychodach z technologii sztucznej inteligencji. Większość inwestorów powstrzymuje się od gwałtownych ruchów przed kolejnymi odczytami inflacyjnymi."
+    }
+  ],
+  "sports": {
+    "nba": {
+      "night": "2026-12-23",
+      "games": [
+        {
+          "id": "por-bos",
+          "away": {
+            "abbr": "POR",
+            "name": "Portland Trail Blazers",
+            "score": 104,
+            "record": "17-13",
+            "periods": [
+              31,
+              20,
+              15,
+              24,
+              14
+            ]
+          },
+          "home": {
+            "abbr": "BOS",
+            "name": "Boston Celtics",
+            "score": 107,
+            "record": "22-8",
+            "periods": [
+              29,
+              11,
+              28,
+              22,
+              17
+            ]
+          },
+          "headline": "Tatum ratuje Boston, dziesiąta wygrana z rzędu",
+          "recap": [
+            "Portland miało ten mecz w rękach dwa razy. W drugiej kwarcie Blazers zdobyli 16 punktów z rzędu i prowadzili do przerwy 51:40. W końcówce czwartej kwarty zaliczyli serię 11:0 i na 67 sekund przed końcem było 88:82.",
+            "Jayson Tatum wyrównał layupem na 2,8 sekundy przed syreną (90:90). W dogrywce, przy trzypunktowym prowadzeniu, uratował piłkę przed autem i trafił za trzy o tablicę. Derrick White zdobył w dogrywce 9 ze swoich 15 punktów, w tym ważne rzuty wolne.",
+            "Boston wygrał mimo 34,6% z gry, bo zebrał 26 piłek w ataku. Tatum trafił 9 z 27 rzutów i miał 7 strat, a Payton Pritchard 4 z 15. W Portland zawiódł Scoot Henderson: 2 z 12 z gry i 1 z 9 za trzy."
+          ],
+          "top": [
+            {
+              "name": "Deni Avdija",
+              "team": "POR",
+              "line": "27 pkt, 12 zb., 9 as., 9/21 z gry"
+            },
+            {
+              "name": "Toumani Camara",
+              "team": "POR",
+              "line": "25 pkt, 7 zb., 9/18 z gry, 6/11 za 3"
+            },
+            {
+              "name": "Neemias Queta",
+              "team": "BOS",
+              "line": "17 pkt, 16 zb., 7/14 z gry, 3/3 za 3"
+            },
+            {
+              "name": "Derrick White",
+              "team": "BOS",
+              "line": "15 pkt, 9 zb., 6 as., 4 prz., 4/15 z gry"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Scoot Henderson",
+              "team": "POR",
+              "line": "7 pkt, 2/12 z gry, 1/9 za 3"
+            },
+            {
+              "name": "Payton Pritchard",
+              "team": "BOS",
+              "line": "11 pkt, 4/15 z gry, 1/8 za 3"
+            },
+            {
+              "name": "Jayson Tatum",
+              "team": "BOS",
+              "line": "26 pkt, ale 9/27 z gry i 7 strat"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "39,8%",
+              "home": "34,6%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "29,1%",
+              "home": "26,0%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "45",
+              "home": "61"
+            },
+            {
+              "label": "Asysty",
+              "away": "24",
+              "home": "20"
+            },
+            {
+              "label": "Straty",
+              "away": "17",
+              "home": "19"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "40",
+              "home": "36"
+            }
+          ],
+          "events": [
+            "Dogrywka",
+            "10. zwycięstwo Bostonu z rzędu",
+            "Tatum: remis na 2,8 s przed końcem i trójka w dogrywce"
+          ],
+          "absent": []
+        },
+        {
+          "id": "den-lal",
+          "away": {
+            "abbr": "DEN",
+            "name": "Denver Nuggets",
+            "score": 132,
+            "record": "16-12",
+            "periods": [
+              41,
+              30,
+              36,
+              25
+            ]
+          },
+          "home": {
+            "abbr": "LAL",
+            "name": "Los Angeles Lakers",
+            "score": 110,
+            "record": "23-7",
+            "periods": [
+              37,
+              21,
+              24,
+              28
+            ]
+          },
+          "headline": "Murray rzuca 39 punktów i gasi Lakers",
+          "recap": [
+            "Lakers prowadzili w pierwszej kwarcie nawet 10 punktami, ale oddali ją 37:41 i potem było tylko gorzej. Denver wygrało trzy pierwsze kwarty, a największa przewaga sięgnęła 32 punktów.",
+            "Jamal Murray trafił 12 z 16 rzutów, w tym 8 z 12 za trzy, i nie pomylił się na linii (7/7). Dołożył 7 zbiórek i 7 asyst w 30 minut. Nikola Jokić miał spokojne 14 punktów i 10 asyst, a cała drużyna trafiła 22 trójki.",
+            "Luka Dončić zdobył 24 punkty w 24 minuty, stracił 6 piłek i w połowie trzeciej kwarty zszedł ze stłuczonym prawym udem. Jego występ w świątecznym meczu z Filadelfią jest niepewny. Quentin Grimes nie trafił żadnego z 4 rzutów i miał bilans −32."
+          ],
+          "top": [
+            {
+              "name": "Jamal Murray",
+              "team": "DEN",
+              "line": "39 pkt, 7 zb., 7 as., 12/16 z gry, 8/12 za 3"
+            },
+            {
+              "name": "Nikola Jokić",
+              "team": "DEN",
+              "line": "14 pkt, 10 as., 6 zb., 5/10 z gry"
+            },
+            {
+              "name": "Luka Dončić",
+              "team": "LAL",
+              "line": "24 pkt, 8 as., 7/15 z gry, 4/8 za 3"
+            },
+            {
+              "name": "Ziaire Williams",
+              "team": "LAL",
+              "line": "16 pkt, 6/9 z gry"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Quentin Grimes",
+              "team": "LAL",
+              "line": "4 pkt, 0/4 z gry, bilans −32"
+            },
+            {
+              "name": "Austin Reaves",
+              "team": "LAL",
+              "line": "18 pkt, 7/17 z gry, 3 straty"
+            },
+            {
+              "name": "Luka Dončić",
+              "team": "LAL",
+              "line": "6 strat w 24 minuty"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "51,6%",
+              "home": "40,4%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "46,8%",
+              "home": "43,6%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "47",
+              "home": "44"
+            },
+            {
+              "label": "Asysty",
+              "away": "35",
+              "home": "21"
+            },
+            {
+              "label": "Straty",
+              "away": "11",
+              "home": "16"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "40",
+              "home": "34"
+            }
+          ],
+          "events": [
+            "Kontuzja: Luka Dončić, stłuczenie prawego uda",
+            "Koniec serii 5 zwycięstw Lakers",
+            "8 trójek Jamala Murraya"
+          ],
+          "absent": []
+        },
+        {
+          "id": "dal-sac",
+          "away": {
+            "abbr": "DAL",
+            "name": "Dallas Mavericks",
+            "score": 117,
+            "record": "18-11",
+            "periods": [
+              31,
+              31,
+              28,
+              27
+            ]
+          },
+          "home": {
+            "abbr": "SAC",
+            "name": "Sacramento Kings",
+            "score": 111,
+            "record": "4-25",
+            "periods": [
+              21,
+              38,
+              30,
+              22
+            ]
+          },
+          "headline": "Flagg: 39 punktów i rekordowe 15 asyst",
+          "recap": [
+            "Dallas uciekło w pierwszej połowie na 14 punktów, ale Kings odrobili stratę serią 9:0 i doprowadzili do remisu 62:62. Przed czwartą kwartą Mavericks prowadzili tylko 90:89. Ostatnią część wygrali 27:22.",
+            "Cooper Flagg zdobył 39 punktów, z czego 19 z rzutów wolnych (19/23), i rozdał 15 asyst, najwięcej w karierze. Caleb Martin dołożył 26 punktów przy 9 z 15 z gry.",
+            "Debiutant Darius Acuff Jr. miał dla Sacramento 28 punktów i 11 asyst, ale potrzebował 24 rzutów. De'Andre Hunter skończył z 5 punktami, 5 faulami i bilansem −16."
+          ],
+          "top": [
+            {
+              "name": "Cooper Flagg",
+              "team": "DAL",
+              "line": "39 pkt, 15 as., 7 zb., 9/18 z gry, 19/23 wolne"
+            },
+            {
+              "name": "Caleb Martin",
+              "team": "DAL",
+              "line": "26 pkt, 6 zb., 9/15 z gry, 4/6 za 3"
+            },
+            {
+              "name": "Darius Acuff Jr.",
+              "team": "SAC",
+              "line": "28 pkt, 11 as., 10/24 z gry, 6/13 za 3"
+            },
+            {
+              "name": "Zach LaVine",
+              "team": "SAC",
+              "line": "25 pkt, 9/19 z gry"
+            }
+          ],
+          "weak": [
+            {
+              "name": "De'Andre Hunter",
+              "team": "SAC",
+              "line": "5 pkt, 2/6 z gry, bilans −16"
+            },
+            {
+              "name": "Santi Aldama",
+              "team": "DAL",
+              "line": "2 pkt, 1/4 z gry w 24 minuty"
+            },
+            {
+              "name": "Precious Achiuwa",
+              "team": "SAC",
+              "line": "18 pkt, ale 5 strat"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "52,6%",
+              "home": "50,0%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "32,1%",
+              "home": "37,5%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "42",
+              "home": "26"
+            },
+            {
+              "label": "Asysty",
+              "away": "27",
+              "home": "25"
+            },
+            {
+              "label": "Straty",
+              "away": "20",
+              "home": "17"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "54",
+              "home": "54"
+            }
+          ],
+          "events": [
+            "Rekord kariery Flagga: 15 asyst"
+          ],
+          "absent": []
+        },
+        {
+          "id": "cle-was",
+          "away": {
+            "abbr": "CLE",
+            "name": "Cleveland Cavaliers",
+            "score": 125,
+            "record": "14-17",
+            "periods": [
+              40,
+              29,
+              27,
+              29
+            ]
+          },
+          "home": {
+            "abbr": "WAS",
+            "name": "Washington Wizards",
+            "score": 112,
+            "record": "11-20",
+            "periods": [
+              25,
+              36,
+              28,
+              23
+            ]
+          },
+          "headline": "Harden wchodzi do dziesiątki najlepszych podających w historii",
+          "recap": [
+            "Cleveland serią 13:0 odskoczyło w pierwszej kwarcie na 37:17. Wizards odpowiedzieli w drugiej kwarcie serią 12:0 i na chwilę objęli prowadzenie 52:48, ale do przerwy znów przegrywali 61:69.",
+            "James Harden miał 26 punktów i 11 asyst, pierwsze double-double w sezonie. Wyprzedził Isiaha Thomasa i jest dziesiąty na liście asyst wszech czasów. Jarrett Allen trafił 8 z 9 rzutów i zebrał 11 piłek.",
+            "W Waszyngtonie Trae Young trafił tylko 5 z 16 rzutów, a AJ Dybantsa, mimo 18 punktów, miał bilans −26."
+          ],
+          "top": [
+            {
+              "name": "James Harden",
+              "team": "CLE",
+              "line": "26 pkt, 11 as., 8/15 z gry, 5/8 za 3"
+            },
+            {
+              "name": "Jarrett Allen",
+              "team": "CLE",
+              "line": "19 pkt, 11 zb., 8/9 z gry"
+            },
+            {
+              "name": "Kyshawn George",
+              "team": "WAS",
+              "line": "26 pkt, 5 as., 11/18 z gry"
+            },
+            {
+              "name": "Donovan Mitchell",
+              "team": "CLE",
+              "line": "21 pkt, 6 as., 4 prz., 9/15 z gry"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Trae Young",
+              "team": "WAS",
+              "line": "19 pkt, 5/16 z gry, 2/8 za 3"
+            },
+            {
+              "name": "AJ Dybantsa",
+              "team": "WAS",
+              "line": "18 pkt, bilans −26, 3 straty"
+            },
+            {
+              "name": "Evan Mobley",
+              "team": "CLE",
+              "line": "14 pkt i 10 zb., ale 3/9 z gry"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "54,2%",
+              "home": "48,8%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "40,5%",
+              "home": "44,4%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "43",
+              "home": "31"
+            },
+            {
+              "label": "Asysty",
+              "away": "32",
+              "home": "26"
+            },
+            {
+              "label": "Straty",
+              "away": "12",
+              "home": "12"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "52",
+              "home": "36"
+            }
+          ],
+          "events": [
+            "Harden 10. na liście asyst wszech czasów"
+          ],
+          "absent": []
+        },
+        {
+          "id": "sas-bkn",
+          "away": {
+            "abbr": "SAS",
+            "name": "San Antonio Spurs",
+            "score": 94,
+            "record": "26-6",
+            "periods": [
+              9,
+              35,
+              24,
+              26
+            ]
+          },
+          "home": {
+            "abbr": "BKN",
+            "name": "Brooklyn Nets",
+            "score": 90,
+            "record": "11-19",
+            "periods": [
+              21,
+              15,
+              26,
+              28
+            ]
+          },
+          "headline": "Spurs wychodzą z dołka 15 punktów",
+          "recap": [
+            "San Antonio rzuciło w pierwszej kwarcie 9 punktów i przegrywało różnicą 15. Drugą kwartę wygrało 35:15, w tym serią 14:0, i do przerwy prowadziło 44:36. Nets gonili do końca, ale trafili tylko 13 z 52 trójek.",
+            "Victor Wembanyama miał 25 punktów i 16 zbiórek, choć trafił 7 z 19 rzutów. Punkty zdobywał z linii (10/13). Dylan Harper dołożył 21 punktów i 8 zbiórek.",
+            "W Brooklynie debiutant Mikel Brown Jr. trafił 4 z 17 rzutów i miał 5 strat, a Egor Demin 3 z 13 za trzy."
+          ],
+          "top": [
+            {
+              "name": "Victor Wembanyama",
+              "team": "SAS",
+              "line": "25 pkt, 16 zb., 2 prz., 2 bl., 7/19 z gry"
+            },
+            {
+              "name": "Dylan Harper",
+              "team": "SAS",
+              "line": "21 pkt, 8 zb., 7/13 z gry"
+            },
+            {
+              "name": "Julius Randle",
+              "team": "BKN",
+              "line": "19 pkt, 14 zb., 5 as., 7/16 z gry"
+            },
+            {
+              "name": "Stephon Castle",
+              "team": "SAS",
+              "line": "14 pkt, 7 as., 3/6 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Mikel Brown Jr.",
+              "team": "BKN",
+              "line": "12 pkt, 4/17 z gry, 5 strat"
+            },
+            {
+              "name": "Egor Demin",
+              "team": "BKN",
+              "line": "11 pkt, 4/15 z gry, 3/13 za 3"
+            },
+            {
+              "name": "Tobias Harris",
+              "team": "SAS",
+              "line": "5 pkt, 2/8 z gry"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "41,7%",
+              "home": "36,0%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "32,1%",
+              "home": "25,0%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "45",
+              "home": "47"
+            },
+            {
+              "label": "Asysty",
+              "away": "22",
+              "home": "20"
+            },
+            {
+              "label": "Straty",
+              "away": "13",
+              "home": "17"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "34",
+              "home": "30"
+            }
+          ],
+          "events": [
+            "Trzecie zwycięstwo Spurs z rzędu",
+            "Carter Bryant (SAS) zszedł za 6 fauli"
+          ],
+          "absent": []
+        },
+        {
+          "id": "gsw-lac",
+          "away": {
+            "abbr": "GSW",
+            "name": "Golden State Warriors",
+            "score": 109,
+            "record": "15-15",
+            "periods": [
+              22,
+              24,
+              26,
+              37
+            ]
+          },
+          "home": {
+            "abbr": "LAC",
+            "name": "LA Clippers",
+            "score": 114,
+            "record": "6-23",
+            "periods": [
+              30,
+              28,
+              31,
+              25
+            ]
+          },
+          "headline": "27 000 punktów Curry'ego nie wystarczyło",
+          "recap": [
+            "Clippers prowadzili nawet 23 punktami i 89:72 po trzech kwartach. Warriors wygrali ostatnią część 37:25, ale zabrakło im czasu.",
+            "Stephen Curry zdobył 32 punkty i 10 zbiórek. Jako 15. zawodnik w historii przekroczył 27 000 punktów w karierze. Za trzy trafił jednak tylko 5 z 17. Brook Lopez był z drugiej strony niemal bezbłędny: 5 z 7 za trzy i bilans +22.",
+            "Clippers stracili Dariusa Garlanda, który po niecałych 8 minutach skręcił lewą kostkę. Brandon Ingram trafił 3 z 13 rzutów. Al Horford nie zdobył punktu i miał bilans −31 w 13 minut."
+          ],
+          "top": [
+            {
+              "name": "Stephen Curry",
+              "team": "GSW",
+              "line": "32 pkt, 10 zb., 8/22 z gry, 11/11 wolne"
+            },
+            {
+              "name": "Brook Lopez",
+              "team": "LAC",
+              "line": "18 pkt, 7 zb., 6/8 z gry, 5/7 za 3"
+            },
+            {
+              "name": "Brandin Podziemski",
+              "team": "GSW",
+              "line": "24 pkt, 5 zb., 9/18 z gry, 5/10 za 3"
+            },
+            {
+              "name": "Max Strus",
+              "team": "LAC",
+              "line": "18 pkt, 12 zb., 4 as., 7/14 z gry"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Brandon Ingram",
+              "team": "LAC",
+              "line": "11 pkt, 3/13 z gry, 4 straty"
+            },
+            {
+              "name": "Yaxel Lendeborg",
+              "team": "GSW",
+              "line": "9 pkt, 3/13 z gry (10 zb., 8 as.)"
+            },
+            {
+              "name": "Al Horford",
+              "team": "GSW",
+              "line": "0 pkt, 0/4 za 3, bilans −31"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "38,3%",
+              "home": "44,8%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "26,9%",
+              "home": "41,9%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "47",
+              "home": "44"
+            },
+            {
+              "label": "Asysty",
+              "away": "27",
+              "home": "32"
+            },
+            {
+              "label": "Straty",
+              "away": "13",
+              "home": "15"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "42",
+              "home": "32"
+            }
+          ],
+          "events": [
+            "Curry: 27 000 punktów w karierze",
+            "Kontuzja: Darius Garland, skręcona lewa kostka",
+            "Kobe Sanders (LAC) zszedł za 6 fauli"
+          ],
+          "absent": []
+        },
+        {
+          "id": "chi-mia",
+          "away": {
+            "abbr": "CHI",
+            "name": "Chicago Bulls",
+            "score": 143,
+            "record": "13-17",
+            "periods": [
+              26,
+              38,
+              35,
+              44
+            ]
+          },
+          "home": {
+            "abbr": "MIA",
+            "name": "Miami Heat",
+            "score": 110,
+            "record": "20-10",
+            "periods": [
+              24,
+              31,
+              28,
+              27
+            ]
+          },
+          "headline": "93 punkty ławki Chicago",
+          "recap": [
+            "Miami trzymało kontakt prawie do końca trzeciej kwarty. Wtedy Bulls zdobyli 15 punktów z rzędu i z 92:83 zrobiło się 107:83. Czwartą kwartę wygrali 44:27. Największa przewaga wyniosła 36 punktów.",
+            "Rezerwowi Chicago rzucili 93 ze 143 punktów. Buddy Hield trafił 7 z 11 trójek i miał 25 punktów w niecałe 20 minut, a cała drużyna rozdała 39 asyst.",
+            "Giannis Antetokounmpo robił w Miami swoje: 28 punktów i 9 zbiórek w 25 minut. Bam Adebayo skończył z 4 punktami, 5 faulami i bilansem −23."
+          ],
+          "top": [
+            {
+              "name": "Giannis Antetokounmpo",
+              "team": "MIA",
+              "line": "28 pkt, 9 zb., 12/18 z gry"
+            },
+            {
+              "name": "Buddy Hield",
+              "team": "CHI",
+              "line": "25 pkt, 4 zb., 3 prz., 7/11 za 3"
+            },
+            {
+              "name": "Tre Jones",
+              "team": "CHI",
+              "line": "15 pkt, 6 as., 6/9 z gry, bilans +29"
+            },
+            {
+              "name": "Davion Mitchell",
+              "team": "MIA",
+              "line": "12 pkt, 9 as., 4/10 z gry"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Bam Adebayo",
+              "team": "MIA",
+              "line": "4 pkt, 2/8 z gry, bilans −23"
+            },
+            {
+              "name": "Klay Thompson",
+              "team": "MIA",
+              "line": "14 pkt, 5/14 z gry, 3/10 za 3"
+            },
+            {
+              "name": "Josh Giddey",
+              "team": "CHI",
+              "line": "5 pkt, 2/8 z gry (7 zb., 7 as.)"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "52,6%",
+              "home": "44,8%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "51,2%",
+              "home": "38,1%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "46",
+              "home": "36"
+            },
+            {
+              "label": "Asysty",
+              "away": "39",
+              "home": "30"
+            },
+            {
+              "label": "Straty",
+              "away": "12",
+              "home": "16"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "54",
+              "home": "42"
+            }
+          ],
+          "events": [
+            "93 punkty z ławki Bulls"
+          ],
+          "absent": []
+        },
+        {
+          "id": "hou-phi",
+          "away": {
+            "abbr": "HOU",
+            "name": "Houston Rockets",
+            "score": 124,
+            "record": "22-8",
+            "periods": [
+              27,
+              38,
+              32,
+              27
+            ]
+          },
+          "home": {
+            "abbr": "PHI",
+            "name": "Philadelphia 76ers",
+            "score": 97,
+            "record": "19-11",
+            "periods": [
+              20,
+              27,
+              20,
+              30
+            ]
+          },
+          "headline": "Şengün i Durant rozbijają Filadelfię",
+          "recap": [
+            "Houston wygrało trzy pierwsze kwarty i przed ostatnią prowadziło 97:67. Największa przewaga wyniosła 32 punkty. Rockets trafili 17 z 33 trójek i zdobyli 24 punkty z ponowień.",
+            "Alperen Şengün miał 27 punktów, 11 zbiórek i 7 asyst, a Kevin Durant 26 punktów i bilans +27. Marcus Smart pomylił się raz na 6 rzutów.",
+            "Tyrese Maxey trafił 6 z 18 i żadnej z 5 trójek. VJ Edgecombe miał 7 punktów przy 3 z 14 z gry i 4 stratach."
+          ],
+          "top": [
+            {
+              "name": "Alperen Şengün",
+              "team": "HOU",
+              "line": "27 pkt, 11 zb., 7 as., 10/20 z gry"
+            },
+            {
+              "name": "Kevin Durant",
+              "team": "HOU",
+              "line": "26 pkt, 6 zb., 8/16 z gry"
+            },
+            {
+              "name": "Marcus Smart",
+              "team": "HOU",
+              "line": "16 pkt, 5 zb., 5/6 z gry, 4/5 za 3"
+            },
+            {
+              "name": "Jaylen Brown",
+              "team": "PHI",
+              "line": "20 pkt, 6 as., 5 zb., 6/17 z gry"
+            }
+          ],
+          "weak": [
+            {
+              "name": "VJ Edgecombe",
+              "team": "PHI",
+              "line": "7 pkt, 3/14 z gry, 4 straty"
+            },
+            {
+              "name": "Tyrese Maxey",
+              "team": "PHI",
+              "line": "17 pkt, 6/18 z gry, 0/5 za 3"
+            },
+            {
+              "name": "Reed Sheppard",
+              "team": "HOU",
+              "line": "3 pkt, 1/6 z gry"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "51,9%",
+              "home": "41,7%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "51,5%",
+              "home": "36,7%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "49",
+              "home": "33"
+            },
+            {
+              "label": "Asysty",
+              "away": "26",
+              "home": "20"
+            },
+            {
+              "label": "Straty",
+              "away": "19",
+              "home": "13"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "44",
+              "home": "40"
+            }
+          ],
+          "events": [],
+          "absent": [
+            "LeBron James i Joel Embiid (PHI): nie zagrali"
+          ]
+        },
+        {
+          "id": "uta-nyk",
+          "away": {
+            "abbr": "UTA",
+            "name": "Utah Jazz",
+            "score": 127,
+            "record": "8-23",
+            "periods": [
+              30,
+              35,
+              38,
+              24
+            ]
+          },
+          "home": {
+            "abbr": "NYK",
+            "name": "New York Knicks",
+            "score": 114,
+            "record": "15-15",
+            "periods": [
+              23,
+              36,
+              31,
+              24
+            ]
+          },
+          "headline": "Jazz wygrywają w Nowym Jorku siedemnastoma asystami George'a",
+          "recap": [
+            "Utah, jedna z najsłabszych drużyn Zachodu, prowadziła do przerwy 65:59, a trzecią kwartę wygrała 38:31. Knicks nie przełamali jej w końcówce: Jazz zdobyli 10 punktów z rzędu i odskoczyli na 122:106.",
+            "Lauri Markkanen trafił 7 z 12 trójek i zdobył 30 punktów. Keyonte George rozdał 17 asyst, choć sam trafił 1 z 11 za trzy. Ace Bailey dołożył 22 punkty przy 9 z 13 z gry.",
+            "W Knicks punktowali Jalen Brunson (29) i Mikal Bridges (27, 7 trójek), ale ławka dała tylko 13 punktów przeciw 42."
+          ],
+          "top": [
+            {
+              "name": "Lauri Markkanen",
+              "team": "UTA",
+              "line": "30 pkt, 5 zb., 9/15 z gry, 7/12 za 3"
+            },
+            {
+              "name": "Karl-Anthony Towns",
+              "team": "NYK",
+              "line": "22 pkt, 15 zb., 8/13 z gry"
+            },
+            {
+              "name": "Keyonte George",
+              "team": "UTA",
+              "line": "17 pkt, 17 as., 6 zb., 5/16 z gry"
+            },
+            {
+              "name": "Mikal Bridges",
+              "team": "NYK",
+              "line": "27 pkt, 10/18 z gry, 7/14 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Jaren Jackson Jr.",
+              "team": "UTA",
+              "line": "8 pkt, 2/6 z gry, 4 straty"
+            },
+            {
+              "name": "OG Anunoby",
+              "team": "NYK",
+              "line": "12 pkt, 4/10 z gry, 5 fauli"
+            },
+            {
+              "name": "Jalen Brunson",
+              "team": "NYK",
+              "line": "29 pkt i 7 as., ale 5 strat"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "51,2%",
+              "home": "49,4%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "37,0%",
+              "home": "31,8%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "37",
+              "home": "35"
+            },
+            {
+              "label": "Asysty",
+              "away": "32",
+              "home": "29"
+            },
+            {
+              "label": "Straty",
+              "away": "16",
+              "home": "15"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "40",
+              "home": "40"
+            }
+          ],
+          "events": [
+            "17 asyst Keyonte George'a",
+            "Jedno wykluczenie po stronie Utah (nazwisko niepotwierdzone)"
+          ],
+          "absent": [
+            "Josh Green (UTA): skręcona kostka",
+            "Darryn Peterson (UTA): przywodziciel",
+            "Jordan Clarkson (NYK): stopa",
+            "Mohamed Diawara (NYK): łydka"
+          ]
+        },
+        {
+          "id": "det-atl",
+          "away": {
+            "abbr": "DET",
+            "name": "Detroit Pistons",
+            "score": 102,
+            "record": "17-13",
+            "periods": [
+              36,
+              29,
+              19,
+              18
+            ]
+          },
+          "home": {
+            "abbr": "ATL",
+            "name": "Atlanta Hawks",
+            "score": 129,
+            "record": "18-11",
+            "periods": [
+              39,
+              41,
+              28,
+              21
+            ]
+          },
+          "headline": "80 punktów Atlanty do przerwy",
+          "recap": [
+            "Hawks rzucili w pierwszej połowie 80 punktów i prowadzili 80:65. Detroit ani razu nie było na prowadzeniu, a po przerwie zdobyło tylko 37 punktów. Przewaga urosła do 30.",
+            "Luguentz Dort miał 27 punktów, 9 zbiórek i komplet 9 wolnych. Onyeka Okongwu dołożył 21, a Atlanta trafiła 59,5% rzutów mimo braku Jalena Johnsona i CJ McColluma.",
+            "Pistons, bez Cade'a Cunninghama i Jalena Durena, trafili 11 z 47 trójek. Javonte Green nie zdobył punktu przy 5 rzutach."
+          ],
+          "top": [
+            {
+              "name": "Luguentz Dort",
+              "team": "ATL",
+              "line": "27 pkt, 9 zb., 4 as., 7/11 z gry, 9/9 wolne"
+            },
+            {
+              "name": "Onyeka Okongwu",
+              "team": "ATL",
+              "line": "21 pkt, 5 zb., 7/11 z gry, 3/5 za 3"
+            },
+            {
+              "name": "Isaiah Joe",
+              "team": "DET",
+              "line": "17 pkt, 7/14 z gry"
+            },
+            {
+              "name": "Kevin Huerter",
+              "team": "DET",
+              "line": "12 pkt, 7 as., 5 zb., 4/11 z gry"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Javonte Green",
+              "team": "DET",
+              "line": "0 pkt, 0/5 z gry, bilans −15"
+            },
+            {
+              "name": "Duncan Robinson",
+              "team": "DET",
+              "line": "8 pkt, 2/6 za 3, bilans −15"
+            },
+            {
+              "name": "Dyson Daniels",
+              "team": "ATL",
+              "line": "2 pkt (6 zb., 6 as., bilans +36)"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "41,3%",
+              "home": "59,5%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "23,4%",
+              "home": "48,3%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "36",
+              "home": "48"
+            },
+            {
+              "label": "Asysty",
+              "away": "26",
+              "home": "29"
+            },
+            {
+              "label": "Straty",
+              "away": "10",
+              "home": "13"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "52",
+              "home": "56"
+            }
+          ],
+          "events": [
+            "Wykluczenie: Kingston Flemings (ATL), 2:35 przed końcem trzeciej kwarty"
+          ],
+          "absent": [
+            "Cade Cunningham (DET): kolano",
+            "Jalen Duren (DET): mięsień dwugłowy",
+            "Jalen Johnson (ATL): kostka",
+            "CJ McCollum (ATL): łydka"
+          ]
+        },
+        {
+          "id": "cha-orl",
+          "away": {
+            "abbr": "CHA",
+            "name": "Charlotte Hornets",
+            "score": 129,
+            "record": "11-18",
+            "periods": [
+              31,
+              29,
+              39,
+              30
+            ]
+          },
+          "home": {
+            "abbr": "ORL",
+            "name": "Orlando Magic",
+            "score": 114,
+            "record": "15-14",
+            "periods": [
+              30,
+              25,
+              30,
+              29
+            ]
+          },
+          "headline": "Miller i Reid niosą Hornets",
+          "recap": [
+            "Charlotte odskoczyło w trzeciej kwarcie (39:30) i prowadziło nawet 17 punktami. Orlando zdobyło wtedy 13 punktów z rzędu i zbliżyło się na 98:102, ale nie wyszło na prowadzenie.",
+            "Brandon Miller rzucił 35 punktów przy 13 z 21 z gry. Naz Reid trafił 6 z 9 trójek i miał 23 punkty oraz 9 zbiórek. Hornets trafili połowę z 36 rzutów za trzy, a ławka dała 57 punktów.",
+            "Desmond Bane zdobył dla Magic 28 punktów. Wendell Carter Jr. miał 10 przy 4 z 10 z gry, 5 faulach i bilansie −14."
+          ],
+          "top": [
+            {
+              "name": "Brandon Miller",
+              "team": "CHA",
+              "line": "35 pkt, 13/21 z gry, 4/7 za 3"
+            },
+            {
+              "name": "Naz Reid",
+              "team": "CHA",
+              "line": "23 pkt, 9 zb., 4 as., 6/9 za 3"
+            },
+            {
+              "name": "Desmond Bane",
+              "team": "ORL",
+              "line": "28 pkt, 4 as., 8/17 z gry"
+            },
+            {
+              "name": "Jalen Suggs",
+              "team": "ORL",
+              "line": "15 pkt, 9 as., 7 zb."
+            }
+          ],
+          "weak": [
+            {
+              "name": "Wendell Carter Jr.",
+              "team": "ORL",
+              "line": "10 pkt, 4/10 z gry, 5 fauli"
+            },
+            {
+              "name": "Coby White",
+              "team": "CHA",
+              "line": "7 pkt, 1/6 z gry"
+            },
+            {
+              "name": "Grayson Allen",
+              "team": "CHA",
+              "line": "0 pkt, 0/4 z gry"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "53,7%",
+              "home": "46,3%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "50,0%",
+              "home": "39,0%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "37",
+              "home": "39"
+            },
+            {
+              "label": "Asysty",
+              "away": "32",
+              "home": "28"
+            },
+            {
+              "label": "Straty",
+              "away": "10",
+              "home": "13"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "42",
+              "home": "40"
+            }
+          ],
+          "events": [],
+          "absent": [
+            "Moussa Diabaté (CHA): objawy wstrząśnienia mózgu",
+            "Kon Knueppel (CHA): mięsień dwugłowy"
+          ]
+        },
+        {
+          "id": "okc-nop",
+          "away": {
+            "abbr": "OKC",
+            "name": "Oklahoma City Thunder",
+            "score": 108,
+            "record": "16-14",
+            "periods": [
+              30,
+              30,
+              23,
+              25
+            ]
+          },
+          "home": {
+            "abbr": "NOP",
+            "name": "New Orleans Pelicans",
+            "score": 98,
+            "record": "8-24",
+            "periods": [
+              28,
+              25,
+              27,
+              18
+            ]
+          },
+          "headline": "Mara prowadzi Thunder w Nowym Orleanie",
+          "recap": [
+            "Thunder prowadzili już 16 punktami, ale Pelicans wygrali trzecią kwartę i przed ostatnią było tylko 83:80. W czwartej gospodarze zdobyli 18 punktów i mecz im uciekł.",
+            "Debiutant Aday Mara był najlepszy na parkiecie: 25 punktów, 7 zbiórek, 7 asyst i 3 bloki przy 11 z 15 z gry. Jared McCain dodał 22 punkty, a Shai Gilgeous-Alexander 20.",
+            "Jeremiah Fears miał dla Nowego Orleanu 24 punkty i 6 asyst. Jalen Green trafił 8 z 21 rzutów i miał bilans −22, a Michael Porter Jr. 5 z 14."
+          ],
+          "top": [
+            {
+              "name": "Aday Mara",
+              "team": "OKC",
+              "line": "25 pkt, 7 zb., 7 as., 3 bl., 11/15 z gry"
+            },
+            {
+              "name": "Jeremiah Fears",
+              "team": "NOP",
+              "line": "24 pkt, 6 as., 5 zb., 9/13 z gry"
+            },
+            {
+              "name": "Jared McCain",
+              "team": "OKC",
+              "line": "22 pkt, 5 zb., 9/16 z gry, 4/10 za 3"
+            },
+            {
+              "name": "Isaiah Hartenstein",
+              "team": "OKC",
+              "line": "13 pkt, 11 zb., 6 as., 6/9 z gry"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Jalen Green",
+              "team": "NOP",
+              "line": "19 pkt, 8/21 z gry, bilans −22"
+            },
+            {
+              "name": "Michael Porter Jr.",
+              "team": "NOP",
+              "line": "11 pkt, 5/14 z gry, bilans −19"
+            },
+            {
+              "name": "Yves Missi",
+              "team": "NOP",
+              "line": "2 pkt, 0/4 z gry, bilans −19"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "52,4%",
+              "home": "43,8%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "37,5%",
+              "home": "30,0%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "47",
+              "home": "41"
+            },
+            {
+              "label": "Asysty",
+              "away": "32",
+              "home": "21"
+            },
+            {
+              "label": "Straty",
+              "away": "14",
+              "home": "10"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "56",
+              "home": "46"
+            }
+          ],
+          "events": [],
+          "absent": []
+        },
+        {
+          "id": "min-mil",
+          "away": {
+            "abbr": "MIN",
+            "name": "Minnesota Timberwolves",
+            "score": 104,
+            "record": "21-10",
+            "periods": [
+              28,
+              23,
+              35,
+              18
+            ]
+          },
+          "home": {
+            "abbr": "MIL",
+            "name": "Milwaukee Bucks",
+            "score": 96,
+            "record": "5-27",
+            "periods": [
+              31,
+              16,
+              24,
+              25
+            ]
+          },
+          "headline": "Gobert: 23 punkty, 18 zbiórek i 13 pudeł z linii",
+          "recap": [
+            "Minnesota przejęła mecz w trzeciej kwarcie, wygranej 35:24, i weszła w ostatnią z prowadzeniem 86:71. Bucks odrabiali, ale zatrzymali się na ośmiu punktach.",
+            "Rudy Gobert trafił 9 z 10 rzutów z gry i zebrał 18 piłek. Na linii miał 5 z 18, a cała drużyna 11 z 28. Jonathan Kuminga dołożył 23 punkty.",
+            "Kel'el Ware odpowiedział 19 punktami i 19 zbiórkami. Milwaukee przegrało jednak na dystansie: 9 z 40 za trzy. Brayden Burries trafił 5 z 18 rzutów."
+          ],
+          "top": [
+            {
+              "name": "Rudy Gobert",
+              "team": "MIN",
+              "line": "23 pkt, 18 zb., 9/10 z gry, 5/18 wolne"
+            },
+            {
+              "name": "Kel'el Ware",
+              "team": "MIL",
+              "line": "19 pkt, 19 zb., 8/13 z gry"
+            },
+            {
+              "name": "Jonathan Kuminga",
+              "team": "MIN",
+              "line": "23 pkt, 8 zb., 9/14 z gry"
+            },
+            {
+              "name": "Kyle Kuzma",
+              "team": "MIL",
+              "line": "23 pkt, 6 zb., 4 as., 10/19 z gry"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Brayden Burries",
+              "team": "MIL",
+              "line": "15 pkt, 5/18 z gry"
+            },
+            {
+              "name": "Jaden McDaniels",
+              "team": "MIN",
+              "line": "9 pkt, 4/14 z gry, 0/6 za 3"
+            },
+            {
+              "name": "LaMelo Ball",
+              "team": "MIN",
+              "line": "11 pkt, 8 as., ale 6 strat"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "47,7%",
+              "home": "39,4%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "24,3%",
+              "home": "22,5%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "52",
+              "home": "48"
+            },
+            {
+              "label": "Asysty",
+              "away": "26",
+              "home": "21"
+            },
+            {
+              "label": "Straty",
+              "away": "15",
+              "home": "15"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "66",
+              "home": "52"
+            }
+          ],
+          "events": [
+            "Pete Nance (MIL) zszedł za 6 fauli"
+          ],
+          "absent": []
+        },
+        {
+          "id": "tor-mem",
+          "away": {
+            "abbr": "TOR",
+            "name": "Toronto Raptors",
+            "score": 104,
+            "record": "12-18",
+            "periods": [
+              28,
+              24,
+              24,
+              28
+            ]
+          },
+          "home": {
+            "abbr": "MEM",
+            "name": "Memphis Grizzlies",
+            "score": 141,
+            "record": "21-11",
+            "periods": [
+              41,
+              34,
+              33,
+              33
+            ]
+          },
+          "headline": "Memphis trafia 64% i rozbija Raptors",
+          "recap": [
+            "Grizzlies prowadzili od początku do końca. Po pierwszej kwarcie było 41:28, do przerwy 75:52, a największa przewaga wyniosła 42 punkty.",
+            "Memphis trafiło 64,4% rzutów i 22 z 40 trójek, a po stratach rywali zdobyło 38 punktów. Cedric Coward rzucił 24 punkty, Cam Spencer miał 21 i 11 asyst, a Jerami Grant trafił wszystkie 6 rzutów, w tym 5 za trzy.",
+            "W Toronto wyróżnił się tylko Nate Bittle (20 punktów, 6 z 7 za trzy). Allen Graves nie trafił żadnego z 5 rzutów i miał bilans −33."
+          ],
+          "top": [
+            {
+              "name": "Cam Spencer",
+              "team": "MEM",
+              "line": "21 pkt, 11 as., 3 prz., 7/12 z gry"
+            },
+            {
+              "name": "Cedric Coward",
+              "team": "MEM",
+              "line": "24 pkt, 7/11 z gry, 5/8 za 3"
+            },
+            {
+              "name": "Jerami Grant",
+              "team": "MEM",
+              "line": "19 pkt, 6/6 z gry, 5/5 za 3"
+            },
+            {
+              "name": "Nate Bittle",
+              "team": "TOR",
+              "line": "20 pkt, 7/9 z gry, 6/7 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Allen Graves",
+              "team": "TOR",
+              "line": "3 pkt, 0/5 z gry, bilans −33"
+            },
+            {
+              "name": "Ja'Kobe Walter",
+              "team": "TOR",
+              "line": "5 pkt, 1/5 z gry, bilans −23"
+            },
+            {
+              "name": "Jamal Shead",
+              "team": "TOR",
+              "line": "14 pkt, 4/11 z gry, bilans −24"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "42,5%",
+              "home": "64,4%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "38,1%",
+              "home": "55,0%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "33",
+              "home": "36"
+            },
+            {
+              "label": "Asysty",
+              "away": "25",
+              "home": "33"
+            },
+            {
+              "label": "Straty",
+              "away": "19",
+              "home": "18"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "36",
+              "home": "46"
+            }
+          ],
+          "events": [],
+          "absent": []
+        },
+        {
+          "id": "ind-phx",
+          "away": {
+            "abbr": "IND",
+            "name": "Indiana Pacers",
+            "score": 111,
+            "record": "13-17",
+            "periods": [
+              20,
+              32,
+              38,
+              21
+            ]
+          },
+          "home": {
+            "abbr": "PHX",
+            "name": "Phoenix Suns",
+            "score": 82,
+            "record": "15-15",
+            "periods": [
+              35,
+              14,
+              18,
+              15
+            ]
+          },
+          "headline": "Pacers odrabiają 19 punktów i wygrywają o 29",
+          "recap": [
+            "Phoenix prowadziło 30:11 i wygrało pierwszą kwartę 35:20. Resztę meczu przegrało 47:91. Indiana wyszła na prowadzenie jeszcze przed przerwą (52:49), a trzecią kwartę wygrała 38:18.",
+            "Obi Toppin zdobył 25 punktów w niecałe 23 minuty (5 z 9 za trzy). Aaron Nesmith trafił 7 z 8 rzutów i dodał 24 punkty, a Pascal Siakam 20.",
+            "Devin Booker rzucił 26 punktów, ale przy 7 z 20 z gry. Dejounte Murray miał 3 punkty i 6 strat w 17 minut."
+          ],
+          "top": [
+            {
+              "name": "Aaron Nesmith",
+              "team": "IND",
+              "line": "24 pkt, 7/8 z gry, 3/3 za 3"
+            },
+            {
+              "name": "Obi Toppin",
+              "team": "IND",
+              "line": "25 pkt, 5 zb., 10/15 z gry, 5/9 za 3"
+            },
+            {
+              "name": "Pascal Siakam",
+              "team": "IND",
+              "line": "20 pkt, 8 zb., 7/13 z gry"
+            },
+            {
+              "name": "Devin Booker",
+              "team": "PHX",
+              "line": "26 pkt, 7/20 z gry, 10/11 wolne"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Dejounte Murray",
+              "team": "PHX",
+              "line": "3 pkt, 1/5 z gry, 6 strat"
+            },
+            {
+              "name": "Kelly Oubre Jr.",
+              "team": "IND",
+              "line": "6 pkt, 2/10 z gry"
+            },
+            {
+              "name": "Miles Bridges",
+              "team": "PHX",
+              "line": "8 pkt, 2/8 z gry"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "50,6%",
+              "home": "37,2%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "44,0%",
+              "home": "26,9%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "49",
+              "home": "35"
+            },
+            {
+              "label": "Asysty",
+              "away": "27",
+              "home": "14"
+            },
+            {
+              "label": "Straty",
+              "away": "18",
+              "home": "17"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "52",
+              "home": "38"
+            }
+          ],
+          "events": [],
+          "absent": []
+        }
+      ],
+      "next": [
+        {
+          "league": "NBA",
+          "kickoff": "2026-12-25T18:00+01:00",
+          "home": "New York Knicks",
+          "away": "San Antonio Spurs"
+        },
+        {
+          "league": "NBA",
+          "kickoff": "2026-12-25T20:30+01:00",
+          "home": "Boston Celtics",
+          "away": "Miami Heat"
+        },
+        {
+          "league": "NBA",
+          "kickoff": "2026-12-25T23:00+01:00",
+          "home": "Los Angeles Lakers",
+          "away": "Philadelphia 76ers"
+        },
+        {
+          "league": "NBA",
+          "kickoff": "2026-12-26T02:00+01:00",
+          "home": "Minnesota Timberwolves",
+          "away": "Oklahoma City Thunder"
+        },
+        {
+          "league": "NBA",
+          "kickoff": "2026-12-26T04:30+01:00",
+          "home": "Golden State Warriors",
+          "away": "Denver Nuggets"
+        }
+      ],
+      "complete": true
+    },
+    "football": {
+      "ucl": {
+        "matches": [],
+        "last": [
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2026-12-08T18:45+01:00",
+            "home": "Viking",
+            "away": "Feyenoord",
+            "id": "Viking-Feyenoord",
+            "homeScore": 3,
+            "awayScore": 2,
+            "goals": [],
+            "red": [],
+            "recap": [],
+            "stats": []
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2026-12-08T18:45+01:00",
+            "home": "Villarreal",
+            "away": "Sabah",
+            "id": "Villarreal-Sabah",
+            "homeScore": 4,
+            "awayScore": 2,
+            "goals": [],
+            "red": [],
+            "recap": [],
+            "stats": []
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2026-12-08T21:00+01:00",
+            "home": "AEK Ateny",
+            "away": "Galatasaray",
+            "id": "AEK Ateny-Galatasaray",
+            "homeScore": 3,
+            "awayScore": 3,
+            "goals": [],
+            "red": [],
+            "recap": [],
+            "stats": []
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2026-12-08T21:00+01:00",
+            "home": "Roma",
+            "away": "Sporting",
+            "id": "Roma-Sporting",
+            "homeScore": 0,
+            "awayScore": 0,
+            "goals": [],
+            "red": [],
+            "recap": [],
+            "stats": []
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2026-12-08T21:00+01:00",
+            "home": "Aston Villa",
+            "away": "PSG",
+            "id": "Aston Villa-PSG",
+            "homeScore": 1,
+            "awayScore": 1,
+            "goals": [],
+            "red": [],
+            "recap": [],
+            "stats": []
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2026-12-08T21:00+01:00",
+            "home": "FC Barcelona",
+            "away": "Manchester City",
+            "id": "FC Barcelona-Manchester City",
+            "homeScore": 2,
+            "awayScore": 1,
+            "goals": [],
+            "red": [],
+            "recap": [],
+            "stats": []
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2026-12-08T21:00+01:00",
+            "home": "Bayern Monachium",
+            "away": "Slavia Praga",
+            "id": "Bayern Monachium-Slavia Praga",
+            "homeScore": 3,
+            "awayScore": 5,
+            "goals": [],
+            "red": [],
+            "recap": [],
+            "stats": []
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2026-12-08T21:00+01:00",
+            "home": "Manchester United",
+            "away": "RB Leipzig",
+            "id": "Manchester United-RB Leipzig",
+            "homeScore": 1,
+            "awayScore": 1,
+            "goals": [],
+            "red": [],
+            "recap": [],
+            "stats": []
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2026-12-08T21:00+01:00",
+            "home": "Napoli",
+            "away": "Club Brugge",
+            "id": "Napoli-Club Brugge",
+            "homeScore": 2,
+            "awayScore": 1,
+            "goals": [],
+            "red": [],
+            "recap": [],
+            "stats": []
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2026-12-09T18:45+01:00",
+            "home": "Real Betis",
+            "away": "Como",
+            "id": "Real Betis-Como",
+            "homeScore": 0,
+            "awayScore": 0,
+            "goals": [],
+            "red": [],
+            "recap": [],
+            "stats": []
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2026-12-09T18:45+01:00",
+            "home": "Slovan Bratysława",
+            "away": "Szachtar Donieck",
+            "id": "Slovan Bratysława-Szachtar Donieck",
+            "homeScore": 0,
+            "awayScore": 3,
+            "goals": [],
+            "red": [],
+            "recap": [],
+            "stats": []
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2026-12-09T21:00+01:00",
+            "home": "Arsenal",
+            "away": "Real Madryt",
+            "id": "Arsenal-Real Madryt",
+            "homeScore": 2,
+            "awayScore": 4,
+            "goals": [],
+            "red": [],
+            "recap": [],
+            "stats": []
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2026-12-09T21:00+01:00",
+            "home": "Borussia Dortmund",
+            "away": "Inter Mediolan",
+            "id": "Borussia Dortmund-Inter Mediolan",
+            "homeScore": 2,
+            "awayScore": 1,
+            "goals": [],
+            "red": [],
+            "recap": [],
+            "stats": []
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2026-12-09T21:00+01:00",
+            "home": "LASK",
+            "away": "Fenerbahçe",
+            "id": "LASK-Fenerbahçe",
+            "homeScore": 2,
+            "awayScore": 2,
+            "goals": [],
+            "red": [],
+            "recap": [],
+            "stats": []
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2026-12-09T21:00+01:00",
+            "home": "Liverpool",
+            "away": "Porto",
+            "id": "Liverpool-Porto",
+            "homeScore": 1,
+            "awayScore": 2,
+            "goals": [],
+            "red": [],
+            "recap": [],
+            "stats": []
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2026-12-09T21:00+01:00",
+            "home": "PSV",
+            "away": "Atlético Madryt",
+            "id": "PSV-Atlético Madryt",
+            "homeScore": 1,
+            "awayScore": 1,
+            "goals": [],
+            "red": [],
+            "recap": [],
+            "stats": []
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2026-12-09T21:00+01:00",
+            "home": "Lens",
+            "away": "Bodø/Glimt",
+            "id": "Lens-Bodø/Glimt",
+            "homeScore": 4,
+            "awayScore": 0,
+            "goals": [],
+            "red": [],
+            "recap": [],
+            "stats": []
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2026-12-09T21:00+01:00",
+            "home": "VfB Stuttgart",
+            "away": "Lille",
+            "id": "VfB Stuttgart-Lille",
+            "homeScore": 0,
+            "awayScore": 1,
+            "goals": [],
+            "red": [],
+            "recap": [],
+            "stats": []
+          }
+        ],
+        "next": [
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-19T18:45+01:00",
+            "home": "Bodø/Glimt",
+            "away": "Atlético Madryt"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-19T18:45+01:00",
+            "home": "Galatasaray",
+            "away": "Feyenoord"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-19T21:00+01:00",
+            "home": "AEK Ateny",
+            "away": "Roma"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-19T21:00+01:00",
+            "home": "Aston Villa",
+            "away": "Borussia Dortmund"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-19T21:00+01:00",
+            "home": "Inter Mediolan",
+            "away": "Liverpool"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-19T21:00+01:00",
+            "home": "Porto",
+            "away": "Slavia Praga"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-19T21:00+01:00",
+            "home": "Lille",
+            "away": "Slovan Bratysława"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-19T21:00+01:00",
+            "home": "Real Madryt",
+            "away": "LASK"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-19T21:00+01:00",
+            "home": "VfB Stuttgart",
+            "away": "Club Brugge"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-20T18:45+01:00",
+            "home": "Fenerbahçe",
+            "away": "Villarreal"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-20T18:45+01:00",
+            "home": "Sabah",
+            "away": "Napoli"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-20T21:00+01:00",
+            "home": "Como",
+            "away": "PSG"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-20T21:00+01:00",
+            "home": "Manchester United",
+            "away": "Bayern Monachium"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-20T21:00+01:00",
+            "home": "RB Leipzig",
+            "away": "Szachtar Donieck"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-20T21:00+01:00",
+            "home": "Lens",
+            "away": "Manchester City"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-20T21:00+01:00",
+            "home": "Real Betis",
+            "away": "Arsenal"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-20T21:00+01:00",
+            "home": "Sporting",
+            "away": "FC Barcelona"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-20T21:00+01:00",
+            "home": "Viking",
+            "away": "PSV"
+          }
+        ],
+        "table": [
+          {
+            "pos": 1,
+            "team": "Real Madryt",
+            "played": 6,
+            "pts": 18
+          },
+          {
+            "pos": 2,
+            "team": "FC Barcelona",
+            "played": 6,
+            "pts": 15
+          },
+          {
+            "pos": 3,
+            "team": "PSG",
+            "played": 6,
+            "pts": 14
+          },
+          {
+            "pos": 4,
+            "team": "Como",
+            "played": 6,
+            "pts": 13
+          },
+          {
+            "pos": 5,
+            "team": "Real Betis",
+            "played": 6,
+            "pts": 13
+          },
+          {
+            "pos": 6,
+            "team": "Borussia Dortmund",
+            "played": 6,
+            "pts": 13
+          },
+          {
+            "pos": 7,
+            "team": "Liverpool",
+            "played": 6,
+            "pts": 12
+          },
+          {
+            "pos": 8,
+            "team": "Sporting",
+            "played": 6,
+            "pts": 11
+          }
+        ]
+      },
+      "clubs": {
+        "real": {
+          "name": "Real Madryt",
+          "last": {
+            "league": "La Liga",
+            "kickoff": "2026-12-20T21:00+01:00",
+            "home": "Deportivo",
+            "away": "Real Madryt",
+            "id": "Deportivo-Real Madryt",
+            "homeScore": 0,
+            "awayScore": 3,
+            "goals": [
+              {
+                "side": "away",
+                "who": "Kylian Mbappé",
+                "min": "20'",
+                "note": "rzut karny"
+              },
+              {
+                "side": "away",
+                "who": "Kylian Mbappé",
+                "min": "65'",
+                "note": ""
+              },
+              {
+                "side": "away",
+                "who": "Jude Bellingham",
+                "min": "78'",
+                "note": ""
+              }
+            ],
+            "red": [],
+            "recap": [
+              "Mbappé miał udział we wszystkich trzech golach. Najpierw wykorzystał rzut karny, po przerwie podwyższył po podaniu Ardy Gülera, a na koniec sam obsłużył Bellinghama.",
+              "Deportivo miało swoje okazje i oddało więcej celnych strzałów, lecz Thibaut Courtois nie dał się pokonać. Real kończy rok z 8 punktami straty do Barcelony."
+            ],
+            "stats": [
+              {
+                "label": "Posiadanie piłki",
+                "home": "44%",
+                "away": "56%"
+              },
+              {
+                "label": "Gole oczekiwane (xG)",
+                "home": "1,26",
+                "away": "3,14"
+              },
+              {
+                "label": "Faule",
+                "home": "17",
+                "away": "10"
+              }
+            ]
+          },
+          "next": [
+            {
+              "league": "La Liga",
+              "kickoff": "2027-01-03T16:15+01:00",
+              "home": "Real Madryt",
+              "away": "Getafe"
+            },
+            {
+              "league": "Liga Mistrzów",
+              "kickoff": "2027-01-19T21:00+01:00",
+              "home": "Real Madryt",
+              "away": "LASK"
+            }
+          ],
+          "news": [
+            {
+              "title": "Militão nie odejdzie w styczniu",
+              "text": "Fabrizio Romano podaje, że Real nie planuje sprzedaży Édera Militão w zimowym oknie. Zainteresowany był Manchester United, ale klub zamknął temat. Obrońcę wysoko ceni trener José Mourinho.",
+              "source": "Przegląd Sportowy",
+              "url": "https://przegladsportowy.onet.pl/pilka-nozna/laliga/real-madryt-podjal-decyzje-w-sprawie-transferu-gwiazdy/777vdp3"
+            },
+            {
+              "title": "Arsenal może wrócić po Viníciusa",
+              "text": "Według Sky Sports angielski klub rozważa kolejne podejście już w styczniu. Real miałby dopuszczać rozwiązanie, które zaczyna się od wypożyczenia. To doniesienia prasowe, żaden klub ich nie potwierdził.",
+              "source": "RealMadryt.pl",
+              "url": "https://www.realmadryt.pl/news/155181-feliz-navidad-y-prospero-ano-nuevo"
+            },
+            {
+              "title": "Mastantuono może wcześniej wrócić z Fiorentiny",
+              "text": "Romano zapowiada rozmowy z włoskim klubem o przyszłości Franco Mastantuono. Ani piłkarz, ani Real nie chcą, żeby siedział na ławce. Możliwe jest skrócenie wypożyczenia.",
+              "source": "RealMadryt.pl",
+              "url": "https://www.realmadryt.pl/"
+            },
+            {
+              "title": "Real liderem kontuzji w Europie",
+              "text": "Raport firmy Howden wskazuje, że w poprzednim sezonie to Real poniósł przez urazy największe koszty spośród czołowych klubów kontynentu. Cała La Liga zanotowała 1221 kontuzji, najwięcej wśród badanych lig.",
+              "source": "RealMadryt.pl",
+              "url": "https://www.realmadryt.pl/news/155183-howden-w-poprzednim-sezonie-kontuzje-kosztowaly-real-madryt-najwiecej-w-europejskiej-czolowce"
+            }
+          ]
+        },
+        "barca": {
+          "name": "FC Barcelona",
+          "last": {
+            "league": "La Liga",
+            "kickoff": "2026-12-19T21:00+01:00",
+            "home": "FC Barcelona",
+            "away": "Real Sociedad",
+            "id": "FC Barcelona-Real Sociedad",
+            "homeScore": 3,
+            "awayScore": 0,
+            "goals": [
+              {
+                "side": "home",
+                "who": "Raphinha",
+                "min": "1'",
+                "note": ""
+              },
+              {
+                "side": "home",
+                "who": "Raphinha",
+                "min": "5'",
+                "note": ""
+              },
+              {
+                "side": "home",
+                "who": "João Cancelo",
+                "min": "51'",
+                "note": ""
+              }
+            ],
+            "red": [
+              {
+                "side": "home",
+                "who": "Gerard Martín",
+                "min": "38'",
+                "note": ""
+              }
+            ],
+            "recap": [
+              "Po pięciu minutach było 2:0, oba gole strzelił Raphinha. Od 38. minuty Barcelona grała w dziesięciu po czerwonej kartce Gerarda Martína, a mimo to podwyższyła: João Cancelo trafił z dystansu po podaniu Raphinhi.",
+              "Raphinha ma już 24 gole i prowadzi w klasyfikacji strzelców La Ligi. Barcelona kończy rok na pierwszym miejscu."
+            ],
+            "stats": [
+              {
+                "label": "Posiadanie piłki",
+                "home": "61%",
+                "away": "39%"
+              },
+              {
+                "label": "Strzały",
+                "home": "20",
+                "away": "11"
+              }
+            ]
+          },
+          "next": [
+            {
+              "league": "La Liga",
+              "kickoff": "2027-01-02T21:00+01:00",
+              "home": "Espanyol",
+              "away": "FC Barcelona"
+            },
+            {
+              "league": "Liga Mistrzów",
+              "kickoff": "2027-01-20T21:00+01:00",
+              "home": "Sporting",
+              "away": "FC Barcelona"
+            }
+          ],
+          "news": [
+            {
+              "title": "Marc Bernal podpisał kontrakt do 2031 roku",
+              "text": "Klub oficjalnie ogłosił nową umowę pomocnika. Bernal wywalczył w tym sezonie miejsce w pierwszej drużynie.",
+              "source": "Yahoo Sports",
+              "url": "https://sports.yahoo.com/soccer/articles/fc-barcelona-news-24-december-100000160.html"
+            },
+            {
+              "title": "Szczęsny: to raczej mój ostatni rok w Barcelonie",
+              "text": "Wojciech Szczęsny przyznał, że zbliża się do końca kariery i ten sezon będzie prawdopodobnie jego ostatnim w Katalonii. Jego wypowiedź przytacza „Marca”.",
+              "source": "Barca Blaugranes",
+              "url": "https://www.barcablaugranes.com/barcelona-news/141711/fc-barcelona-news-24-december-2026-marc-bernal-agrees-contract-extension-luis-enrique-hansi-flick"
+            },
+            {
+              "title": "Derby z Espanyolem bez Gerarda Martína",
+              "text": "Obrońca odcierpi jeden mecz zawieszenia za czerwoną kartkę z Realem Sociedad. Derby odbędą się 2 stycznia o 21:00.",
+              "source": "Barca Blaugranes",
+              "url": "https://www.barcablaugranes.com/barcelona-news/141711/fc-barcelona-news-24-december-2026-marc-bernal-agrees-contract-extension-luis-enrique-hansi-flick"
+            },
+            {
+              "title": "Luis Enrique nie wróci do Barcelony",
+              "text": "Trener wykluczył powrót na ławkę klubu, z którym zdobywał trofea. Tłumaczy, że przyzwyczaił się do pracy przy innych możliwościach finansowych.",
+              "source": "Infobae",
+              "url": "https://www.infobae.com/espana/agencias/2026/12/23/jueves-24-de-diciembre-de-2026/"
+            }
+          ]
+        }
+      },
+      "laliga": [
+        {
+          "pos": 1,
+          "team": "FC Barcelona",
+          "played": 18,
+          "pts": 51
+        },
+        {
+          "pos": 2,
+          "team": "Real Madryt",
+          "played": 18,
+          "pts": 43
+        },
+        {
+          "pos": 3,
+          "team": "Atlético Madryt",
+          "played": 18,
+          "pts": 38
+        },
+        {
+          "pos": 4,
+          "team": "Real Betis",
+          "played": 17,
+          "pts": 31
+        },
+        {
+          "pos": 5,
+          "team": "Sevilla",
+          "played": 17,
+          "pts": 29
+        },
+        {
+          "pos": 6,
+          "team": "Athletic Bilbao",
+          "played": 17,
+          "pts": 27
+        }
+      ],
+      "complete": true
+    }
+  }
 }

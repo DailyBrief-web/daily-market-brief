@@ -9,11 +9,11 @@ Glowny skrypt - uruchamiany codziennie przez GitHub Actions.
 """
 import json
 import os
-import re
 from datetime import date, datetime
 
-from fetch_news import build_news_sections
-from fetch_stocks import fetch_all_stocks, fetch_indices
+from fetch_news import build_news_sections, short_title
+from fetch_sports import build_sports
+from fetch_stocks import fetch_all_stocks, fetch_indices, missing_indices
 from trading_calendar import session_status
 
 DATA_DIR = os.path.join(os.path.dirname(__file__), "..", "data")
@@ -24,48 +24,21 @@ WORLD_STOCK_LIST = ['TSM','SMSN','MC','NVO','NESN','TM','SAP','BABA','AZN','AAPL
                      'MSFT','TSLA','AVGO','LLY','JPM','WMT','PLTR','NFLX','ORCL','COST']
 
 
-def first_n_sentences(text: str, n: int = 2) -> str:
-    """Wyciaga pierwsze N pelnych zdan z tekstu - uzywane do tytulu, zeby nie
-    ucinac w polowie slowa i nie doklejac wielokropka."""
-    matches = re.findall(r"[^.!?]*[.!?]", text)
-    if not matches:
-        return text.strip()
-    return "".join(matches[:n]).strip()
+NEWS_KEYS = ["politicaUS", "politicaPolska", "politicaEurope",
+             "economyUS", "economyEU", "economyIntl", "marketNews"]
 
 
-def pick_title(news: dict, is_trading_day: bool) -> tuple[str, str | None]:
-    """Wybiera tytul glowny z pierwszej niepustej kategorii wg priorytetu -
-    dzieki temu w dni bez sesji gieldowej (weekendy) tytul moze pochodzic
-    z polityki/gospodarki, zamiast zawsze byc nudnym "Gieldy zamkniete"."""
-    if is_trading_day:
-        priority = [
-            ("marketNews", "💼 Giełda — Wiadomości rynkowe"),
-            ("politicaPolska", "🏛️ Polityka — Polska"),
-            ("politicaUS", "🏛️ Polityka — USA"),
-            ("politicaEurope", "🏛️ Polityka — Europa"),
-            ("economyEU", "📊 Gospodarka — UE i Polska"),
-            ("economyUS", "📊 Gospodarka — USA"),
-            ("economyIntl", "📊 Gospodarka — Międzynarodowe"),
-        ]
-    else:
-        priority = [
-            ("politicaPolska", "🏛️ Polityka — Polska"),
-            ("politicaUS", "🏛️ Polityka — USA"),
-            ("politicaEurope", "🏛️ Polityka — Europa"),
-            ("economyEU", "📊 Gospodarka — UE i Polska"),
-            ("economyUS", "📊 Gospodarka — USA"),
-            ("economyIntl", "📊 Gospodarka — Międzynarodowe"),
-        ]
-
-    for category, label in priority:
-        items = news.get(category, [])
-        if items:
-            return first_n_sentences(items[0], n=2), label
-
-    # Nic nie znaleziono w zadnej kategorii - ostatnia linia obrony.
-    if not is_trading_day:
-        return "Gieldy zamkniete — brak dzisiejszej sesji", None
-    return "Podsumowanie dzisiejszej sesji", None
+def pick_title(news: dict, is_trading_day: bool) -> str:
+    """Tytul dnia to jedno krotkie zdanie (slogan). Gdy model go nie poda,
+    bierzemy tytul pierwszej wiadomosci z najwazniejszej niepustej kategorii."""
+    slogan = (news.get("slogan") or "").strip().rstrip(".")
+    if slogan:
+        return short_title(slogan, 80)
+    order = ["politicaPolska", "politicaUS", "politicaEurope", "economyEU", "economyUS", "economyIntl"]
+    for category in (["marketNews"] if is_trading_day else []) + order:
+        for item in news.get(category) or []:
+            return short_title(item["title"] if isinstance(item, dict) else item)
+    return "Dzień bez zapisanych wiadomości"
 
 
 def load_existing_brief(date_str: str) -> dict | None:
@@ -97,7 +70,7 @@ def build_brief_for_today() -> dict:
             existing and existing.get("tradingDay")
             and not is_empty(existing.get("marketNews"))
             and not is_empty(existing.get("myStocks"))
-            and not is_empty(existing.get("indices"))
+            and not missing_indices(existing.get("indices"))
         )
     else:
         already_complete = bool(
@@ -105,7 +78,9 @@ def build_brief_for_today() -> dict:
             and not is_empty(existing.get("politicaUS"))
             and not is_empty(existing.get("politicaPolska"))
         )
-    if already_complete:
+    sports = (existing or {}).get("sports") or {}
+    sports_complete = all((sports.get(k) or {}).get("complete") for k in ("nba", "football"))
+    if already_complete and sports_complete:
         print("Dzisiejszy brief jest juz kompletny - nic do zrobienia.")
         existing["complete"] = True
         return existing
@@ -119,10 +94,8 @@ def build_brief_for_today() -> dict:
         and not is_empty(existing.get("politicaPolska", []))
     )
     if has_existing_news:
-        news = {k: existing.get(k, []) for k in [
-            "politicaUS", "politicaPolska", "politicaEurope",
-            "economyUS", "economyEU", "economyIntl", "marketNews",
-        ]}
+        news = {k: existing.get(k, []) for k in NEWS_KEYS}
+        news["slogan"] = existing.get("title")
         print("Newsy z poprzedniej proby juz sa - pomijam ponowne pobieranie.")
     else:
         try:
@@ -159,19 +132,20 @@ def build_brief_for_today() -> dict:
                 print(f"UWAGA: nie udalo sie pobrac swiatowych spolek: {err}")
                 world_stocks = {}
 
-        if existing and not is_empty(existing.get("indices")):
+        if existing and not missing_indices(existing.get("indices")):
             indices = existing["indices"]
             print("Indeksy z poprzedniej proby juz sa - pomijam.")
         else:
             try:
-                indices = fetch_indices()
+                indices = fetch_indices(existing.get("indices") if existing else None)
             except Exception as err:
                 print(f"UWAGA: nie udalo sie pobrac indeksow: {err}")
                 indices = []
 
         market_news = news.get("marketNews", [])
 
-    title, title_source = pick_title(news, is_trading_day)
+    sports = build_sports(today, sports)
+    title = pick_title(news, is_trading_day)
 
     # "complete" = sa realne newsy (polityka USA + Polska), a w dni sesyjne
     # takze wiadomosci rynkowe. Frontend nie pokazuje niekompletnego dnia
@@ -185,7 +159,6 @@ def build_brief_for_today() -> dict:
         "date": today_str,
         "tradingDay": is_trading_day,
         "title": title,
-        "titleSource": title_source,
         "politicaUS": news.get("politicaUS", []),
         "politicaPolska": news.get("politicaPolska", []),
         "politicaEurope": news.get("politicaEurope", []),
@@ -196,6 +169,7 @@ def build_brief_for_today() -> dict:
         "myStocks": my_stocks,
         "worldStocks": world_stocks,
         "marketNews": market_news,
+        "sports": sports,
     }
 
 

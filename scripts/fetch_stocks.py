@@ -15,10 +15,13 @@ byc dostepne na darmowym planie - wtedy po prostu znikaja z wyniku (bez bledu
 calego skryptu), warto to zweryfikowac i ew. podmienic na amerykanskie odpowiedniki.
 """
 import json
+import re
 import time
 import urllib.request
 import urllib.error
 import os
+
+from gemini import GEMINI_URL
 
 # Twoje akcje - tickery Finnhub (przewaznie identyczne z popularnymi symbolami)
 MY_STOCK_SYMBOLS = {
@@ -37,14 +40,7 @@ WORLD_STOCK_SYMBOLS = {
     "PLTR": "PLTR", "NFLX": "NFLX", "ORCL": "ORCL", "COST": "COST",
 }
 
-# Nazwy indeksow, o ktore pytamy Gemini (z wlaczonym wyszukiwaniem w internecie -
-# patrz fetch_indices() i _ask_gemini_for_index() nizej). Nie probujemy juz
-# pobierac ich z Finnhub, bo darmowy plan i tak zwykle ich nie obejmuje.
-INDEX_SYMBOLS = {
-    "S&P 500": None,
-    "NASDAQ": None,
-    "WIG20": None,
-}
+INDEX_NAMES = ["S&P 500", "NASDAQ", "Dow Jones", "WIG20", "DAX"]
 
 BASE_URL = "https://finnhub.io/api/v1/quote"
 
@@ -98,12 +94,6 @@ def fetch_all_stocks(symbols: list[str]) -> dict:
     if set(symbols) <= set(MY_STOCK_SYMBOLS.keys()):
         return _fetch_group(MY_STOCK_SYMBOLS, api_key)
     return _fetch_group(WORLD_STOCK_SYMBOLS, api_key)
-
-
-GEMINI_URL = (
-    "https://generativelanguage.googleapis.com/v1beta/models/"
-    "gemini-3.6-flash:generateContent?key={api_key}"
-)
 
 
 def _ask_gemini_for_all_indices(names: list[str], gemini_api_key: str):
@@ -170,69 +160,108 @@ Zwroc WYLACZNIE czysty JSON (bez markdown, bez ```), w formacie:
     return data
 
 
-# Symbole indeksow na Stooq (darmowe CSV bez klucza) oraz zapasowe ETF-y z Finnhub
-# (SPY/QQQ sledza S&P 500/NASDAQ-100 - zmiana % jest niemal identyczna, ale
-# wartosc w punktach jest inna, wiec dla ETF-ow pokazujemy tylko procent).
-STOOQ_INDEX = {"S&P 500": "^spx", "NASDAQ": "^ndq", "WIG20": "wig20"}
-FINNHUB_INDEX_PROXY = {"S&P 500": "SPY", "NASDAQ": "QQQ"}
+# Indeksy: CNBC (jedno zapytanie o wszystkie) -> Yahoo -> Gemini z wyszukiwarka.
+# WIG20 czytamy z naglowkow w Google News: polskie serwisy codziennie publikuja
+# depesze "WIG20 na zamknieciu wyniosl 4116,81 pkt (1,00%)".
+CNBC_URL = (
+    "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol"
+    "?symbols={symbols}&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json"
+)
+CNBC_INDEX = {"S&P 500": ".SPX", "NASDAQ": ".IXIC", "Dow Jones": ".DJI", "DAX": ".GDAXI"}
+YAHOO_INDEX = {"S&P 500": "%5EGSPC", "NASDAQ": "%5EIXIC", "Dow Jones": "%5EDJI",
+               "DAX": "%5EGDAXI", "WIG20": "WIG20.WA"}
+WIG20_HEADLINE = re.compile(
+    r"WIG20 na zamkni\w+ wyni\w+\s+([\d\s\u00a0]+,\d+)\s*pkt\s*\(\s*([+-]?\d+,\d+)\s*%?\s*\)", re.I)
 
 
-def _stooq_index(symbol: str):
-    """Ostatnie dwa zamkniecia ze Stooq -> (wartosc, zmiana %) albo None."""
-    import csv, io
-    url = f"https://stooq.com/q/d/l/?s={symbol}&i=d"
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            rows = list(csv.DictReader(io.StringIO(resp.read().decode("utf-8", "replace"))))
-        rows = [r for r in rows if r.get("Close") not in (None, "", "null")]
-        if len(rows) < 2:
-            return None
-        last, prev = float(rows[-1]["Close"]), float(rows[-2]["Close"])
-        return last, (last / prev - 1) * 100
-    except Exception as err:
-        print(f"INFO (Stooq {symbol}): {err}")
-        return None
+def _get_text(url: str) -> str:
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        return resp.read().decode("utf-8", "replace")
 
 
-def _index_entry(name: str, value, pct: float) -> dict:
-    sign = "+" if pct >= 0 else ""
+def _number(text: str) -> float:
+    return float(re.sub(r"[%+,\s]", "", str(text)))
+
+
+def _cnbc_indices() -> dict:
+    """{nazwa: (wartosc, zmiana %)} dla indeksow, ktore CNBC zwrocil."""
+    data = json.loads(_get_text(CNBC_URL.format(symbols="%7C".join(CNBC_INDEX.values()))))
+    quotes = data["FormattedQuoteResult"]["FormattedQuote"]
+    by_symbol = {q.get("symbol"): q for q in quotes}
+    out = {}
+    for name, symbol in CNBC_INDEX.items():
+        q = by_symbol.get(symbol) or {}
+        try:
+            pct = 0.0 if q["change_pct"] == "UNCH" else _number(q["change_pct"])
+            out[name] = (_number(q["last"]), pct)
+        except (KeyError, ValueError):
+            print(f"INFO (CNBC): brak danych dla {name}")
+    return out
+
+
+def _yahoo_index(name: str) -> tuple[float, float]:
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{YAHOO_INDEX[name]}?range=5d&interval=1d"
+    result = json.loads(_get_text(url))["chart"]["result"][0]
+    closes = [c for c in result["indicators"]["quote"][0]["close"] if c]
+    return closes[-1], (closes[-1] / closes[-2] - 1) * 100
+
+
+def _wig20_from_headlines() -> tuple[float, float] | None:
+    from fetch_news import _fetch_rss, _google_news_rss
+    for headline in _fetch_rss(_google_news_rss('"WIG20 na zamknięciu wyniósł"')):
+        found = WIG20_HEADLINE.search(headline)
+        if found:
+            to_float = lambda t: float(re.sub(r"\s", "", t).replace(",", "."))
+            return to_float(found[1]), to_float(found[2])
+    return None
+
+
+def _index_entry(name: str, value: float, pct: float) -> dict:
     return {
         "name": name,
-        "value": value,
-        "change": f"{sign}{pct:.2f}%",
+        "value": f"{value:,.2f}".replace(",", " ").replace(".", ","),
+        "change": f"{pct:+.2f}%".replace(".", ","),
         "type": "up" if pct >= 0 else "down",
     }
 
 
-def fetch_indices() -> list[dict]:
-    """Indeksy BEZ Gemini (jego limit zuzywaja newsy): 1) Stooq, 2) ETF z Finnhub,
-    3) dopiero na koncu Gemini z wyszukiwaniem - tylko dla brakujacych indeksow."""
-    out, missing = {}, []
-    finnhub_key = os.environ.get("FINNHUB_API_KEY")
-    for name in INDEX_SYMBOLS:
-        res = _stooq_index(STOOQ_INDEX[name])
-        if res:
-            out[name] = _index_entry(name, f"{res[0]:,.2f}", res[1])
-            continue
-        proxy = FINNHUB_INDEX_PROXY.get(name)
-        if proxy and finnhub_key:
-            q = _fetch_quote(proxy, finnhub_key)
-            if q:
-                out[name] = _index_entry(name, f"ETF {proxy}", q.get("dp", 0) or 0)
-                continue
-        missing.append(name)
+def missing_indices(existing: list | None) -> list[str]:
+    """Indeksy bez prawdziwej wartosci (stare wpisy "ETF SPY" tez sie licza jako brak)."""
+    have = {i["name"] for i in existing or [] if not str(i["value"]).startswith("ETF")}
+    return [n for n in INDEX_NAMES if n not in have]
 
+
+def fetch_indices(existing: list | None = None) -> list[dict]:
+    out = {i["name"]: i for i in existing or [] if not str(i["value"]).startswith("ETF")}
+    try:
+        cnbc = _cnbc_indices()
+    except Exception as err:
+        print(f"INFO (CNBC): {err}")
+        cnbc = {}
+    for name in missing_indices(existing):
+        found = cnbc.get(name)
+        try:
+            if not found and name == "WIG20":
+                found = _wig20_from_headlines()
+            if not found:
+                found = _yahoo_index(name)
+        except Exception as err:
+            print(f"INFO (indeks {name}): {err}")
+        if found:
+            out[name] = _index_entry(name, *found)
+
+    left = [n for n in INDEX_NAMES if n not in out]
     gemini_key = os.environ.get("GEMINI_API_KEY")
-    if missing and gemini_key:
-        data = _ask_gemini_for_all_indices(missing, gemini_key)
-        for name in missing:
-            entry = data.get(name)
-            if entry and entry.get("value") is not None:
-                out[name] = _index_entry(name, f"{entry['value']:,.2f}", entry.get("change_pct") or 0)
+    if left and gemini_key:
+        data = _ask_gemini_for_all_indices(left, gemini_key)
+        for name in left:
+            entry = data.get(name) or {}
+            if entry.get("value") is not None and entry.get("change_pct") is not None:
+                out[name] = _index_entry(name, float(entry["value"]), float(entry["change_pct"]))
             else:
-                print(f"INFO (indeks '{name}'): brak wiarygodnych danych.")
-    return [out[n] for n in INDEX_SYMBOLS if n in out]
+                print(f"INFO (indeks {name}): brak wiarygodnych danych.")
+    return [out[n] for n in INDEX_NAMES if n in out]
 
 
 if __name__ == "__main__":

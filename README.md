@@ -5,7 +5,7 @@
 1. **GitHub Actions** odpala się codziennie o 22:00 UTC w dni robocze (`.github/workflows/daily-brief.yml`).
 2. Skrypt (`scripts/generate_brief.py`):
    - sprawdza czy dziś była sesja na NYSE/GPW (`scripts/trading_calendar.py`),
-   - jeśli tak — pobiera kursy akcji ze Stooq (`scripts/fetch_stocks.py`) i newsy podsumowane przez Gemini (`scripts/fetch_news.py`),
+   - jeśli tak — pobiera kursy akcji z Finnhub i indeksy z CNBC, Yahoo i nagłówków prasowych (`scripts/fetch_stocks.py`), sport z ESPN (`scripts/fetch_sports.py`) i newsy podsumowane przez Gemini (`scripts/fetch_news.py`),
    - jeśli nie — zapisuje pusty dzień z `tradingDay: false`,
    - zapisuje wynik jako `data/YYYY-MM-DD.json` i aktualizuje `data/manifest.json`.
 3. Workflow **commituje i pushuje** nowy plik do repo — to jest Twoje archiwum, raz zapisane, nigdy nie generowane ponownie.
@@ -34,7 +34,6 @@ Od tej pory system działa sam, codziennie. Otwierasz stronę na telefonie (moż
 
 ## Co warto poprawić / dostroić
 
-- **Mapowanie tickerów na Stooq** (`scripts/fetch_stocks.py`, słownik `STOOQ_MAP`) — kilka spółek spoza USA (np. SMSN, MC, NESN) ma mapowania "najlepszego przybliżenia". Warto zweryfikować symbole na stooq.com przed pierwszym uruchomieniem.
 - **Lista świąt giełdowych** (`scripts/trading_calendar.py`) jest wpisana ręcznie na 2026 rok — raz w roku trzeba ją zaktualizować.
 - **Źródła RSS** (`scripts/fetch_news.py`) — obecnie kilka dużych zachodnich agencji + PAP. Możesz dorzucić więcej polskich portali (np. Money.pl, Bankier.pl, Parkiet) — każdy ma darmowy RSS.
 - **Godzina uruchomienia** w workflow (`cron: '0 22 * * 1-5'`) — 22:00 UTC to ok. północ czasu polskiego latem / 23:00 zimą, czyli już po zamknięciu sesji US. Możesz przesunąć.
