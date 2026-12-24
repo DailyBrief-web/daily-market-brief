@@ -87,6 +87,12 @@
       "value": "4 116,81",
       "change": "+1,00%",
       "type": "up"
+    },
+    {
+      "name": "DAX",
+      "value": "26 305,62",
+      "change": "+1,41%",
+      "type": "up"
     }
   ],
   "myStocks": {
@@ -240,7 +246,298 @@
       "night": "2026-12-23",
       "games": [
         {
-          "id": "por-bos",
+          "id": "401910172",
+          "away": {
+            "abbr": "DET",
+            "name": "Detroit Pistons",
+            "score": 102,
+            "record": "17-13",
+            "periods": [
+              36,
+              29,
+              19,
+              18
+            ]
+          },
+          "home": {
+            "abbr": "ATL",
+            "name": "Atlanta Hawks",
+            "score": 129,
+            "record": "18-11",
+            "periods": [
+              39,
+              41,
+              28,
+              21
+            ]
+          },
+          "headline": "Atlanta Hawks pewnie pokonują Detroit Pistons",
+          "recap": [
+            "Atlanta Hawks nie oddała prowadzenia ani na moment przez całe spotkanie, osiągając przewagę wynoszącą nawet 30 punktów. Gospodarze już do przerwy prowadzili 80:65, a ich najdłuższa seria wyniosła 9 punktów z rzędu. Detroit Pistons nie zdołali nawiązać walki i ulegli różnicą 27 punktów.",
+            "Najlepszym strzelcem wygranych był Luguentz Dort, który zdobył 27 punktów, 9 zbiórek i 4 asysty przy skuteczności 7/11 z gry oraz 4/6 za 3. Wsparł go Onyeka Okongwu z dorobkiem 21 punktów i 5 zbiórek (7/11 z gry, 3/5 za 3). W ekipie tłoków wyróżnili się Kevin Huerter (12 punktów, 5 zbiórek, 7 asyst) oraz Ebuka Okorie (14 punktów, 4 zbiórki).",
+            "Brak wskazanych graczy w sekcji słabszych występów, jednak cała drużyna Detroit Pistons zaprezentowała słabą skuteczność z gry na poziomie 41% oraz zaledwie 23% w rzutach z dystansu. Gospodarze zdominowali także walkę na tablicach w stosunku 48 do 36 zbiórek."
+          ],
+          "top": [
+            {
+              "name": "Luguentz Dort",
+              "team": "ATL",
+              "line": "27 pkt, 9 zb., 4 as., 7/11 z gry, 4/6 za 3"
+            },
+            {
+              "name": "Onyeka Okongwu",
+              "team": "ATL",
+              "line": "21 pkt, 5 zb., 7/11 z gry, 3/5 za 3"
+            },
+            {
+              "name": "Kevin Huerter",
+              "team": "DET",
+              "line": "12 pkt, 5 zb., 7 as., 4/11 z gry, 2/6 za 3"
+            },
+            {
+              "name": "Ebuka Okorie",
+              "team": "DET",
+              "line": "14 pkt, 4 zb., 4/10 z gry, 0/4 za 3"
+            }
+          ],
+          "weak": [],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "41%",
+              "home": "59%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "23%",
+              "home": "48%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "36",
+              "home": "48"
+            },
+            {
+              "label": "Asysty",
+              "away": "26",
+              "home": "29"
+            },
+            {
+              "label": "Straty",
+              "away": "10",
+              "home": "13"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "52",
+              "home": "56"
+            }
+          ],
+          "events": [
+            "Luguentz Dort zanotował najwyższe w sezonie 27 punktów",
+            "Kingston Flemings został wykluczony z meczu po dwóch przewinieniach technicznych"
+          ],
+          "absent": [
+            "Aaron Wiggins (ATL)"
+          ]
+        },
+        {
+          "id": "401910173",
+          "away": {
+            "abbr": "CHA",
+            "name": "Charlotte Hornets",
+            "score": 129,
+            "record": "11-18",
+            "periods": [
+              31,
+              29,
+              39,
+              30
+            ]
+          },
+          "home": {
+            "abbr": "ORL",
+            "name": "Orlando Magic",
+            "score": 114,
+            "record": "15-14",
+            "periods": [
+              30,
+              25,
+              30,
+              29
+            ]
+          },
+          "headline": "Charlotte Hornets pokonują Orlando Magic dzięki świetnej skuteczności",
+          "recap": [
+            "Charlotte Hornets pokonali na wyjeździe Orlando Magic 129:114, prowadząc do przerwy 60:55. Choć gospodarze zanotowali w pewnym momencie serię 13:0 i wyszli na 3-punktowe prowadzenie, goście opanowali sytuację i powiększyli przewagę do maksymalnie 17 punktów. W całym meczu doszło do 4 zmian prowadzenia.",
+            "Liderem zespołu z Charlotte był Brandon Miller, który zdobył 35 punktów i 2 przechwyty przy skuteczności 13/21 z gry oraz 4/7 za trzy. Bardzo dobre spotkanie rozegrał również Naz Reid, uzyskując 23 punkty, 9 zbiórek, 4 asysty i 2 bloki (6/9 za trzy). Po stronie Orlando najwięcej punktów zgromadził Desmond Bane (28 punktów i 4 asysty), a Jalen Suggs dołożył 15 punktów, 7 zbiórek oraz 9 asyst.",
+            "Zespół z Orlando uległ rywalom głównie przez słabszą skuteczność z gry (46% przy 54% Hornets) oraz gorsze trafianie z dystansu (39% wobec 50% goście). Magic popełnili także 13 strat przy 10 pomyłkach rywali."
+          ],
+          "top": [
+            {
+              "name": "Brandon Miller",
+              "team": "CHA",
+              "line": "35 pkt, 2 prz., 13/21 z gry, 4/7 za 3"
+            },
+            {
+              "name": "Naz Reid",
+              "team": "CHA",
+              "line": "23 pkt, 9 zb., 4 as., 2 bl., 8/14 z gry, 6/9 za 3"
+            },
+            {
+              "name": "Desmond Bane",
+              "team": "ORL",
+              "line": "28 pkt, 4 as., 8/17 z gry, 4/11 za 3"
+            },
+            {
+              "name": "Jalen Suggs",
+              "team": "ORL",
+              "line": "15 pkt, 7 zb., 9 as., 4/10 z gry, 3/8 za 3"
+            }
+          ],
+          "weak": [],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "54%",
+              "home": "46%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "50%",
+              "home": "39%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "37",
+              "home": "39"
+            },
+            {
+              "label": "Asysty",
+              "away": "32",
+              "home": "28"
+            },
+            {
+              "label": "Straty",
+              "away": "10",
+              "home": "13"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "42",
+              "home": "40"
+            }
+          ],
+          "events": [
+            "Naz Reid trafił najwyższe w sezonie sześć rzutów za 3 punkty"
+          ],
+          "absent": []
+        },
+        {
+          "id": "401910174",
+          "away": {
+            "abbr": "CLE",
+            "name": "Cleveland Cavaliers",
+            "score": 125,
+            "record": "14-17",
+            "periods": [
+              40,
+              29,
+              27,
+              29
+            ]
+          },
+          "home": {
+            "abbr": "WSH",
+            "name": "Washington Wizards",
+            "score": 112,
+            "record": "11-20",
+            "periods": [
+              25,
+              36,
+              28,
+              23
+            ]
+          },
+          "headline": "Cleveland Cavaliers wygrywają z Washington Wizards po zaciętej końcówce",
+          "recap": [
+            "Cleveland Cavaliers pokonali Washington Wizards 125:112, mimo że gospodarze zdołali odrobić część strat i zmniejszyć dystans do jednego punktu w czwartej kwarcie. Goście, którzy prowadzili do przerwy 69:61 i budowali przewagę sięgającą 20 punktów, odpowiedzieli kluczową serią 10-2 w końcówce spotkania.",
+            "Najlepszym zawodnikiem Cavaliers był James Harden, zdobywca 26 punktów i 11 asyst (5/8 za trzy). Świetnie wspierał go Jarrett Allen, zanotowawszy 19 punktów i 11 zbiórek przy skuteczności 8/9 z gry. W barwach Wizards wyróżnił się Kyshawn George z 26 punktami i 5 asystami, a Bilal Coulibaly dołożył 15 punktów, 6 zbiórek i 3 bloki.",
+            "Po stronie gospodarzy poniżej oczekiwań zaprezentował się Trae Young, który zdobył co prawda 19 punktów i 6 asyst, ale trafił zaledwie 5 z 16 rzutów z gry (2/8 za trzy). W zespole zwycięzców słabszy dzień rzutowy miał Evan Mobley, trafiając 3 z 9 prób z gry i uzyskując 14 punktów oraz 10 zbiórek."
+          ],
+          "top": [
+            {
+              "name": "James Harden",
+              "team": "CLE",
+              "line": "26 pkt, 11 as., 8/15 z gry, 5/8 za 3, 4 strat"
+            },
+            {
+              "name": "Jarrett Allen",
+              "team": "CLE",
+              "line": "19 pkt, 11 zb., 8/9 z gry"
+            },
+            {
+              "name": "Kyshawn George",
+              "team": "WSH",
+              "line": "26 pkt, 5 as., 11/18 z gry, 3/6 za 3"
+            },
+            {
+              "name": "Bilal Coulibaly",
+              "team": "WSH",
+              "line": "15 pkt, 6 zb., 3 bl., 6/8 z gry, 3/5 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Trae Young",
+              "team": "WSH",
+              "line": "19 pkt, 6 as., 5/16 z gry, 2/8 za 3"
+            },
+            {
+              "name": "Evan Mobley",
+              "team": "CLE",
+              "line": "14 pkt, 10 zb., 4 as., 3/9 z gry"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "54%",
+              "home": "49%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "41%",
+              "home": "44%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "43",
+              "home": "31"
+            },
+            {
+              "label": "Asysty",
+              "away": "32",
+              "home": "26"
+            },
+            {
+              "label": "Straty",
+              "away": "12",
+              "home": "12"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "52",
+              "home": "36"
+            }
+          ],
+          "events": [
+            "James Harden wyprzedził Isiaha Thomasa i awansował na 10. miejsce w historii NBA pod względem liczby asyst",
+            "Cleveland Cavaliers wygrali trzeci mecz z rzędu"
+          ],
+          "absent": []
+        },
+        {
+          "id": "401910175",
           "away": {
             "abbr": "POR",
             "name": "Portland Trail Blazers",
@@ -267,61 +564,56 @@
               17
             ]
           },
-          "headline": "Tatum ratuje Boston, dziesiąta wygrana z rzędu",
+          "headline": "Boston Celtics pokonują Portland Trail Blazers po dogrywce",
           "recap": [
-            "Portland miało ten mecz w rękach dwa razy. W drugiej kwarcie Blazers zdobyli 16 punktów z rzędu i prowadzili do przerwy 51:40. W końcówce czwartej kwarty zaliczyli serię 11:0 i na 67 sekund przed końcem było 88:82.",
-            "Jayson Tatum wyrównał layupem na 2,8 sekundy przed syreną (90:90). W dogrywce, przy trzypunktowym prowadzeniu, uratował piłkę przed autem i trafił za trzy o tablicę. Derrick White zdobył w dogrywce 9 ze swoich 15 punktów, w tym ważne rzuty wolne.",
-            "Boston wygrał mimo 34,6% z gry, bo zebrał 26 piłek w ataku. Tatum trafił 9 z 27 rzutów i miał 7 strat, a Payton Pritchard 4 z 15. W Portland zawiódł Scoot Henderson: 2 z 12 z gry i 1 z 9 za trzy."
+            "Boston Celtics wygrali z Portland Trail Blazers 107:104 po dogrywce, odrabiając stratę wynoszącą maksymalnie 12 punktów. Do przerwy goście prowadzili 51:40, jednak Celtics zdominowali trzecią kwartę (28:15). W zaciętej dogrywce i końcówce regulaminowego czasu gry kluczowe punkty oraz rzuty wolne Derricka White'a przechyliły szalę zwycięstwa na stronę gospodarzy.",
+            "W zespole z Bostonu wyróżnił się Neemias Queta, gromadząc 17 punktów i 16 zbiórek przy bezbłędnej skuteczności 3/3 za trzy. Ważny wkład miał także Derrick White (15 punktów, 9 zbiórek, 6 asyst i 4 przechwyty). Liderem wyśmienitego występu Trail Blazers był Deni Avdija z dorobkiem 27 punktów, 12 zbiórek i 9 asyst, wspierany przez Toumaniego Camarę (25 punktów, 6/11 za trzy).",
+            "Słabsze zawody rozegrał Jayson Tatum z Celtics, który uzbierał co prawda 26 punktów, ale trafił jedynie 9 z 27 rzutów z gry (2/10 za trzy) i zaliczył 7 strat. Z kolei w ekipie Portland zawiódł Scoot Henderson, trafiając zaledwie 2 z 12 rzutów z pola (1/9 za trzy) i kończąc mecz z dorobkiem 7 punktów."
           ],
           "top": [
             {
               "name": "Deni Avdija",
               "team": "POR",
-              "line": "27 pkt, 12 zb., 9 as., 9/21 z gry"
+              "line": "27 pkt, 12 zb., 9 as., 2 prz., 9/21 z gry, 1/7 za 3, 6 strat"
             },
             {
               "name": "Toumani Camara",
               "team": "POR",
-              "line": "25 pkt, 7 zb., 9/18 z gry, 6/11 za 3"
-            },
-            {
-              "name": "Neemias Queta",
-              "team": "BOS",
-              "line": "17 pkt, 16 zb., 7/14 z gry, 3/3 za 3"
+              "line": "25 pkt, 7 zb., 2 prz., 9/18 z gry, 6/11 za 3"
             },
             {
               "name": "Derrick White",
               "team": "BOS",
-              "line": "15 pkt, 9 zb., 6 as., 4 prz., 4/15 z gry"
+              "line": "15 pkt, 9 zb., 6 as., 4 prz., 4/15 z gry, 1/7 za 3"
+            },
+            {
+              "name": "Neemias Queta",
+              "team": "BOS",
+              "line": "17 pkt, 16 zb., 7/14 z gry, 3/3 za 3, 5 strat"
             }
           ],
           "weak": [
             {
               "name": "Scoot Henderson",
               "team": "POR",
-              "line": "7 pkt, 2/12 z gry, 1/9 za 3"
-            },
-            {
-              "name": "Payton Pritchard",
-              "team": "BOS",
-              "line": "11 pkt, 4/15 z gry, 1/8 za 3"
+              "line": "7 pkt, 4 zb., 4 as., 2/12 z gry, 1/9 za 3"
             },
             {
               "name": "Jayson Tatum",
               "team": "BOS",
-              "line": "26 pkt, ale 9/27 z gry i 7 strat"
+              "line": "26 pkt, 6 zb., 4 as., 9/27 z gry, 2/10 za 3, 7 strat"
             }
           ],
           "stats": [
             {
               "label": "Skuteczność z gry",
-              "away": "39,8%",
-              "home": "34,6%"
+              "away": "40%",
+              "home": "35%"
             },
             {
               "label": "Skuteczność za 3",
-              "away": "29,1%",
-              "home": "26,0%"
+              "away": "29%",
+              "home": "26%"
             },
             {
               "label": "Zbiórki",
@@ -346,341 +638,17 @@
           ],
           "events": [
             "Dogrywka",
-            "10. zwycięstwo Bostonu z rzędu",
-            "Tatum: remis na 2,8 s przed końcem i trójka w dogrywce"
+            "Mecz rozstrzygnął się w dogrywce",
+            "Boston Celtics przedłużyli serię zwycięstw do 10 meczów"
           ],
-          "absent": []
+          "absent": [
+            "Ja Morant (POR)"
+          ]
         },
         {
-          "id": "den-lal",
+          "id": "401910176",
           "away": {
-            "abbr": "DEN",
-            "name": "Denver Nuggets",
-            "score": 132,
-            "record": "16-12",
-            "periods": [
-              41,
-              30,
-              36,
-              25
-            ]
-          },
-          "home": {
-            "abbr": "LAL",
-            "name": "Los Angeles Lakers",
-            "score": 110,
-            "record": "23-7",
-            "periods": [
-              37,
-              21,
-              24,
-              28
-            ]
-          },
-          "headline": "Murray rzuca 39 punktów i gasi Lakers",
-          "recap": [
-            "Lakers prowadzili w pierwszej kwarcie nawet 10 punktami, ale oddali ją 37:41 i potem było tylko gorzej. Denver wygrało trzy pierwsze kwarty, a największa przewaga sięgnęła 32 punktów.",
-            "Jamal Murray trafił 12 z 16 rzutów, w tym 8 z 12 za trzy, i nie pomylił się na linii (7/7). Dołożył 7 zbiórek i 7 asyst w 30 minut. Nikola Jokić miał spokojne 14 punktów i 10 asyst, a cała drużyna trafiła 22 trójki.",
-            "Luka Dončić zdobył 24 punkty w 24 minuty, stracił 6 piłek i w połowie trzeciej kwarty zszedł ze stłuczonym prawym udem. Jego występ w świątecznym meczu z Filadelfią jest niepewny. Quentin Grimes nie trafił żadnego z 4 rzutów i miał bilans −32."
-          ],
-          "top": [
-            {
-              "name": "Jamal Murray",
-              "team": "DEN",
-              "line": "39 pkt, 7 zb., 7 as., 12/16 z gry, 8/12 za 3"
-            },
-            {
-              "name": "Nikola Jokić",
-              "team": "DEN",
-              "line": "14 pkt, 10 as., 6 zb., 5/10 z gry"
-            },
-            {
-              "name": "Luka Dončić",
-              "team": "LAL",
-              "line": "24 pkt, 8 as., 7/15 z gry, 4/8 za 3"
-            },
-            {
-              "name": "Ziaire Williams",
-              "team": "LAL",
-              "line": "16 pkt, 6/9 z gry"
-            }
-          ],
-          "weak": [
-            {
-              "name": "Quentin Grimes",
-              "team": "LAL",
-              "line": "4 pkt, 0/4 z gry, bilans −32"
-            },
-            {
-              "name": "Austin Reaves",
-              "team": "LAL",
-              "line": "18 pkt, 7/17 z gry, 3 straty"
-            },
-            {
-              "name": "Luka Dončić",
-              "team": "LAL",
-              "line": "6 strat w 24 minuty"
-            }
-          ],
-          "stats": [
-            {
-              "label": "Skuteczność z gry",
-              "away": "51,6%",
-              "home": "40,4%"
-            },
-            {
-              "label": "Skuteczność za 3",
-              "away": "46,8%",
-              "home": "43,6%"
-            },
-            {
-              "label": "Zbiórki",
-              "away": "47",
-              "home": "44"
-            },
-            {
-              "label": "Asysty",
-              "away": "35",
-              "home": "21"
-            },
-            {
-              "label": "Straty",
-              "away": "11",
-              "home": "16"
-            },
-            {
-              "label": "Punkty z pomalowanego",
-              "away": "40",
-              "home": "34"
-            }
-          ],
-          "events": [
-            "Kontuzja: Luka Dončić, stłuczenie prawego uda",
-            "Koniec serii 5 zwycięstw Lakers",
-            "8 trójek Jamala Murraya"
-          ],
-          "absent": []
-        },
-        {
-          "id": "dal-sac",
-          "away": {
-            "abbr": "DAL",
-            "name": "Dallas Mavericks",
-            "score": 117,
-            "record": "18-11",
-            "periods": [
-              31,
-              31,
-              28,
-              27
-            ]
-          },
-          "home": {
-            "abbr": "SAC",
-            "name": "Sacramento Kings",
-            "score": 111,
-            "record": "4-25",
-            "periods": [
-              21,
-              38,
-              30,
-              22
-            ]
-          },
-          "headline": "Flagg: 39 punktów i rekordowe 15 asyst",
-          "recap": [
-            "Dallas uciekło w pierwszej połowie na 14 punktów, ale Kings odrobili stratę serią 9:0 i doprowadzili do remisu 62:62. Przed czwartą kwartą Mavericks prowadzili tylko 90:89. Ostatnią część wygrali 27:22.",
-            "Cooper Flagg zdobył 39 punktów, z czego 19 z rzutów wolnych (19/23), i rozdał 15 asyst, najwięcej w karierze. Caleb Martin dołożył 26 punktów przy 9 z 15 z gry.",
-            "Debiutant Darius Acuff Jr. miał dla Sacramento 28 punktów i 11 asyst, ale potrzebował 24 rzutów. De'Andre Hunter skończył z 5 punktami, 5 faulami i bilansem −16."
-          ],
-          "top": [
-            {
-              "name": "Cooper Flagg",
-              "team": "DAL",
-              "line": "39 pkt, 15 as., 7 zb., 9/18 z gry, 19/23 wolne"
-            },
-            {
-              "name": "Caleb Martin",
-              "team": "DAL",
-              "line": "26 pkt, 6 zb., 9/15 z gry, 4/6 za 3"
-            },
-            {
-              "name": "Darius Acuff Jr.",
-              "team": "SAC",
-              "line": "28 pkt, 11 as., 10/24 z gry, 6/13 za 3"
-            },
-            {
-              "name": "Zach LaVine",
-              "team": "SAC",
-              "line": "25 pkt, 9/19 z gry"
-            }
-          ],
-          "weak": [
-            {
-              "name": "De'Andre Hunter",
-              "team": "SAC",
-              "line": "5 pkt, 2/6 z gry, bilans −16"
-            },
-            {
-              "name": "Santi Aldama",
-              "team": "DAL",
-              "line": "2 pkt, 1/4 z gry w 24 minuty"
-            },
-            {
-              "name": "Precious Achiuwa",
-              "team": "SAC",
-              "line": "18 pkt, ale 5 strat"
-            }
-          ],
-          "stats": [
-            {
-              "label": "Skuteczność z gry",
-              "away": "52,6%",
-              "home": "50,0%"
-            },
-            {
-              "label": "Skuteczność za 3",
-              "away": "32,1%",
-              "home": "37,5%"
-            },
-            {
-              "label": "Zbiórki",
-              "away": "42",
-              "home": "26"
-            },
-            {
-              "label": "Asysty",
-              "away": "27",
-              "home": "25"
-            },
-            {
-              "label": "Straty",
-              "away": "20",
-              "home": "17"
-            },
-            {
-              "label": "Punkty z pomalowanego",
-              "away": "54",
-              "home": "54"
-            }
-          ],
-          "events": [
-            "Rekord kariery Flagga: 15 asyst"
-          ],
-          "absent": []
-        },
-        {
-          "id": "cle-was",
-          "away": {
-            "abbr": "CLE",
-            "name": "Cleveland Cavaliers",
-            "score": 125,
-            "record": "14-17",
-            "periods": [
-              40,
-              29,
-              27,
-              29
-            ]
-          },
-          "home": {
-            "abbr": "WAS",
-            "name": "Washington Wizards",
-            "score": 112,
-            "record": "11-20",
-            "periods": [
-              25,
-              36,
-              28,
-              23
-            ]
-          },
-          "headline": "Harden wchodzi do dziesiątki najlepszych podających w historii",
-          "recap": [
-            "Cleveland serią 13:0 odskoczyło w pierwszej kwarcie na 37:17. Wizards odpowiedzieli w drugiej kwarcie serią 12:0 i na chwilę objęli prowadzenie 52:48, ale do przerwy znów przegrywali 61:69.",
-            "James Harden miał 26 punktów i 11 asyst, pierwsze double-double w sezonie. Wyprzedził Isiaha Thomasa i jest dziesiąty na liście asyst wszech czasów. Jarrett Allen trafił 8 z 9 rzutów i zebrał 11 piłek.",
-            "W Waszyngtonie Trae Young trafił tylko 5 z 16 rzutów, a AJ Dybantsa, mimo 18 punktów, miał bilans −26."
-          ],
-          "top": [
-            {
-              "name": "James Harden",
-              "team": "CLE",
-              "line": "26 pkt, 11 as., 8/15 z gry, 5/8 za 3"
-            },
-            {
-              "name": "Jarrett Allen",
-              "team": "CLE",
-              "line": "19 pkt, 11 zb., 8/9 z gry"
-            },
-            {
-              "name": "Kyshawn George",
-              "team": "WAS",
-              "line": "26 pkt, 5 as., 11/18 z gry"
-            },
-            {
-              "name": "Donovan Mitchell",
-              "team": "CLE",
-              "line": "21 pkt, 6 as., 4 prz., 9/15 z gry"
-            }
-          ],
-          "weak": [
-            {
-              "name": "Trae Young",
-              "team": "WAS",
-              "line": "19 pkt, 5/16 z gry, 2/8 za 3"
-            },
-            {
-              "name": "AJ Dybantsa",
-              "team": "WAS",
-              "line": "18 pkt, bilans −26, 3 straty"
-            },
-            {
-              "name": "Evan Mobley",
-              "team": "CLE",
-              "line": "14 pkt i 10 zb., ale 3/9 z gry"
-            }
-          ],
-          "stats": [
-            {
-              "label": "Skuteczność z gry",
-              "away": "54,2%",
-              "home": "48,8%"
-            },
-            {
-              "label": "Skuteczność za 3",
-              "away": "40,5%",
-              "home": "44,4%"
-            },
-            {
-              "label": "Zbiórki",
-              "away": "43",
-              "home": "31"
-            },
-            {
-              "label": "Asysty",
-              "away": "32",
-              "home": "26"
-            },
-            {
-              "label": "Straty",
-              "away": "12",
-              "home": "12"
-            },
-            {
-              "label": "Punkty z pomalowanego",
-              "away": "52",
-              "home": "36"
-            }
-          ],
-          "events": [
-            "Harden 10. na liście asyst wszech czasów"
-          ],
-          "absent": []
-        },
-        {
-          "id": "sas-bkn",
-          "away": {
-            "abbr": "SAS",
+            "abbr": "SA",
             "name": "San Antonio Spurs",
             "score": 94,
             "record": "26-6",
@@ -703,61 +671,51 @@
               28
             ]
           },
-          "headline": "Spurs wychodzą z dołka 15 punktów",
+          "headline": "San Antonio Spurs odrabiają straty i pokonują Brooklyn Nets",
           "recap": [
-            "San Antonio rzuciło w pierwszej kwarcie 9 punktów i przegrywało różnicą 15. Drugą kwartę wygrało 35:15, w tym serią 14:0, i do przerwy prowadziło 44:36. Nets gonili do końca, ale trafili tylko 13 z 52 trójek.",
-            "Victor Wembanyama miał 25 punktów i 16 zbiórek, choć trafił 7 z 19 rzutów. Punkty zdobywał z linii (10/13). Dylan Harper dołożył 21 punktów i 8 zbiórek.",
-            "W Brooklynie debiutant Mikel Brown Jr. trafił 4 z 17 rzutów i miał 5 strat, a Egor Demin 3 z 13 za trzy."
+            "San Antonio Spurs pokonali Brooklyn Nets 94:90, odrabiając aż 15-punktową stratę z pierwszej kwarty, w której zdobyli zaledwie 9 punktów. Przyjezdni odpowiedzieli imponującą drugą kwartą (35:15) i wyszli na prowadzenie 44:36 do przerwy. Zespół z San Antonio utrzymał zaliczkę w emocjonującej końcówce, zamykając mecz celnymi rzutami wolnymi Dylana Harpera.",
+            "Victor Wembanyama zanotował dla Spurs 25 punktów, 16 zbiórek oraz 2 bloki i 2 przechwyty, z kolei Dylan Harper dołożył 21 punktów i 8 zbiórek przy skuteczności 7/14 z gry. W zespole z Brooklynu wyróżnił się Julius Randle, kończąc spotkanie z dorobkiem 19 punktów, 14 zbiórek i 5 asyst, a Trey Murphy III uzyskał 13 punktów.",
+            "W drużynie gospodarzy poniżej oczekiwań zagrał Mikel Brown Jr., trafiając zaledwie 4 z 17 rzutów z gry (2/10 za trzy), zdobywając 12 punktów oraz zanotowując 5 strat. Niska skuteczność rzutowa (36% z gry całej drużyny Nets) uniemożliwiła im odzyskanie inicjatywy."
           ],
           "top": [
             {
               "name": "Victor Wembanyama",
-              "team": "SAS",
-              "line": "25 pkt, 16 zb., 2 prz., 2 bl., 7/19 z gry"
-            },
-            {
-              "name": "Dylan Harper",
-              "team": "SAS",
-              "line": "21 pkt, 8 zb., 7/13 z gry"
+              "team": "SA",
+              "line": "25 pkt, 16 zb., 2 prz., 2 bl., 7/19 z gry, 1/5 za 3, 4 strat"
             },
             {
               "name": "Julius Randle",
               "team": "BKN",
-              "line": "19 pkt, 14 zb., 5 as., 7/16 z gry"
+              "line": "19 pkt, 14 zb., 5 as., 7/16 z gry, 0/6 za 3"
             },
             {
-              "name": "Stephon Castle",
-              "team": "SAS",
-              "line": "14 pkt, 7 as., 3/6 za 3"
+              "name": "Dylan Harper",
+              "team": "SA",
+              "line": "21 pkt, 8 zb., 7/14 z gry, 1/4 za 3"
+            },
+            {
+              "name": "Trey Murphy III",
+              "team": "BKN",
+              "line": "13 pkt, 7 zb., 4/10 z gry, 3/7 za 3"
             }
           ],
           "weak": [
             {
               "name": "Mikel Brown Jr.",
               "team": "BKN",
-              "line": "12 pkt, 4/17 z gry, 5 strat"
-            },
-            {
-              "name": "Egor Demin",
-              "team": "BKN",
-              "line": "11 pkt, 4/15 z gry, 3/13 za 3"
-            },
-            {
-              "name": "Tobias Harris",
-              "team": "SAS",
-              "line": "5 pkt, 2/8 z gry"
+              "line": "12 pkt, 5 as., 2 prz., 4/17 z gry, 2/10 za 3, 5 strat"
             }
           ],
           "stats": [
             {
               "label": "Skuteczność z gry",
-              "away": "41,7%",
-              "home": "36,0%"
+              "away": "42%",
+              "home": "36%"
             },
             {
               "label": "Skuteczność za 3",
-              "away": "32,1%",
-              "home": "25,0%"
+              "away": "32%",
+              "home": "25%"
             },
             {
               "label": "Zbiórki",
@@ -780,124 +738,11 @@
               "home": "30"
             }
           ],
-          "events": [
-            "Trzecie zwycięstwo Spurs z rzędu",
-            "Carter Bryant (SAS) zszedł za 6 fauli"
-          ],
+          "events": [],
           "absent": []
         },
         {
-          "id": "gsw-lac",
-          "away": {
-            "abbr": "GSW",
-            "name": "Golden State Warriors",
-            "score": 109,
-            "record": "15-15",
-            "periods": [
-              22,
-              24,
-              26,
-              37
-            ]
-          },
-          "home": {
-            "abbr": "LAC",
-            "name": "LA Clippers",
-            "score": 114,
-            "record": "6-23",
-            "periods": [
-              30,
-              28,
-              31,
-              25
-            ]
-          },
-          "headline": "27 000 punktów Curry'ego nie wystarczyło",
-          "recap": [
-            "Clippers prowadzili nawet 23 punktami i 89:72 po trzech kwartach. Warriors wygrali ostatnią część 37:25, ale zabrakło im czasu.",
-            "Stephen Curry zdobył 32 punkty i 10 zbiórek. Jako 15. zawodnik w historii przekroczył 27 000 punktów w karierze. Za trzy trafił jednak tylko 5 z 17. Brook Lopez był z drugiej strony niemal bezbłędny: 5 z 7 za trzy i bilans +22.",
-            "Clippers stracili Dariusa Garlanda, który po niecałych 8 minutach skręcił lewą kostkę. Brandon Ingram trafił 3 z 13 rzutów. Al Horford nie zdobył punktu i miał bilans −31 w 13 minut."
-          ],
-          "top": [
-            {
-              "name": "Stephen Curry",
-              "team": "GSW",
-              "line": "32 pkt, 10 zb., 8/22 z gry, 11/11 wolne"
-            },
-            {
-              "name": "Brook Lopez",
-              "team": "LAC",
-              "line": "18 pkt, 7 zb., 6/8 z gry, 5/7 za 3"
-            },
-            {
-              "name": "Brandin Podziemski",
-              "team": "GSW",
-              "line": "24 pkt, 5 zb., 9/18 z gry, 5/10 za 3"
-            },
-            {
-              "name": "Max Strus",
-              "team": "LAC",
-              "line": "18 pkt, 12 zb., 4 as., 7/14 z gry"
-            }
-          ],
-          "weak": [
-            {
-              "name": "Brandon Ingram",
-              "team": "LAC",
-              "line": "11 pkt, 3/13 z gry, 4 straty"
-            },
-            {
-              "name": "Yaxel Lendeborg",
-              "team": "GSW",
-              "line": "9 pkt, 3/13 z gry (10 zb., 8 as.)"
-            },
-            {
-              "name": "Al Horford",
-              "team": "GSW",
-              "line": "0 pkt, 0/4 za 3, bilans −31"
-            }
-          ],
-          "stats": [
-            {
-              "label": "Skuteczność z gry",
-              "away": "38,3%",
-              "home": "44,8%"
-            },
-            {
-              "label": "Skuteczność za 3",
-              "away": "26,9%",
-              "home": "41,9%"
-            },
-            {
-              "label": "Zbiórki",
-              "away": "47",
-              "home": "44"
-            },
-            {
-              "label": "Asysty",
-              "away": "27",
-              "home": "32"
-            },
-            {
-              "label": "Straty",
-              "away": "13",
-              "home": "15"
-            },
-            {
-              "label": "Punkty z pomalowanego",
-              "away": "42",
-              "home": "32"
-            }
-          ],
-          "events": [
-            "Curry: 27 000 punktów w karierze",
-            "Kontuzja: Darius Garland, skręcona lewa kostka",
-            "Kobe Sanders (LAC) zszedł za 6 fauli"
-          ],
-          "absent": []
-        },
-        {
-          "id": "chi-mia",
+          "id": "401910177",
           "away": {
             "abbr": "CHI",
             "name": "Chicago Bulls",
@@ -922,61 +767,56 @@
               27
             ]
           },
-          "headline": "93 punkty ławki Chicago",
+          "headline": "Efektowne zwycięstwo Chicago Bulls nad Miami Heat",
           "recap": [
-            "Miami trzymało kontakt prawie do końca trzeciej kwarty. Wtedy Bulls zdobyli 15 punktów z rzędu i z 92:83 zrobiło się 107:83. Czwartą kwartę wygrali 44:27. Największa przewaga wyniosła 36 punktów.",
-            "Rezerwowi Chicago rzucili 93 ze 143 punktów. Buddy Hield trafił 7 z 11 trójek i miał 25 punktów w niecałe 20 minut, a cała drużyna rozdała 39 asyst.",
-            "Giannis Antetokounmpo robił w Miami swoje: 28 punktów i 9 zbiórek w 25 minut. Bam Adebayo skończył z 4 punktami, 5 faulami i bilansem −23."
+            "Chicago Bulls rozgromili na wyjeździe Miami Heat 143:110, budując przewagę sięgającą nawet 36 punktów. Po wyrównanym początku i prowadzeniu 64:55 do przerwy, Bulls przeprowadzili niszczycielską serię punktową, zdobywając w trzeciej i czwartej kwarcie ogromną przewagę.",
+            "Wśród zwycięzców znakomite zawody z ławki rozegrał Buddy Hield, zdobywając 25 punktów przy skuteczności 7/11 w rzutach za trzy. Tre Jones dodał 15 punktów i 6 asyst (6/9 z gry). Dla gospodarzy najwięcej punktów rzucił Giannis Antetokounmpo – 28 punktów i 9 zbiórek (12/18 z gry), a wspierał go Davion Mitchell z 12 punktami i 9 asystami.",
+            "Bardzo słaby występ w barwach Miami zaliczył Bam Adebayo, zdobywając zaledwie 4 punkty i trafiając 2 z 8 rzutów z gry. Po stronie Chicago gorszy dzień strzelecki zanotował Norman Powell, który trafił 3 z 10 rzutów z pola, uzyskując 12 punktów."
           ],
           "top": [
             {
               "name": "Giannis Antetokounmpo",
               "team": "MIA",
-              "line": "28 pkt, 9 zb., 12/18 z gry"
+              "line": "28 pkt, 9 zb., 2 prz., 12/18 z gry, 2/4 za 3"
             },
             {
               "name": "Buddy Hield",
               "team": "CHI",
-              "line": "25 pkt, 4 zb., 3 prz., 7/11 za 3"
+              "line": "25 pkt, 4 zb., 3 prz., 8/13 z gry, 7/11 za 3"
             },
             {
               "name": "Tre Jones",
               "team": "CHI",
-              "line": "15 pkt, 6 as., 6/9 z gry, bilans +29"
+              "line": "15 pkt, 6 as., 6/9 z gry"
             },
             {
               "name": "Davion Mitchell",
               "team": "MIA",
-              "line": "12 pkt, 9 as., 4/10 z gry"
+              "line": "12 pkt, 9 as., 4/10 z gry, 1/4 za 3"
             }
           ],
           "weak": [
             {
+              "name": "Norman Powell",
+              "team": "CHI",
+              "line": "12 pkt, 4 as., 3/10 z gry, 2/4 za 3"
+            },
+            {
               "name": "Bam Adebayo",
               "team": "MIA",
-              "line": "4 pkt, 2/8 z gry, bilans −23"
-            },
-            {
-              "name": "Klay Thompson",
-              "team": "MIA",
-              "line": "14 pkt, 5/14 z gry, 3/10 za 3"
-            },
-            {
-              "name": "Josh Giddey",
-              "team": "CHI",
-              "line": "5 pkt, 2/8 z gry (7 zb., 7 as.)"
+              "line": "4 pkt, 6 zb., 7 as., 2 prz., 2/8 z gry"
             }
           ],
           "stats": [
             {
               "label": "Skuteczność z gry",
-              "away": "52,6%",
-              "home": "44,8%"
+              "away": "53%",
+              "home": "45%"
             },
             {
               "label": "Skuteczność za 3",
-              "away": "51,2%",
-              "home": "38,1%"
+              "away": "51%",
+              "home": "38%"
             },
             {
               "label": "Zbiórki",
@@ -1000,12 +840,107 @@
             }
           ],
           "events": [
-            "93 punkty z ławki Bulls"
+            "Koniec serii 13 zwycięstw z rzędu na własnym parkiecie drużyny Miami Heat"
           ],
           "absent": []
         },
         {
-          "id": "hou-phi",
+          "id": "401910178",
+          "away": {
+            "abbr": "UTAH",
+            "name": "Utah Jazz",
+            "score": 127,
+            "record": "8-23",
+            "periods": [
+              30,
+              35,
+              38,
+              24
+            ]
+          },
+          "home": {
+            "abbr": "NY",
+            "name": "New York Knicks",
+            "score": 114,
+            "record": "15-15",
+            "periods": [
+              23,
+              36,
+              31,
+              24
+            ]
+          },
+          "headline": "Utah Jazz przełamują serię porażek w Nowym Jorku",
+          "recap": [
+            "Utah Jazz wygrali na wyjeździe z New York Knicks 127:114, przerywając serię pięciu porażek z rzędu. Goście objęli prowadzenie 65:59 do przerwy i stopniowo powiększali przewagę, która w szczytowym momencie wyniosła 17 punktów. Mimo naporu gospodarzy w czwartej kwarcie, dwa celne rzuty za trzy Ace'a Baileya w końcówce przypieczętowały wygraną Jazz.",
+            "Najlepszym zawodnikiem spotkania był Lauri Markkanen, zdobywca 30 punktów i 5 zbiórek przy skuteczności 7/12 za trzy. Świetnie zaprezentował się również Keyonte George, który zaliczył 17 punktów i aż 17 asyst. W zespole Knicks wyróżnili się Mikal Bridges (27 punktów, 7/14 za trzy) oraz Karl-Anthony Towns, autor 22 punktów i 15 zbiórek.",
+            "Choć nie wskazano pojedynczych graczy w kategorii słabych występów, to Keyonte George, mimo rekordowej liczby asyst, mocno pudłował z dystansu (1/11 za trzy, 5/16 z gry). Z kolei Knicks rzucali ze słabszą skutecznością zza łuku (32% przy 37% Jazz) i przegrali walkę na tablicach 35 do 38 zbiórek."
+          ],
+          "top": [
+            {
+              "name": "Karl-Anthony Towns",
+              "team": "NY",
+              "line": "22 pkt, 15 zb., 2 prz., 2 bl., 8/13 z gry, 0/4 za 3"
+            },
+            {
+              "name": "Lauri Markkanen",
+              "team": "UTAH",
+              "line": "30 pkt, 5 zb., 9/15 z gry, 7/12 za 3"
+            },
+            {
+              "name": "Mikal Bridges",
+              "team": "NY",
+              "line": "27 pkt, 4 as., 10/18 z gry, 7/14 za 3"
+            },
+            {
+              "name": "Keyonte George",
+              "team": "UTAH",
+              "line": "17 pkt, 6 zb., 17 as., 3 prz., 5/16 z gry, 1/11 za 3, 4 strat"
+            }
+          ],
+          "weak": [],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "51%",
+              "home": "49%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "37%",
+              "home": "32%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "38",
+              "home": "35"
+            },
+            {
+              "label": "Asysty",
+              "away": "32",
+              "home": "29"
+            },
+            {
+              "label": "Straty",
+              "away": "16",
+              "home": "15"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "40",
+              "home": "40"
+            }
+          ],
+          "events": [
+            "Keyonte George (UTAH): 6 zbiórek, 17 asyst",
+            "Utah Jazz przerwali serię pięciu porażek z rzędu",
+            "Keyonte George zapisał na swoim koncie 17 asyst",
+            "Pierwsze zwycięstwo Utah Jazz w Madison Square Garden od 20 marca 2022 roku"
+          ],
+          "absent": []
+        },
+        {
+          "id": "401910179",
           "away": {
             "abbr": "HOU",
             "name": "Houston Rockets",
@@ -1030,61 +965,56 @@
               30
             ]
           },
-          "headline": "Şengün i Durant rozbijają Filadelfię",
+          "headline": "Wysokie zwycięstwo Houston Rockets w Filadelfii",
           "recap": [
-            "Houston wygrało trzy pierwsze kwarty i przed ostatnią prowadziło 97:67. Największa przewaga wyniosła 32 punkty. Rockets trafili 17 z 33 trójek i zdobyli 24 punkty z ponowień.",
-            "Alperen Şengün miał 27 punktów, 11 zbiórek i 7 asyst, a Kevin Durant 26 punktów i bilans +27. Marcus Smart pomylił się raz na 6 rzutów.",
-            "Tyrese Maxey trafił 6 z 18 i żadnej z 5 trójek. VJ Edgecombe miał 7 punktów przy 3 z 14 z gry i 4 stratach."
+            "Houston Rockets bez problemów pokonali na wyjeździe Philadelphia 76ers 124:97. Przyjezdni prowadzili do przerwy 65:47, a ich przewaga sięgnęła w pewnym momencie aż 32 punktów. W całym meczu doszło tylko do jednej zmiany prowadzenia.",
+            "Liderem wygranych był Alperen Sengun, zdobywca 27 punktów, 11 zbiórek i 7 asyst. Kevin Durant dołożył 26 punktów i 6 zbiórek przy skuteczności 8/16 z gry. Najskuteczniejszy wśród Sixers był Jaylen Brown z 20 punktami, 5 zbiórkami i 6 asystami, a Anfernee Simons dodał 12 punktów (4/6 z gry).",
+            "Bardzo słaby występ zaliczył VJ Edgecombe, który trafił zaledwie 3 z 14 rzutów z pola (1/5 za trzy) i zanotował 4 straty przy 7 zdobytych punktach. Niewiele lepiej spisał się Tyrese Maxey, spudłując wszystkie 5 prób zza łuku i kończąc mecz ze skutecznością 6/18 z gry (17 punktów)."
           ],
           "top": [
             {
-              "name": "Alperen Şengün",
+              "name": "Alperen Sengun",
               "team": "HOU",
-              "line": "27 pkt, 11 zb., 7 as., 10/20 z gry"
+              "line": "27 pkt, 11 zb., 7 as., 10/20 z gry, 1/3 za 3, 4 strat"
             },
             {
               "name": "Kevin Durant",
               "team": "HOU",
-              "line": "26 pkt, 6 zb., 8/16 z gry"
-            },
-            {
-              "name": "Marcus Smart",
-              "team": "HOU",
-              "line": "16 pkt, 5 zb., 5/6 z gry, 4/5 za 3"
+              "line": "26 pkt, 6 zb., 8/16 z gry, 3/6 za 3"
             },
             {
               "name": "Jaylen Brown",
               "team": "PHI",
-              "line": "20 pkt, 6 as., 5 zb., 6/17 z gry"
+              "line": "20 pkt, 5 zb., 6 as., 2 prz., 6/17 z gry, 2/6 za 3"
+            },
+            {
+              "name": "Anfernee Simons",
+              "team": "PHI",
+              "line": "12 pkt, 4/6 z gry, 2/3 za 3"
             }
           ],
           "weak": [
             {
               "name": "VJ Edgecombe",
               "team": "PHI",
-              "line": "7 pkt, 3/14 z gry, 4 straty"
+              "line": "7 pkt, 2 prz., 3/14 z gry, 1/5 za 3, 4 strat"
             },
             {
               "name": "Tyrese Maxey",
               "team": "PHI",
-              "line": "17 pkt, 6/18 z gry, 0/5 za 3"
-            },
-            {
-              "name": "Reed Sheppard",
-              "team": "HOU",
-              "line": "3 pkt, 1/6 z gry"
+              "line": "17 pkt, 6 zb., 6/18 z gry, 0/5 za 3"
             }
           ],
           "stats": [
             {
               "label": "Skuteczność z gry",
-              "away": "51,9%",
-              "home": "41,7%"
+              "away": "52%",
+              "home": "42%"
             },
             {
               "label": "Skuteczność za 3",
-              "away": "51,5%",
-              "home": "36,7%"
+              "away": "52%",
+              "home": "37%"
             },
             {
               "label": "Zbiórki",
@@ -1108,562 +1038,10 @@
             }
           ],
           "events": [],
-          "absent": [
-            "LeBron James i Joel Embiid (PHI): nie zagrali"
-          ]
-        },
-        {
-          "id": "uta-nyk",
-          "away": {
-            "abbr": "UTA",
-            "name": "Utah Jazz",
-            "score": 127,
-            "record": "8-23",
-            "periods": [
-              30,
-              35,
-              38,
-              24
-            ]
-          },
-          "home": {
-            "abbr": "NYK",
-            "name": "New York Knicks",
-            "score": 114,
-            "record": "15-15",
-            "periods": [
-              23,
-              36,
-              31,
-              24
-            ]
-          },
-          "headline": "Jazz wygrywają w Nowym Jorku siedemnastoma asystami George'a",
-          "recap": [
-            "Utah, jedna z najsłabszych drużyn Zachodu, prowadziła do przerwy 65:59, a trzecią kwartę wygrała 38:31. Knicks nie przełamali jej w końcówce: Jazz zdobyli 10 punktów z rzędu i odskoczyli na 122:106.",
-            "Lauri Markkanen trafił 7 z 12 trójek i zdobył 30 punktów. Keyonte George rozdał 17 asyst, choć sam trafił 1 z 11 za trzy. Ace Bailey dołożył 22 punkty przy 9 z 13 z gry.",
-            "W Knicks punktowali Jalen Brunson (29) i Mikal Bridges (27, 7 trójek), ale ławka dała tylko 13 punktów przeciw 42."
-          ],
-          "top": [
-            {
-              "name": "Lauri Markkanen",
-              "team": "UTA",
-              "line": "30 pkt, 5 zb., 9/15 z gry, 7/12 za 3"
-            },
-            {
-              "name": "Karl-Anthony Towns",
-              "team": "NYK",
-              "line": "22 pkt, 15 zb., 8/13 z gry"
-            },
-            {
-              "name": "Keyonte George",
-              "team": "UTA",
-              "line": "17 pkt, 17 as., 6 zb., 5/16 z gry"
-            },
-            {
-              "name": "Mikal Bridges",
-              "team": "NYK",
-              "line": "27 pkt, 10/18 z gry, 7/14 za 3"
-            }
-          ],
-          "weak": [
-            {
-              "name": "Jaren Jackson Jr.",
-              "team": "UTA",
-              "line": "8 pkt, 2/6 z gry, 4 straty"
-            },
-            {
-              "name": "OG Anunoby",
-              "team": "NYK",
-              "line": "12 pkt, 4/10 z gry, 5 fauli"
-            },
-            {
-              "name": "Jalen Brunson",
-              "team": "NYK",
-              "line": "29 pkt i 7 as., ale 5 strat"
-            }
-          ],
-          "stats": [
-            {
-              "label": "Skuteczność z gry",
-              "away": "51,2%",
-              "home": "49,4%"
-            },
-            {
-              "label": "Skuteczność za 3",
-              "away": "37,0%",
-              "home": "31,8%"
-            },
-            {
-              "label": "Zbiórki",
-              "away": "37",
-              "home": "35"
-            },
-            {
-              "label": "Asysty",
-              "away": "32",
-              "home": "29"
-            },
-            {
-              "label": "Straty",
-              "away": "16",
-              "home": "15"
-            },
-            {
-              "label": "Punkty z pomalowanego",
-              "away": "40",
-              "home": "40"
-            }
-          ],
-          "events": [
-            "17 asyst Keyonte George'a",
-            "Jedno wykluczenie po stronie Utah (nazwisko niepotwierdzone)"
-          ],
-          "absent": [
-            "Josh Green (UTA): skręcona kostka",
-            "Darryn Peterson (UTA): przywodziciel",
-            "Jordan Clarkson (NYK): stopa",
-            "Mohamed Diawara (NYK): łydka"
-          ]
-        },
-        {
-          "id": "det-atl",
-          "away": {
-            "abbr": "DET",
-            "name": "Detroit Pistons",
-            "score": 102,
-            "record": "17-13",
-            "periods": [
-              36,
-              29,
-              19,
-              18
-            ]
-          },
-          "home": {
-            "abbr": "ATL",
-            "name": "Atlanta Hawks",
-            "score": 129,
-            "record": "18-11",
-            "periods": [
-              39,
-              41,
-              28,
-              21
-            ]
-          },
-          "headline": "80 punktów Atlanty do przerwy",
-          "recap": [
-            "Hawks rzucili w pierwszej połowie 80 punktów i prowadzili 80:65. Detroit ani razu nie było na prowadzeniu, a po przerwie zdobyło tylko 37 punktów. Przewaga urosła do 30.",
-            "Luguentz Dort miał 27 punktów, 9 zbiórek i komplet 9 wolnych. Onyeka Okongwu dołożył 21, a Atlanta trafiła 59,5% rzutów mimo braku Jalena Johnsona i CJ McColluma.",
-            "Pistons, bez Cade'a Cunninghama i Jalena Durena, trafili 11 z 47 trójek. Javonte Green nie zdobył punktu przy 5 rzutach."
-          ],
-          "top": [
-            {
-              "name": "Luguentz Dort",
-              "team": "ATL",
-              "line": "27 pkt, 9 zb., 4 as., 7/11 z gry, 9/9 wolne"
-            },
-            {
-              "name": "Onyeka Okongwu",
-              "team": "ATL",
-              "line": "21 pkt, 5 zb., 7/11 z gry, 3/5 za 3"
-            },
-            {
-              "name": "Isaiah Joe",
-              "team": "DET",
-              "line": "17 pkt, 7/14 z gry"
-            },
-            {
-              "name": "Kevin Huerter",
-              "team": "DET",
-              "line": "12 pkt, 7 as., 5 zb., 4/11 z gry"
-            }
-          ],
-          "weak": [
-            {
-              "name": "Javonte Green",
-              "team": "DET",
-              "line": "0 pkt, 0/5 z gry, bilans −15"
-            },
-            {
-              "name": "Duncan Robinson",
-              "team": "DET",
-              "line": "8 pkt, 2/6 za 3, bilans −15"
-            },
-            {
-              "name": "Dyson Daniels",
-              "team": "ATL",
-              "line": "2 pkt (6 zb., 6 as., bilans +36)"
-            }
-          ],
-          "stats": [
-            {
-              "label": "Skuteczność z gry",
-              "away": "41,3%",
-              "home": "59,5%"
-            },
-            {
-              "label": "Skuteczność za 3",
-              "away": "23,4%",
-              "home": "48,3%"
-            },
-            {
-              "label": "Zbiórki",
-              "away": "36",
-              "home": "48"
-            },
-            {
-              "label": "Asysty",
-              "away": "26",
-              "home": "29"
-            },
-            {
-              "label": "Straty",
-              "away": "10",
-              "home": "13"
-            },
-            {
-              "label": "Punkty z pomalowanego",
-              "away": "52",
-              "home": "56"
-            }
-          ],
-          "events": [
-            "Wykluczenie: Kingston Flemings (ATL), 2:35 przed końcem trzeciej kwarty"
-          ],
-          "absent": [
-            "Cade Cunningham (DET): kolano",
-            "Jalen Duren (DET): mięsień dwugłowy",
-            "Jalen Johnson (ATL): kostka",
-            "CJ McCollum (ATL): łydka"
-          ]
-        },
-        {
-          "id": "cha-orl",
-          "away": {
-            "abbr": "CHA",
-            "name": "Charlotte Hornets",
-            "score": 129,
-            "record": "11-18",
-            "periods": [
-              31,
-              29,
-              39,
-              30
-            ]
-          },
-          "home": {
-            "abbr": "ORL",
-            "name": "Orlando Magic",
-            "score": 114,
-            "record": "15-14",
-            "periods": [
-              30,
-              25,
-              30,
-              29
-            ]
-          },
-          "headline": "Miller i Reid niosą Hornets",
-          "recap": [
-            "Charlotte odskoczyło w trzeciej kwarcie (39:30) i prowadziło nawet 17 punktami. Orlando zdobyło wtedy 13 punktów z rzędu i zbliżyło się na 98:102, ale nie wyszło na prowadzenie.",
-            "Brandon Miller rzucił 35 punktów przy 13 z 21 z gry. Naz Reid trafił 6 z 9 trójek i miał 23 punkty oraz 9 zbiórek. Hornets trafili połowę z 36 rzutów za trzy, a ławka dała 57 punktów.",
-            "Desmond Bane zdobył dla Magic 28 punktów. Wendell Carter Jr. miał 10 przy 4 z 10 z gry, 5 faulach i bilansie −14."
-          ],
-          "top": [
-            {
-              "name": "Brandon Miller",
-              "team": "CHA",
-              "line": "35 pkt, 13/21 z gry, 4/7 za 3"
-            },
-            {
-              "name": "Naz Reid",
-              "team": "CHA",
-              "line": "23 pkt, 9 zb., 4 as., 6/9 za 3"
-            },
-            {
-              "name": "Desmond Bane",
-              "team": "ORL",
-              "line": "28 pkt, 4 as., 8/17 z gry"
-            },
-            {
-              "name": "Jalen Suggs",
-              "team": "ORL",
-              "line": "15 pkt, 9 as., 7 zb."
-            }
-          ],
-          "weak": [
-            {
-              "name": "Wendell Carter Jr.",
-              "team": "ORL",
-              "line": "10 pkt, 4/10 z gry, 5 fauli"
-            },
-            {
-              "name": "Coby White",
-              "team": "CHA",
-              "line": "7 pkt, 1/6 z gry"
-            },
-            {
-              "name": "Grayson Allen",
-              "team": "CHA",
-              "line": "0 pkt, 0/4 z gry"
-            }
-          ],
-          "stats": [
-            {
-              "label": "Skuteczność z gry",
-              "away": "53,7%",
-              "home": "46,3%"
-            },
-            {
-              "label": "Skuteczność za 3",
-              "away": "50,0%",
-              "home": "39,0%"
-            },
-            {
-              "label": "Zbiórki",
-              "away": "37",
-              "home": "39"
-            },
-            {
-              "label": "Asysty",
-              "away": "32",
-              "home": "28"
-            },
-            {
-              "label": "Straty",
-              "away": "10",
-              "home": "13"
-            },
-            {
-              "label": "Punkty z pomalowanego",
-              "away": "42",
-              "home": "40"
-            }
-          ],
-          "events": [],
-          "absent": [
-            "Moussa Diabaté (CHA): objawy wstrząśnienia mózgu",
-            "Kon Knueppel (CHA): mięsień dwugłowy"
-          ]
-        },
-        {
-          "id": "okc-nop",
-          "away": {
-            "abbr": "OKC",
-            "name": "Oklahoma City Thunder",
-            "score": 108,
-            "record": "16-14",
-            "periods": [
-              30,
-              30,
-              23,
-              25
-            ]
-          },
-          "home": {
-            "abbr": "NOP",
-            "name": "New Orleans Pelicans",
-            "score": 98,
-            "record": "8-24",
-            "periods": [
-              28,
-              25,
-              27,
-              18
-            ]
-          },
-          "headline": "Mara prowadzi Thunder w Nowym Orleanie",
-          "recap": [
-            "Thunder prowadzili już 16 punktami, ale Pelicans wygrali trzecią kwartę i przed ostatnią było tylko 83:80. W czwartej gospodarze zdobyli 18 punktów i mecz im uciekł.",
-            "Debiutant Aday Mara był najlepszy na parkiecie: 25 punktów, 7 zbiórek, 7 asyst i 3 bloki przy 11 z 15 z gry. Jared McCain dodał 22 punkty, a Shai Gilgeous-Alexander 20.",
-            "Jeremiah Fears miał dla Nowego Orleanu 24 punkty i 6 asyst. Jalen Green trafił 8 z 21 rzutów i miał bilans −22, a Michael Porter Jr. 5 z 14."
-          ],
-          "top": [
-            {
-              "name": "Aday Mara",
-              "team": "OKC",
-              "line": "25 pkt, 7 zb., 7 as., 3 bl., 11/15 z gry"
-            },
-            {
-              "name": "Jeremiah Fears",
-              "team": "NOP",
-              "line": "24 pkt, 6 as., 5 zb., 9/13 z gry"
-            },
-            {
-              "name": "Jared McCain",
-              "team": "OKC",
-              "line": "22 pkt, 5 zb., 9/16 z gry, 4/10 za 3"
-            },
-            {
-              "name": "Isaiah Hartenstein",
-              "team": "OKC",
-              "line": "13 pkt, 11 zb., 6 as., 6/9 z gry"
-            }
-          ],
-          "weak": [
-            {
-              "name": "Jalen Green",
-              "team": "NOP",
-              "line": "19 pkt, 8/21 z gry, bilans −22"
-            },
-            {
-              "name": "Michael Porter Jr.",
-              "team": "NOP",
-              "line": "11 pkt, 5/14 z gry, bilans −19"
-            },
-            {
-              "name": "Yves Missi",
-              "team": "NOP",
-              "line": "2 pkt, 0/4 z gry, bilans −19"
-            }
-          ],
-          "stats": [
-            {
-              "label": "Skuteczność z gry",
-              "away": "52,4%",
-              "home": "43,8%"
-            },
-            {
-              "label": "Skuteczność za 3",
-              "away": "37,5%",
-              "home": "30,0%"
-            },
-            {
-              "label": "Zbiórki",
-              "away": "47",
-              "home": "41"
-            },
-            {
-              "label": "Asysty",
-              "away": "32",
-              "home": "21"
-            },
-            {
-              "label": "Straty",
-              "away": "14",
-              "home": "10"
-            },
-            {
-              "label": "Punkty z pomalowanego",
-              "away": "56",
-              "home": "46"
-            }
-          ],
-          "events": [],
           "absent": []
         },
         {
-          "id": "min-mil",
-          "away": {
-            "abbr": "MIN",
-            "name": "Minnesota Timberwolves",
-            "score": 104,
-            "record": "21-10",
-            "periods": [
-              28,
-              23,
-              35,
-              18
-            ]
-          },
-          "home": {
-            "abbr": "MIL",
-            "name": "Milwaukee Bucks",
-            "score": 96,
-            "record": "5-27",
-            "periods": [
-              31,
-              16,
-              24,
-              25
-            ]
-          },
-          "headline": "Gobert: 23 punkty, 18 zbiórek i 13 pudeł z linii",
-          "recap": [
-            "Minnesota przejęła mecz w trzeciej kwarcie, wygranej 35:24, i weszła w ostatnią z prowadzeniem 86:71. Bucks odrabiali, ale zatrzymali się na ośmiu punktach.",
-            "Rudy Gobert trafił 9 z 10 rzutów z gry i zebrał 18 piłek. Na linii miał 5 z 18, a cała drużyna 11 z 28. Jonathan Kuminga dołożył 23 punkty.",
-            "Kel'el Ware odpowiedział 19 punktami i 19 zbiórkami. Milwaukee przegrało jednak na dystansie: 9 z 40 za trzy. Brayden Burries trafił 5 z 18 rzutów."
-          ],
-          "top": [
-            {
-              "name": "Rudy Gobert",
-              "team": "MIN",
-              "line": "23 pkt, 18 zb., 9/10 z gry, 5/18 wolne"
-            },
-            {
-              "name": "Kel'el Ware",
-              "team": "MIL",
-              "line": "19 pkt, 19 zb., 8/13 z gry"
-            },
-            {
-              "name": "Jonathan Kuminga",
-              "team": "MIN",
-              "line": "23 pkt, 8 zb., 9/14 z gry"
-            },
-            {
-              "name": "Kyle Kuzma",
-              "team": "MIL",
-              "line": "23 pkt, 6 zb., 4 as., 10/19 z gry"
-            }
-          ],
-          "weak": [
-            {
-              "name": "Brayden Burries",
-              "team": "MIL",
-              "line": "15 pkt, 5/18 z gry"
-            },
-            {
-              "name": "Jaden McDaniels",
-              "team": "MIN",
-              "line": "9 pkt, 4/14 z gry, 0/6 za 3"
-            },
-            {
-              "name": "LaMelo Ball",
-              "team": "MIN",
-              "line": "11 pkt, 8 as., ale 6 strat"
-            }
-          ],
-          "stats": [
-            {
-              "label": "Skuteczność z gry",
-              "away": "47,7%",
-              "home": "39,4%"
-            },
-            {
-              "label": "Skuteczność za 3",
-              "away": "24,3%",
-              "home": "22,5%"
-            },
-            {
-              "label": "Zbiórki",
-              "away": "52",
-              "home": "48"
-            },
-            {
-              "label": "Asysty",
-              "away": "26",
-              "home": "21"
-            },
-            {
-              "label": "Straty",
-              "away": "15",
-              "home": "15"
-            },
-            {
-              "label": "Punkty z pomalowanego",
-              "away": "66",
-              "home": "52"
-            }
-          ],
-          "events": [
-            "Pete Nance (MIL) zszedł za 6 fauli"
-          ],
-          "absent": []
-        },
-        {
-          "id": "tor-mem",
+          "id": "401910180",
           "away": {
             "abbr": "TOR",
             "name": "Toronto Raptors",
@@ -1688,61 +1066,45 @@
               33
             ]
           },
-          "headline": "Memphis trafia 64% i rozbija Raptors",
+          "headline": "Memphis Grizzlies całkowicie zdominowali Toronto Raptors",
           "recap": [
-            "Grizzlies prowadzili od początku do końca. Po pierwszej kwarcie było 41:28, do przerwy 75:52, a największa przewaga wyniosła 42 punkty.",
-            "Memphis trafiło 64,4% rzutów i 22 z 40 trójek, a po stratach rywali zdobyło 38 punktów. Cedric Coward rzucił 24 punkty, Cam Spencer miał 21 i 11 asyst, a Jerami Grant trafił wszystkie 6 rzutów, w tym 5 za trzy.",
-            "W Toronto wyróżnił się tylko Nate Bittle (20 punktów, 6 z 7 za trzy). Allen Graves nie trafił żadnego z 5 rzutów i miał bilans −33."
+            "Memphis Grizzlies kontrolowali przebieg meczu z Toronto Raptors od samego początku do końca, nie pozwalając rywalom ani razu wyjść na prowadzenie. Gospodarze wypracowali sobie aż 42 punkty przewagi i pewnie zwyciężyli 141:104. Już do przerwy Grizzlies prowadzili 75:52, popisując się między innymi serią 10 punktów z rzędu.",
+            "Świetne spotkanie w barwach zwycięzców rozegrał Cam Spencer, zdobywając 21 punktów, 11 asyst oraz 3 przechwyty. Scotty Pippen Jr. dołożył 20 punktów, 4 asysty i 4 przechwyty. W zespole Toronto wyróżnił się rezerwowy Nate Bittle, który zdobył 20 punktów przy skuteczności 6/7 za trzy punkty, a Collin Murray-Boyles dopisał 14 punktów, 6 zbiórek i 4 asysty.",
+            "Choć w protokole nie wyznaczono poszczególnych graczy do sekcji słabszych występów,cały zespół Toronto Raptors zaprezentował się słabo w elementach rzutowych i operowaniu piłką. Goście trafili tylko 43% rzutów z gry przy 64% skuteczności Memphis. Raptors popełnili także 19 strat i przegrali walkę na tablicach w zbiórkach 33 do 36."
           ],
           "top": [
             {
               "name": "Cam Spencer",
               "team": "MEM",
-              "line": "21 pkt, 11 as., 3 prz., 7/12 z gry"
+              "line": "21 pkt, 11 as., 3 prz., 7/12 z gry, 4/8 za 3"
             },
             {
-              "name": "Cedric Coward",
+              "name": "Scotty Pippen Jr.",
               "team": "MEM",
-              "line": "24 pkt, 7/11 z gry, 5/8 za 3"
-            },
-            {
-              "name": "Jerami Grant",
-              "team": "MEM",
-              "line": "19 pkt, 6/6 z gry, 5/5 za 3"
+              "line": "20 pkt, 4 as., 4 prz., 8/11 z gry, 2/5 za 3"
             },
             {
               "name": "Nate Bittle",
               "team": "TOR",
               "line": "20 pkt, 7/9 z gry, 6/7 za 3"
-            }
-          ],
-          "weak": [
-            {
-              "name": "Allen Graves",
-              "team": "TOR",
-              "line": "3 pkt, 0/5 z gry, bilans −33"
             },
             {
-              "name": "Ja'Kobe Walter",
+              "name": "Collin Murray-Boyles",
               "team": "TOR",
-              "line": "5 pkt, 1/5 z gry, bilans −23"
-            },
-            {
-              "name": "Jamal Shead",
-              "team": "TOR",
-              "line": "14 pkt, 4/11 z gry, bilans −24"
+              "line": "14 pkt, 6 zb., 4 as., 3 prz., 6/9 z gry"
             }
           ],
+          "weak": [],
           "stats": [
             {
               "label": "Skuteczność z gry",
-              "away": "42,5%",
-              "home": "64,4%"
+              "away": "43%",
+              "home": "64%"
             },
             {
               "label": "Skuteczność za 3",
-              "away": "38,1%",
-              "home": "55,0%"
+              "away": "38%",
+              "home": "55%"
             },
             {
               "label": "Zbiórki",
@@ -1765,11 +1127,220 @@
               "home": "46"
             }
           ],
-          "events": [],
+          "events": [
+            "Memphis Grizzlies ustanowili rekord klubu pod względem skuteczności z gry (64,4%)",
+            "Raptors ponieśli piątą porażkę w ostatnich siedmiu meczach",
+            "Zwycięstwo 37 punktami to najwyższa wygrana Memphis w tym sezonie"
+          ],
           "absent": []
         },
         {
-          "id": "ind-phx",
+          "id": "401910181",
+          "away": {
+            "abbr": "MIN",
+            "name": "Minnesota Timberwolves",
+            "score": 104,
+            "record": "21-10",
+            "periods": [
+              28,
+              23,
+              35,
+              18
+            ]
+          },
+          "home": {
+            "abbr": "MIL",
+            "name": "Milwaukee Bucks",
+            "score": 96,
+            "record": "5-27",
+            "periods": [
+              31,
+              16,
+              24,
+              25
+            ]
+          },
+          "headline": "Minnesota Timberwolves przełamali serię porażek w Milwaukee",
+          "recap": [
+            "Minnesota Timberwolves pokonali na wyjeździe Milwaukee Bucks 104:96 w meczu, w którym prowadzenie zmieniało się aż 12 razy. Timberwolves odrobili pięciopunktową stratę, zanotowali serię 9 punktów z rzędu i wygrywali do przerwy 51:47, a w drugiej połowie ich przewaga sięgała 15 punktów. W samej końcówce punkty Braydena Burriesa zmniejszyły dystans do 101:96 na 1:24 przed końcem, lecz w kluczowych momentach punkty z rzutów wolnych dla gości zdobywał Rudy Gobert.",
+            "Rudy Gobert zakończył mecz z imponującym double-double składającym się z 23 punktów i 18 zbiórek, a Jonathan Kuminga również zdobył dla Minnesoty 23 punkty oraz 8 zbiórek. Po stronie gospodarzy wyróżnili się Kel'el Ware, zdobywca 19 punktów i 19 zbiórek, oraz Kyle Kuzma z dorobkiem 23 punktów i 6 zbiórek.",
+            "Słabszy występ zaliczył Jaden McDaniels z Minnesoty, zdobywając 9 punktów i trafiając zaledwie 4 z 14 rzutów z gry oraz 0 z 6 za trzy. LaMelo Ball dołożył 11 punktów, ale miał też 6 strat i 1/5 z dystansu. W zespole Milwaukee słabą skutecznością wykazał się Brayden Burries, który trafił tylko 5 z 18 rzutów z gry (1/6 za trzy), uzyskując 15 punktów."
+          ],
+          "top": [
+            {
+              "name": "Rudy Gobert",
+              "team": "MIN",
+              "line": "23 pkt, 18 zb., 2 bl., 9/10 z gry"
+            },
+            {
+              "name": "Kel'el Ware",
+              "team": "MIL",
+              "line": "19 pkt, 19 zb., 2 prz., 2 bl., 8/13 z gry, 1/4 za 3"
+            },
+            {
+              "name": "Jonathan Kuminga",
+              "team": "MIN",
+              "line": "23 pkt, 8 zb., 2 prz., 9/14 z gry, 2/4 za 3"
+            },
+            {
+              "name": "Kyle Kuzma",
+              "team": "MIL",
+              "line": "23 pkt, 6 zb., 4 as., 2 prz., 10/19 z gry, 1/5 za 3, 4 strat"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Jaden McDaniels",
+              "team": "MIN",
+              "line": "9 pkt, 6 zb., 4/14 z gry, 0/6 za 3"
+            },
+            {
+              "name": "LaMelo Ball",
+              "team": "MIN",
+              "line": "11 pkt, 5 zb., 8 as., 5/11 z gry, 1/5 za 3, 6 strat"
+            },
+            {
+              "name": "Brayden Burries",
+              "team": "MIL",
+              "line": "15 pkt, 7 zb., 3 prz., 5/18 z gry, 1/6 za 3"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "48%",
+              "home": "39%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "24%",
+              "home": "22%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "52",
+              "home": "48"
+            },
+            {
+              "label": "Asysty",
+              "away": "26",
+              "home": "21"
+            },
+            {
+              "label": "Straty",
+              "away": "15",
+              "home": "15"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "66",
+              "home": "52"
+            }
+          ],
+          "events": [
+            "Milwaukee Bucks ponieśli dziewiątą porażkę z rzędu",
+            "Minnesota Timberwolves przełamali serię trzech porażek z rzędu"
+          ],
+          "absent": []
+        },
+        {
+          "id": "401910182",
+          "away": {
+            "abbr": "OKC",
+            "name": "Oklahoma City Thunder",
+            "score": 108,
+            "record": "16-14",
+            "periods": [
+              30,
+              30,
+              23,
+              25
+            ]
+          },
+          "home": {
+            "abbr": "NO",
+            "name": "New Orleans Pelicans",
+            "score": 98,
+            "record": "8-24",
+            "periods": [
+              28,
+              25,
+              27,
+              18
+            ]
+          },
+          "headline": "Oklahoma City Thunder pokonali New Orleans Pelicans",
+          "recap": [
+            "Oklahoma City Thunder pokonali New Orleans Pelicans 108:98, odrabiając na początku trzypunktową stratę. Pierwsza połowa była wyrównana i obfitowała w 10 zmian prowadzenia, jednak Thunder zamknęli drugą kwartę serią 6-0 i prowadzili do przerwy 60:53. W czwartej kwarcie Zach LaVine rzutem za trzy wyprowadził Pelicans na prowadzenie 86:85, ale Thunder odpowiedzieli 6-punktową serią i nie oddali już przewagi do syreny końcowej.",
+            "Bohaterem zwycięzców z ławki rezerwowych był Aday Mara, który zanotował 25 punktów, 7 zbiórek, 7 asyst oraz 3 bloki. Isaiah Hartenstein zaliczył double-double w postaci 13 punktów i 11 zbiórek. W ekipie z Nowego Orleanu wyróżnił się Jeremiah Fears, zdobywca 24 punktów, 5 zbiórek i 6 asyst, a Saddiq Bey dołożył 16 punktów i 4 przechwyty.",
+            "W spotkaniu nie wyznaczono indywidualnie zawodników z rażąco słabym występem, ale statystyki zespołu z Nowego Orleanu pokazują przyczyny ich porażki. Pelicans osiągnęli zaledwie 30% skuteczności w rzutach za trzy punkty oraz rozdali 21 asyst przy 32 asystach Thunder, dając się też przewyższyć w zbiórkach (41 do 47)."
+          ],
+          "top": [
+            {
+              "name": "Aday Mara",
+              "team": "OKC",
+              "line": "25 pkt, 7 zb., 7 as., 3 bl., 11/15 z gry"
+            },
+            {
+              "name": "Jeremiah Fears",
+              "team": "NO",
+              "line": "24 pkt, 5 zb., 6 as., 9/13 z gry, 2/3 za 3"
+            },
+            {
+              "name": "Isaiah Hartenstein",
+              "team": "OKC",
+              "line": "13 pkt, 11 zb., 6 as., 2 bl., 6/9 z gry"
+            },
+            {
+              "name": "Saddiq Bey",
+              "team": "NO",
+              "line": "16 pkt, 6 zb., 4 prz., 7/15 z gry, 2/7 za 3"
+            }
+          ],
+          "weak": [],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "52%",
+              "home": "44%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "38%",
+              "home": "30%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "47",
+              "home": "41"
+            },
+            {
+              "label": "Asysty",
+              "away": "32",
+              "home": "21"
+            },
+            {
+              "label": "Straty",
+              "away": "14",
+              "home": "10"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "56",
+              "home": "46"
+            }
+          ],
+          "events": [
+            "Rekord kariery Adaya Mary (25 punktów)",
+            "Pelicans zakończyli serię pięciu meczów u siebie bez wygranej i ponieśli szóstą porażkę z rzędu",
+            "Pelicans mają bilans 0-4 pod nieobecność Ziona Williamsona w tym sezonie"
+          ],
+          "absent": [
+            "Alex Caruso (OKC)"
+          ]
+        },
+        {
+          "id": "401910183",
           "away": {
             "abbr": "IND",
             "name": "Indiana Pacers",
@@ -1794,17 +1365,17 @@
               15
             ]
           },
-          "headline": "Pacers odrabiają 19 punktów i wygrywają o 29",
+          "headline": "Indiana Pacers rozbili Phoenix Suns na ich parkiecie",
           "recap": [
-            "Phoenix prowadziło 30:11 i wygrało pierwszą kwartę 35:20. Resztę meczu przegrało 47:91. Indiana wyszła na prowadzenie jeszcze przed przerwą (52:49), a trzecią kwartę wygrała 38:18.",
-            "Obi Toppin zdobył 25 punktów w niecałe 23 minuty (5 z 9 za trzy). Aaron Nesmith trafił 7 z 8 rzutów i dodał 24 punkty, a Pascal Siakam 20.",
-            "Devin Booker rzucił 26 punktów, ale przy 7 z 20 z gry. Dejounte Murray miał 3 punkty i 6 strat w 17 minut."
+            "Indiana Pacers odnieśli zdecydowane zwycięstwo nad Phoenix Suns 111:82, mimo że w pierwszej kwarcie przegrywali różnicą aż 19 punktów (20:35). Pacers odrobili te straty jeszcze przed przerwą, schodząc do szatni z wynikiem 52:49. W drugiej połowie goście całkowicie zdominowali boiskowe wydarzenia, popisując się m.in. serią 11 punktów z rzędu i powiększając swoje prowadzenie maksymalnie do 30 punktów.",
+            "Najlepszymi strzelcami Indiany byli Obi Toppin, który zdobył 25 punktów i 5 zbiórek (10/15 z gry, 5/9 za trzy), oraz Aaron Nesmith z dorobkiem 24 punktów na znakomitej skuteczności (7/8 z gry, 3/3 za trzy). Dla Phoenix Suns Devin Booker rzucił 26 punktów (z czego 20 w pierwszej kwarcie), a Jamaree Bouyea dodał 11 punktów.",
+            "W barwach Pacers słabszy dzień miał Andrew Nembhard, który zakończył spotkanie z zaledwie 4 punktami i skutecznością 2/8 z gry. Klęska Suns wynikała również ze słabej dyspozycji całego zespołu – Phoenix zanotowało zaledwie 37% skuteczności z gry, 27% w rzutach za trzy punkty oraz uzbierało tylko 14 asyst."
           ],
           "top": [
             {
               "name": "Aaron Nesmith",
               "team": "IND",
-              "line": "24 pkt, 7/8 z gry, 3/3 za 3"
+              "line": "24 pkt, 2 prz., 7/8 z gry, 3/3 za 3"
             },
             {
               "name": "Obi Toppin",
@@ -1812,43 +1383,33 @@
               "line": "25 pkt, 5 zb., 10/15 z gry, 5/9 za 3"
             },
             {
-              "name": "Pascal Siakam",
-              "team": "IND",
-              "line": "20 pkt, 8 zb., 7/13 z gry"
-            },
-            {
               "name": "Devin Booker",
               "team": "PHX",
-              "line": "26 pkt, 7/20 z gry, 10/11 wolne"
+              "line": "26 pkt, 7/20 z gry, 2/4 za 3"
+            },
+            {
+              "name": "Jamaree Bouyea",
+              "team": "PHX",
+              "line": "11 pkt, 4 zb., 5/11 z gry"
             }
           ],
           "weak": [
             {
-              "name": "Dejounte Murray",
-              "team": "PHX",
-              "line": "3 pkt, 1/5 z gry, 6 strat"
-            },
-            {
-              "name": "Kelly Oubre Jr.",
+              "name": "Andrew Nembhard",
               "team": "IND",
-              "line": "6 pkt, 2/10 z gry"
-            },
-            {
-              "name": "Miles Bridges",
-              "team": "PHX",
-              "line": "8 pkt, 2/8 z gry"
+              "line": "4 pkt, 5 zb., 9 as., 2 prz., 2/8 z gry"
             }
           ],
           "stats": [
             {
               "label": "Skuteczność z gry",
-              "away": "50,6%",
-              "home": "37,2%"
+              "away": "51%",
+              "home": "37%"
             },
             {
               "label": "Skuteczność za 3",
-              "away": "44,0%",
-              "home": "26,9%"
+              "away": "44%",
+              "home": "27%"
             },
             {
               "label": "Zbiórki",
@@ -1871,8 +1432,305 @@
               "home": "38"
             }
           ],
-          "events": [],
+          "events": [
+            "Indiana Pacers przerwali serię pięciu zwycięstw z rzędu Phoenix Suns"
+          ],
           "absent": []
+        },
+        {
+          "id": "401910184",
+          "away": {
+            "abbr": "DEN",
+            "name": "Denver Nuggets",
+            "score": 132,
+            "record": "16-12",
+            "periods": [
+              41,
+              30,
+              36,
+              25
+            ]
+          },
+          "home": {
+            "abbr": "LAL",
+            "name": "Los Angeles Lakers",
+            "score": 110,
+            "record": "23-7",
+            "periods": [
+              37,
+              21,
+              24,
+              28
+            ]
+          },
+          "headline": "Denver Nuggets pokonali Los Angeles Lakers",
+          "recap": [
+            "Denver Nuggets zwyciężyli na wyjeździe z Los Angeles Lakers 132:110. Gospodarze prowadzili na początku różnicą 10 punktów, lecz Denver odpowiedziało serią 12 punktów z rzędu i schodziło na przerwę prowadząc 71:58. W drugiej połowie przyjezdni stopniowo powiększali dystans, osiągając maksymalnie 32 punkty przewagi i nie pozwalając Lakers na podjęcie walki w końcówce.",
+            "Znakomity występ w barwach Nuggets zaliczył Jamal Murray, który rzucił 39 punktów, miał 7 zbiórek i 7 asyst. Nikola Jokic dołożył double-double złożone z 14 punktów i 10 asyst. Po stronie Lakers wyróżnił się Luka Doncic z dorobkiem 24 punktów i 8 asyst, a Ziaire Williams dorzucił 16 punktów z ławki.",
+            "W meczu nie wyznaczono poszczególnych graczy jako najsłabszych, ale statystyki pokazują przewagę Denver. Lakers ustępowali rywalom w skuteczności z gry (40% przy 52% Nuggets) oraz popełnili 16 strat, podczas gdy przyjezdni zanotowali ich jedynie 11."
+          ],
+          "top": [
+            {
+              "name": "Jamal Murray",
+              "team": "DEN",
+              "line": "39 pkt, 7 zb., 7 as., 12/16 z gry, 8/12 za 3, 4 strat"
+            },
+            {
+              "name": "Nikola Jokic",
+              "team": "DEN",
+              "line": "14 pkt, 6 zb., 10 as., 5/10 z gry, 2/4 za 3"
+            },
+            {
+              "name": "Luka Doncic",
+              "team": "LAL",
+              "line": "24 pkt, 8 as., 2 prz., 7/15 z gry, 4/8 za 3, 6 strat"
+            },
+            {
+              "name": "Ziaire Williams",
+              "team": "LAL",
+              "line": "16 pkt, 6/9 z gry, 2/4 za 3"
+            }
+          ],
+          "weak": [],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "52%",
+              "home": "40%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "47%",
+              "home": "44%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "47",
+              "home": "44"
+            },
+            {
+              "label": "Asysty",
+              "away": "35",
+              "home": "21"
+            },
+            {
+              "label": "Straty",
+              "away": "11",
+              "home": "16"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "40",
+              "home": "34"
+            }
+          ],
+          "events": [
+            "8 trójek: Jamal Murray (DEN)",
+            "Jamal Murray trafił 8 rzutów za 3 punkty"
+          ],
+          "absent": []
+        },
+        {
+          "id": "401910185",
+          "away": {
+            "abbr": "DAL",
+            "name": "Dallas Mavericks",
+            "score": 117,
+            "record": "18-11",
+            "periods": [
+              31,
+              31,
+              28,
+              27
+            ]
+          },
+          "home": {
+            "abbr": "SAC",
+            "name": "Sacramento Kings",
+            "score": 111,
+            "record": "4-25",
+            "periods": [
+              21,
+              38,
+              30,
+              22
+            ]
+          },
+          "headline": "Dallas Mavericks pokonali Sacramento Kings po zaciętej końcówce",
+          "recap": [
+            "Dallas Mavericks pokonali Sacramento Kings 117:111 w spotkaniu pełnym emocji. Mavericks wyszli na prowadzenie 11:2 i prowadzili w meczu różnicą do 14 punktów, lecz Kings zdołali odrobić straty i w trzeciej kwarcie dochodziło aż do 12 zmian prowadzenia. W zaciętej końcówce decydujący rzut za trzy punkty na 56 sekund przed końcem trafił Caleb Martin (115:109), a wygraną gości przypieczętowały rzuty wolne.",
+            "Świetne zawody rozegrał Cooper Flagg, zaliczając 39 punktów, 15 asyst oraz 7 zbiórek dla Mavericks. Caleb Martin wsparł go 26 punktami. W zespole z Sacramento liderem był Darius Acuff Jr., zdobywca 28 punktów i 11 asyst, a Zach LaVine zdobył 25 punktów.",
+            "Żaden z graczy nie został oficjalnie uznany za najsłabszego w meczu. Statystyki pokazują jednak mankamenty Dallas Mavericks – goście popełnili aż 20 strat oraz trafili tylko 73,7% rzutów wolnych (28 na 38 próbowanych), co pozwoliło Kings utrzymać się w grze do ostatnich sekund."
+          ],
+          "top": [
+            {
+              "name": "Cooper Flagg",
+              "team": "DAL",
+              "line": "39 pkt, 7 zb., 15 as., 9/18 z gry, 2/6 za 3, 5 strat"
+            },
+            {
+              "name": "Darius Acuff Jr.",
+              "team": "SAC",
+              "line": "28 pkt, 11 as., 10/24 z gry, 6/13 za 3, 4 strat"
+            },
+            {
+              "name": "Caleb Martin",
+              "team": "DAL",
+              "line": "26 pkt, 6 zb., 9/15 z gry, 4/6 za 3"
+            },
+            {
+              "name": "Zach LaVine",
+              "team": "SAC",
+              "line": "25 pkt, 2 prz., 9/19 z gry, 3/9 za 3"
+            }
+          ],
+          "weak": [],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "53%",
+              "home": "50%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "32%",
+              "home": "38%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "42",
+              "home": "26"
+            },
+            {
+              "label": "Asysty",
+              "away": "27",
+              "home": "25"
+            },
+            {
+              "label": "Straty",
+              "away": "20",
+              "home": "17"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "54",
+              "home": "54"
+            }
+          ],
+          "events": [
+            "Cooper Flagg (DAL): 7 zbiórek, 15 asyst",
+            "Cooper Flagg pobił rekord kariery w asystach (15 asyst)",
+            "Cooper Flagg zanotował dziesiąty mecz w sezonie z dorobkiem co najmniej 30 punktów"
+          ],
+          "absent": [
+            "Naji Marshall (DAL)"
+          ]
+        },
+        {
+          "id": "401910186",
+          "away": {
+            "abbr": "GS",
+            "name": "Golden State Warriors",
+            "score": 109,
+            "record": "15-15",
+            "periods": [
+              22,
+              24,
+              26,
+              37
+            ]
+          },
+          "home": {
+            "abbr": "LAC",
+            "name": "LA Clippers",
+            "score": 114,
+            "record": "6-23",
+            "periods": [
+              30,
+              28,
+              31,
+              25
+            ]
+          },
+          "headline": "LA Clippers pokonali Golden State Warriors",
+          "recap": [
+            "LA Clippers odnieśli zwycięstwo nad Golden State Warriors 114:109. Gospodarze kontrolowali spotkanie przez większość czasu, budując aż 23-punktową przewagę i prowadząc do przerwy 58:46. Warriors rzucili się do odrabiania strat w czwartej kwarcie i po punkcie Stephena Curry'ego na 27 sekund przed końcem zbliżyli się na 109:111. Wynik meczu z linii rzutów wolnych ustalili jednak Brandon Ingram i Baba Miller.",
+            "Dla wygranych najwięcej punktów zdobyli Brook Lopez (18 punktów, 5/7 za trzy) oraz Max Strus (18 punktów, 12 zbiórek). W ekipie z Golden State pierwsze skrzypce grał Stephen Curry, zapisując na swoim koncie 32 punkty i 10 zbiórek, a Brandin Podziemski zdobył 24 punkty.",
+            "W zespole Clippers słabiej wypadł Brandon Ingram, trafiając zaledwie 3 z 13 rzutów z gry i popełniając 4 straty (11 punktów). Po stronie Warriors poniżej oczekiwań zagrał Yaxel Lendeborg, który zyskał 9 punktów przy skuteczności 3/13 z gry i 1/6 za trzy."
+          ],
+          "top": [
+            {
+              "name": "Stephen Curry",
+              "team": "GS",
+              "line": "32 pkt, 10 zb., 2 prz., 8/22 z gry, 5/17 za 3"
+            },
+            {
+              "name": "Brook Lopez",
+              "team": "LAC",
+              "line": "18 pkt, 7 zb., 6/8 z gry, 5/7 za 3"
+            },
+            {
+              "name": "Max Strus",
+              "team": "LAC",
+              "line": "18 pkt, 12 zb., 4 as., 2 prz., 7/14 z gry, 4/10 za 3"
+            },
+            {
+              "name": "Brandin Podziemski",
+              "team": "GS",
+              "line": "24 pkt, 5 zb., 9/18 z gry, 5/10 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Brandon Ingram",
+              "team": "LAC",
+              "line": "11 pkt, 6 as., 3/13 z gry, 1/3 za 3, 4 strat"
+            },
+            {
+              "name": "Yaxel Lendeborg",
+              "team": "GS",
+              "line": "9 pkt, 10 zb., 8 as., 3/13 z gry, 1/6 za 3"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "38%",
+              "home": "45%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "27%",
+              "home": "42%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "47",
+              "home": "44"
+            },
+            {
+              "label": "Asysty",
+              "away": "27",
+              "home": "32"
+            },
+            {
+              "label": "Straty",
+              "away": "13",
+              "home": "15"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "42",
+              "home": "32"
+            }
+          ],
+          "events": [
+            "LA Clippers przełamali serię ośmiu porażek z rzędu",
+            "Warriors ponieśli piątą porażkę w ostatnich sześciu meczach"
+          ],
+          "absent": [
+            "De'Anthony Melton (GS)"
+          ]
         }
       ],
       "next": [
@@ -1907,357 +1765,13 @@
           "away": "Denver Nuggets"
         }
       ],
-      "complete": false
+      "complete": true
     },
     "football": {
       "ucl": {
         "matches": [],
-        "last": [
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2026-12-08T18:45+01:00",
-            "home": "Viking",
-            "away": "Feyenoord",
-            "id": "Viking-Feyenoord",
-            "homeScore": 3,
-            "awayScore": 2,
-            "goals": [],
-            "red": [],
-            "recap": [],
-            "stats": []
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2026-12-08T18:45+01:00",
-            "home": "Villarreal",
-            "away": "Sabah",
-            "id": "Villarreal-Sabah",
-            "homeScore": 4,
-            "awayScore": 2,
-            "goals": [],
-            "red": [],
-            "recap": [],
-            "stats": []
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2026-12-08T21:00+01:00",
-            "home": "AEK Ateny",
-            "away": "Galatasaray",
-            "id": "AEK Ateny-Galatasaray",
-            "homeScore": 3,
-            "awayScore": 3,
-            "goals": [],
-            "red": [],
-            "recap": [],
-            "stats": []
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2026-12-08T21:00+01:00",
-            "home": "Roma",
-            "away": "Sporting",
-            "id": "Roma-Sporting",
-            "homeScore": 0,
-            "awayScore": 0,
-            "goals": [],
-            "red": [],
-            "recap": [],
-            "stats": []
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2026-12-08T21:00+01:00",
-            "home": "Aston Villa",
-            "away": "PSG",
-            "id": "Aston Villa-PSG",
-            "homeScore": 1,
-            "awayScore": 1,
-            "goals": [],
-            "red": [],
-            "recap": [],
-            "stats": []
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2026-12-08T21:00+01:00",
-            "home": "FC Barcelona",
-            "away": "Manchester City",
-            "id": "FC Barcelona-Manchester City",
-            "homeScore": 2,
-            "awayScore": 1,
-            "goals": [],
-            "red": [],
-            "recap": [],
-            "stats": []
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2026-12-08T21:00+01:00",
-            "home": "Bayern Monachium",
-            "away": "Slavia Praga",
-            "id": "Bayern Monachium-Slavia Praga",
-            "homeScore": 3,
-            "awayScore": 5,
-            "goals": [],
-            "red": [],
-            "recap": [],
-            "stats": []
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2026-12-08T21:00+01:00",
-            "home": "Manchester United",
-            "away": "RB Leipzig",
-            "id": "Manchester United-RB Leipzig",
-            "homeScore": 1,
-            "awayScore": 1,
-            "goals": [],
-            "red": [],
-            "recap": [],
-            "stats": []
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2026-12-08T21:00+01:00",
-            "home": "Napoli",
-            "away": "Club Brugge",
-            "id": "Napoli-Club Brugge",
-            "homeScore": 2,
-            "awayScore": 1,
-            "goals": [],
-            "red": [],
-            "recap": [],
-            "stats": []
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2026-12-09T18:45+01:00",
-            "home": "Real Betis",
-            "away": "Como",
-            "id": "Real Betis-Como",
-            "homeScore": 0,
-            "awayScore": 0,
-            "goals": [],
-            "red": [],
-            "recap": [],
-            "stats": []
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2026-12-09T18:45+01:00",
-            "home": "Slovan Bratysława",
-            "away": "Szachtar Donieck",
-            "id": "Slovan Bratysława-Szachtar Donieck",
-            "homeScore": 0,
-            "awayScore": 3,
-            "goals": [],
-            "red": [],
-            "recap": [],
-            "stats": []
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2026-12-09T21:00+01:00",
-            "home": "Arsenal",
-            "away": "Real Madryt",
-            "id": "Arsenal-Real Madryt",
-            "homeScore": 2,
-            "awayScore": 4,
-            "goals": [],
-            "red": [],
-            "recap": [],
-            "stats": []
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2026-12-09T21:00+01:00",
-            "home": "Borussia Dortmund",
-            "away": "Inter Mediolan",
-            "id": "Borussia Dortmund-Inter Mediolan",
-            "homeScore": 2,
-            "awayScore": 1,
-            "goals": [],
-            "red": [],
-            "recap": [],
-            "stats": []
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2026-12-09T21:00+01:00",
-            "home": "LASK",
-            "away": "Fenerbahçe",
-            "id": "LASK-Fenerbahçe",
-            "homeScore": 2,
-            "awayScore": 2,
-            "goals": [],
-            "red": [],
-            "recap": [],
-            "stats": []
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2026-12-09T21:00+01:00",
-            "home": "Liverpool",
-            "away": "Porto",
-            "id": "Liverpool-Porto",
-            "homeScore": 1,
-            "awayScore": 2,
-            "goals": [],
-            "red": [],
-            "recap": [],
-            "stats": []
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2026-12-09T21:00+01:00",
-            "home": "PSV",
-            "away": "Atlético Madryt",
-            "id": "PSV-Atlético Madryt",
-            "homeScore": 1,
-            "awayScore": 1,
-            "goals": [],
-            "red": [],
-            "recap": [],
-            "stats": []
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2026-12-09T21:00+01:00",
-            "home": "Lens",
-            "away": "Bodø/Glimt",
-            "id": "Lens-Bodø/Glimt",
-            "homeScore": 4,
-            "awayScore": 0,
-            "goals": [],
-            "red": [],
-            "recap": [],
-            "stats": []
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2026-12-09T21:00+01:00",
-            "home": "VfB Stuttgart",
-            "away": "Lille",
-            "id": "VfB Stuttgart-Lille",
-            "homeScore": 0,
-            "awayScore": 1,
-            "goals": [],
-            "red": [],
-            "recap": [],
-            "stats": []
-          }
-        ],
-        "next": [
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2027-01-19T18:45+01:00",
-            "home": "Bodø/Glimt",
-            "away": "Atlético Madryt"
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2027-01-19T18:45+01:00",
-            "home": "Galatasaray",
-            "away": "Feyenoord"
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2027-01-19T21:00+01:00",
-            "home": "AEK Ateny",
-            "away": "Roma"
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2027-01-19T21:00+01:00",
-            "home": "Aston Villa",
-            "away": "Borussia Dortmund"
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2027-01-19T21:00+01:00",
-            "home": "Inter Mediolan",
-            "away": "Liverpool"
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2027-01-19T21:00+01:00",
-            "home": "Porto",
-            "away": "Slavia Praga"
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2027-01-19T21:00+01:00",
-            "home": "Lille",
-            "away": "Slovan Bratysława"
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2027-01-19T21:00+01:00",
-            "home": "Real Madryt",
-            "away": "LASK"
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2027-01-19T21:00+01:00",
-            "home": "VfB Stuttgart",
-            "away": "Club Brugge"
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2027-01-20T18:45+01:00",
-            "home": "Fenerbahçe",
-            "away": "Villarreal"
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2027-01-20T18:45+01:00",
-            "home": "Sabah",
-            "away": "Napoli"
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2027-01-20T21:00+01:00",
-            "home": "Como",
-            "away": "PSG"
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2027-01-20T21:00+01:00",
-            "home": "Manchester United",
-            "away": "Bayern Monachium"
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2027-01-20T21:00+01:00",
-            "home": "RB Leipzig",
-            "away": "Szachtar Donieck"
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2027-01-20T21:00+01:00",
-            "home": "Lens",
-            "away": "Manchester City"
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2027-01-20T21:00+01:00",
-            "home": "Real Betis",
-            "away": "Arsenal"
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2027-01-20T21:00+01:00",
-            "home": "Sporting",
-            "away": "FC Barcelona"
-          },
-          {
-            "league": "Liga Mistrzów",
-            "kickoff": "2027-01-20T21:00+01:00",
-            "home": "Viking",
-            "away": "PSV"
-          }
-        ],
+        "last": [],
+        "next": [],
         "table": [
           {
             "pos": 1,
@@ -2273,7 +1787,7 @@
           },
           {
             "pos": 3,
-            "team": "PSG",
+            "team": "Paris Saint-Germain",
             "played": 6,
             "pts": 14
           },
@@ -2312,191 +1826,47 @@
       "clubs": {
         "real": {
           "name": "Real Madryt",
-          "last": {
-            "league": "La Liga",
-            "kickoff": "2026-12-20T21:00+01:00",
-            "home": "Deportivo",
-            "away": "Real Madryt",
-            "id": "Deportivo-Real Madryt",
-            "homeScore": 0,
-            "awayScore": 3,
-            "goals": [
-              {
-                "side": "away",
-                "who": "Kylian Mbappé",
-                "min": "20'",
-                "note": "rzut karny"
-              },
-              {
-                "side": "away",
-                "who": "Kylian Mbappé",
-                "min": "65'",
-                "note": ""
-              },
-              {
-                "side": "away",
-                "who": "Jude Bellingham",
-                "min": "78'",
-                "note": ""
-              }
-            ],
-            "red": [],
-            "recap": [
-              "Mbappé miał udział we wszystkich trzech golach. Najpierw wykorzystał rzut karny, po przerwie podwyższył po podaniu Ardy Gülera, a na koniec sam obsłużył Bellinghama.",
-              "Deportivo miało swoje okazje i oddało więcej celnych strzałów, lecz Thibaut Courtois nie dał się pokonać. Real kończy rok z 8 punktami straty do Barcelony."
-            ],
-            "stats": [
-              {
-                "label": "Posiadanie piłki",
-                "home": "44%",
-                "away": "56%"
-              },
-              {
-                "label": "Gole oczekiwane (xG)",
-                "home": "1,26",
-                "away": "3,14"
-              },
-              {
-                "label": "Faule",
-                "home": "17",
-                "away": "10"
-              }
-            ]
-          },
-          "next": [
-            {
-              "league": "La Liga",
-              "kickoff": "2027-01-03T16:15+01:00",
-              "home": "Real Madryt",
-              "away": "Getafe"
-            },
-            {
-              "league": "Liga Mistrzów",
-              "kickoff": "2027-01-19T21:00+01:00",
-              "home": "Real Madryt",
-              "away": "LASK"
-            }
-          ],
+          "last": null,
+          "next": [],
           "news": [
             {
-              "title": "Militão nie odejdzie w styczniu",
-              "text": "Fabrizio Romano podaje, że Real nie planuje sprzedaży Édera Militão w zimowym oknie. Zainteresowany był Manchester United, ale klub zamknął temat. Obrońcę wysoko ceni trener José Mourinho.",
-              "source": "Przegląd Sportowy",
-              "url": "https://przegladsportowy.onet.pl/pilka-nozna/laliga/real-madryt-podjal-decyzje-w-sprawie-transferu-gwiazdy/777vdp3"
+              "title": "Real podjął decyzję dotyczącą przyszłości Rodrygo.",
+              "text": "Rodrygo pozostaje bez gry już od 297 dni. Władze Realu Madryt miały podjąć decyzję w sprawie dalszej przyszłości brazylijskiego piłkarza."
             },
             {
-              "title": "Arsenal może wrócić po Viníciusa",
-              "text": "Według Sky Sports angielski klub rozważa kolejne podejście już w styczniu. Real miałby dopuszczać rozwiązanie, które zaczyna się od wypożyczenia. To doniesienia prasowe, żaden klub ich nie potwierdził.",
-              "source": "RealMadryt.pl",
-              "url": "https://www.realmadryt.pl/news/155181-feliz-navidad-y-prospero-ano-nuevo"
+              "title": "Real Madryt rozważa wcześniejsze zakończenie wypożyczenia.",
+              "text": "W klubie trwają rozmowy dotyczące skrócenia okresu wypożyczenia jednego z zawodników. Real Madryt analizuje scenariusz szybszego zakończenia umowy i powrotu gracza."
             },
             {
-              "title": "Mastantuono może wcześniej wrócić z Fiorentiny",
-              "text": "Romano zapowiada rozmowy z włoskim klubem o przyszłości Franco Mastantuono. Ani piłkarz, ani Real nie chcą, żeby siedział na ławce. Możliwe jest skrócenie wypożyczenia.",
-              "source": "RealMadryt.pl",
-              "url": "https://www.realmadryt.pl/"
+              "title": "Wokół przyszłości Viniciusa Júniora pojawiają się doniesienia.",
+              "text": "Według serwisu Mecze24 Arsenal rozważa wypożyczenie Viniciusa Júniora z Realu Madryt. Media donoszą również o możliwym rozpatrywaniu ofert transferowych przez madrycki klub."
             },
             {
-              "title": "Real liderem kontuzji w Europie",
-              "text": "Raport firmy Howden wskazuje, że w poprzednim sezonie to Real poniósł przez urazy największe koszty spośród czołowych klubów kontynentu. Cała La Liga zanotowała 1221 kontuzji, najwięcej wśród badanych lig.",
-              "source": "RealMadryt.pl",
-              "url": "https://www.realmadryt.pl/news/155183-howden-w-poprzednim-sezonie-kontuzje-kosztowaly-real-madryt-najwiecej-w-europejskiej-czolowce"
+              "title": "Real interesuje się gwiazdą Bayernu Monachium.",
+              "text": "Według serwisu Zawód Typer Real Madryt znajduje się w centrum uwagi w kontekście transferu gwiazdy Bayernu. Ewentualna kwota transakcji jest szacowana na ponad 222 miliony euro."
             }
           ]
         },
         "barca": {
           "name": "FC Barcelona",
-          "last": {
-            "league": "La Liga",
-            "kickoff": "2026-12-19T21:00+01:00",
-            "home": "FC Barcelona",
-            "away": "Real Sociedad",
-            "id": "FC Barcelona-Real Sociedad",
-            "homeScore": 3,
-            "awayScore": 0,
-            "goals": [
-              {
-                "side": "home",
-                "who": "Raphinha",
-                "min": "1'",
-                "note": ""
-              },
-              {
-                "side": "home",
-                "who": "Raphinha",
-                "min": "5'",
-                "note": ""
-              },
-              {
-                "side": "home",
-                "who": "João Cancelo",
-                "min": "51'",
-                "note": ""
-              }
-            ],
-            "red": [
-              {
-                "side": "home",
-                "who": "Gerard Martín",
-                "min": "38'",
-                "note": ""
-              }
-            ],
-            "recap": [
-              "Po pięciu minutach było 2:0, oba gole strzelił Raphinha. Od 38. minuty Barcelona grała w dziesięciu po czerwonej kartce Gerarda Martína, a mimo to podwyższyła: João Cancelo trafił z dystansu po podaniu Raphinhi.",
-              "Raphinha ma już 24 gole i prowadzi w klasyfikacji strzelców La Ligi. Barcelona kończy rok na pierwszym miejscu."
-            ],
-            "stats": [
-              {
-                "label": "Posiadanie piłki",
-                "home": "61%",
-                "away": "39%"
-              },
-              {
-                "label": "Strzały",
-                "home": "20",
-                "away": "11"
-              }
-            ]
-          },
-          "next": [
-            {
-              "league": "La Liga",
-              "kickoff": "2027-01-02T21:00+01:00",
-              "home": "Espanyol",
-              "away": "FC Barcelona"
-            },
-            {
-              "league": "Liga Mistrzów",
-              "kickoff": "2027-01-20T21:00+01:00",
-              "home": "Sporting",
-              "away": "FC Barcelona"
-            }
-          ],
+          "last": null,
+          "next": [],
           "news": [
             {
-              "title": "Marc Bernal podpisał kontrakt do 2031 roku",
-              "text": "Klub oficjalnie ogłosił nową umowę pomocnika. Bernal wywalczył w tym sezonie miejsce w pierwszej drużynie.",
-              "source": "Yahoo Sports",
-              "url": "https://sports.yahoo.com/soccer/articles/fc-barcelona-news-24-december-100000160.html"
+              "title": "Wojciech Szczęsny o swojej przyszłości w Barcelonie.",
+              "text": "Wojciech Szczęsny przyznał, że to mogą być jego ostatnie święta spędzane w barwach Barcelony. Kontrakt polskiego bramkarza z katalońskim klubem wygasa w czerwcu."
             },
             {
-              "title": "Szczęsny: to raczej mój ostatni rok w Barcelonie",
-              "text": "Wojciech Szczęsny przyznał, że zbliża się do końca kariery i ten sezon będzie prawdopodobnie jego ostatnim w Katalonii. Jego wypowiedź przytacza „Marca”.",
-              "source": "Barca Blaugranes",
-              "url": "https://www.barcablaugranes.com/barcelona-news/141711/fc-barcelona-news-24-december-2026-marc-bernal-agrees-contract-extension-luis-enrique-hansi-flick"
+              "title": "Raphinha przekazał paczki żywnościowe dla Porto Alegre.",
+              "text": "Piłkarz FC Barcelony Raphinha zaangażował się w akcję charytatywną na rzecz mieszkańców Porto Alegre. Skrzydłowy sfinansował 2400 paczek z żywnością."
             },
             {
-              "title": "Derby z Espanyolem bez Gerarda Martína",
-              "text": "Obrońca odcierpi jeden mecz zawieszenia za czerwoną kartkę z Realem Sociedad. Derby odbędą się 2 stycznia o 21:00.",
-              "source": "Barca Blaugranes",
-              "url": "https://www.barcablaugranes.com/barcelona-news/141711/fc-barcelona-news-24-december-2026-marc-bernal-agrees-contract-extension-luis-enrique-hansi-flick"
+              "title": "Hansi Flick planuje przyszłość i bije rekordy.",
+              "text": "Trener Hansi Flick przygotowuje plan rozwoju dla Ebrimy Tunkary na 2027 rok. Pod wodzą niemieckiego szkoleniowca Barcelona ustanawia rekordy klubu i bywa porównywana do zespołu Pepa Guardioli."
             },
             {
-              "title": "Luis Enrique nie wróci do Barcelony",
-              "text": "Trener wykluczył powrót na ławkę klubu, z którym zdobywał trofea. Tłumaczy, że przyzwyczaił się do pracy przy innych możliwościach finansowych.",
-              "source": "Infobae",
-              "url": "https://www.infobae.com/espana/agencias/2026/12/23/jueves-24-de-diciembre-de-2026/"
+              "title": "Piłkarz Barcelony odrzucił ofertę Manchesteru United.",
+              "text": "Jednego z zawodników FC Barcelony łączono z przenosinami do Anglii, jednak odrzucił on propozycję Manchesteru United. Gracz dokonał już wyboru nowego klubu."
             }
           ]
         }
@@ -2534,7 +1904,7 @@
         },
         {
           "pos": 6,
-          "team": "Athletic Bilbao",
+          "team": "Athletic Club",
           "played": 17,
           "pts": 27
         }
