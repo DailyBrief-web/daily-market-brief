@@ -268,8 +268,10 @@ def fetch_nba(night: date) -> dict:
         facts[game["id"]] = fact
 
     described = 0
-    for i in range(0, len(games), 8):  # partiami, zeby odpowiedz sie nie urwala
-        batch = games[i:i + 8]
+    # Dopoki mecze trwaja, nie zuzywamy limitu Gemini - opisy powstana, gdy skonczy sie ostatni.
+    ready = games if len(done) == len(events) else []
+    for i in range(0, len(ready), 8):  # partiami, zeby odpowiedz sie nie urwala
+        batch = ready[i:i + 8]
         try:
             texts = ask_json(NBA_PROMPT + json.dumps({g["id"]: facts[g["id"]] for g in batch}, ensure_ascii=False),
                              tries=3)

@@ -15,7 +15,9 @@ on:
     # godzin, wiec dokladamy kolejne proby. Gdy brief jest juz kompletny,
     # skrypt nic nie pobiera (nie zuzywa limitu Gemini) i nie tworzy commita.
     - cron: '30 23 * * *'  # 23:30 UTC
-    - cron: '0 4 * * *'    # 04:00 UTC
+    # Rano co godzine (03:17-09:17 w Polsce zima), poza pelna godzina, kiedy kolejka
+    # GitHuba jest najdluzsza. Nocne mecze NBA koncza sie ok. 06:00-06:30 UTC.
+    - cron: '17 2-8 * * *'
     - cron: '0 11 * * *'   # 11:00 UTC
     - cron: '0 15 * * *'   # 15:00 UTC
   workflow_dispatch: {}   # pozwala odpalic recznie z zakladki Actions
