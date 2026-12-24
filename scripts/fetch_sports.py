@@ -232,12 +232,18 @@ def keep_verified(text: str, facts) -> str:
 
 NBA_PROMPT = """Jestes polskim dziennikarzem koszykarskim. Ponizej fakty z meczow NBA (JSON, klucz = id meczu).
 Dla KAZDEGO meczu napisz po polsku:
-- "headline": jedno zdanie, maksymalnie 9 slow, bez kropki na koncu;
+- "headline": jedno zdanie, maksymalnie 9 slow, bez kropki na koncu. Ma mowic, CO sie wydarzylo:
+  bohater, zwrot akcji albo rekord. Dobrze: "Tatum ratuje Boston, dziesiata wygrana z rzedu",
+  "Pacers odrabiaja 19 punktow i wygrywaja o 29". Zle: "Denver Nuggets pokonali Los Angeles Lakers";
 - "recap": 2-3 akapity (lista tekstow). Przebieg meczu: kto prowadzil, kluczowe serie, odrabianie strat,
   koncowka i rzuty na zwyciestwo; potem najlepsi zawodnicy z liczbami; potem kto zawiodl i co to pokazuje w liczbach;
 - "events": lista krotkich faktow z relacji agencyjnej: rekordy, kamienie milowe, serie zwyciestw lub porazek,
-  kontuzje odniesione w meczu, game-winnery. Pusta lista, jesli nic takiego nie ma.
+  kontuzje odniesione w meczu, game-winnery. Nie powtarzaj tego, co juz jest w polu "events".
+  Pusta lista, jesli nic takiego nie ma.
 Zasady: uzywaj WYLACZNIE podanych faktow i liczb, niczego nie dopowiadaj ani nie licz samodzielnie.
+O "zacietej koncowce" pisz tylko przy roznicy do 6 punktow. Nie pisz o brakujacych danych
+ani o nazwach pol, po prostu pomin temat. Zawodnicy zdobywaja punkty, ale zbiorki i asysty "maja" lub "dokladaja".
+Uzywaj potocznych nazw druzyn (Boston, Celtics), nie pelnych za kazdym razem.
 Nie kopiuj zdan z relacji agencyjnej, pisz wlasnymi slowami. Nazwiska w oryginalnej pisowni.
 Zwroc WYLACZNIE JSON: {"<id>": {"headline": "...", "recap": ["..."], "events": ["..."]}}
 
@@ -349,19 +355,45 @@ FOOTBALL_PROMPT = """Jestes polskim dziennikarzem pilkarskim. Ponizej JSON z mec
    {"title": "jedno krotkie zdanie, do 9 slow", "text": "2-4 zdania z konkretami i nazwiskami"}.
    Plotki transferowe oznaczaj wprost ("wedlug ..."), nie podawaj ich jako faktow. Pomijaj sekcje kobiet,
    koszykowke, zapowiedzi transmisji i typy bukmacherskie. Nie dopowiadaj szczegolow spoza naglowkow.
+   Pomijaj naglowki, ktore nie mowia, o kogo chodzi ("gwiazda", "jeden z zawodnikow"). Lepiej dwie konkretne
+   wiadomosci niz cztery ogolne. Tytul ma podawac fakt: "Bernal podpisal kontrakt do 2031 roku".
 Zwroc WYLACZNIE JSON: {"matches": {"<id>": ["..."]}, "real": [...], "barca": [...]}
 
 Dane:
 """
 
 
+def _football_events(code: str, day: date) -> list[dict]:
+    """Mecze ligi od 21 dni wstecz do 35 dni naprzod. ESPN odrzuca czesc zapisow
+    zakresu dat (HTTP 400), wiec probujemy kolejno: zakres, miesiace, pojedyncze dni."""
+    start, end = day - timedelta(days=21), day + timedelta(days=35)
+    days = [start + timedelta(days=i) for i in range((end - start).days + 1)]
+    variants = {
+        "zakres": [f"{start:%Y%m%d}-{end:%Y%m%d}"],
+        "miesiace": sorted({f"{d:%Y%m}" for d in days}),
+        "dni": [f"{d:%Y%m%d}" for d in days],
+    }
+    last_error = None
+    for name, dates in variants.items():
+        try:
+            found = {}
+            for value in dates:
+                for e in _get(f"{ESPN}/soccer/{code}/scoreboard?dates={value}").get("events", []):
+                    if start <= _local(e).date() <= end:
+                        found[e["id"]] = e
+            print(f"INFO ({code}): {len(found)} meczow, zapis dat: {name}")
+            return list(found.values())
+        except Exception as err:
+            last_error = err
+    raise RuntimeError(last_error)
+
+
 def fetch_football(day: date) -> dict:
     """day = wczorajsza data w Polsce."""
-    span = f"{day - timedelta(days=21):%Y%m%d}-{day + timedelta(days=35):%Y%m%d}"
     events, ok = [], True
     for code, label in FOOTBALL_LEAGUES.items():
         try:
-            events += [(e, label) for e in _get(f"{ESPN}/soccer/{code}/scoreboard?dates={span}&limit=300").get("events", [])]
+            events += [(e, label) for e in _football_events(code, day)]
         except Exception as err:
             print(f"UWAGA ({label}): {err}")
             ok = False
@@ -409,7 +441,8 @@ def fetch_football(day: date) -> dict:
         for mid, m in matches.items():
             m["recap"] = [r for r in (keep_verified(p, m) for p in text.get("matches", {}).get(mid, [])) if r]
         for key in clubs:
-            clubs[key]["news"] = [n for n in text.get(key, []) if n.get("title") and n.get("text")][:4]
+            clubs[key]["news"] = [{"title": n["title"].rstrip("."), "text": n["text"]}
+                                  for n in text.get(key, []) if n.get("title") and n.get("text")][:4]
     except Exception as err:
         print(f"UWAGA (pilka, opisy): {err}")
         ok = False
