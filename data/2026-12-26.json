@@ -95,9 +95,11 @@
               30
             ]
           },
-          "headline": "San Antonio Spurs pokonuje New York Knicks",
+          "headline": "Wembanyama zdobywa 41 punktów i daje wygraną Spurs",
           "recap": [
-            "San Antonio Spurs wygrywa 93:91, różnicą 2 pkt. Najlepszy w zwycięskiej drużynie był Victor Wembanyama: 41 pkt, 13 zb., 2 prz., 2 bl., 10/24 z gry, 2/6 za 3, 4 strat."
+            "San Antonio zbudowało w meczu 16-punktową przewagę, popisując się między innymi serią 14:0 w pierwszej kwarcie. New York odrobiło 7 punktów straty i doprowadziło do remisu po 79. W kluczowych momentach Victor Wembanyama trafił rzut za trzy z faulem na 85:80, a w samej końcówce pewnie wykonywał rzuty wolne, odpierając pościg gospodarzy.",
+            "Victor Wembanyama poprowadził Spurs do wygranej, zdobywając 41 punktów oraz dokładając 13 zbiórek, 2 przechwyty i 2 bloki. Tobias Harris miał dla zwycięzców 8 punktów, 8 zbiórek i 2 bloki. W ekipy Knicks Jalen Brunson zdobył 32 punkty, 7 zbiórek i 5 asyst, natomiast Karl-Anthony Towns dołożył 15 punktów i 11 zbiórek.",
+            "Słabszy występ zaliczył Mikal Bridges z New York, który nie zdobył ani jednego punktu, trafiając 0 z 9 rzutów z gry i 0 z 5 za trzy, mając przy tym 6 zbiórek i 5 asyst. W zespole San Antonio skutecznością nie błysnął Dylan Harper, zdobywając 4 punkty przy skuteczności 2/13 z gry i 0/4 za trzy, a Stephon Castle zaliczył 4 punkty i 5 strat, trafiając 1 z 8 rzutów z gry."
           ],
           "top": [
             {
@@ -171,7 +173,9 @@
             }
           ],
           "events": [
-            "41 punktów: Victor Wembanyama (SA)"
+            "41 punktów: Victor Wembanyama (SA)",
+            "Czwarta z rzędu porażka New York Knicks",
+            "Knicks po raz pierwszy od sezonu 2021-22 spadli poniżej bilansu .500 po co najmniej 30 meczach"
           ],
           "absent": []
         },
@@ -201,9 +205,11 @@
               38
             ]
           },
-          "headline": "Boston Celtics pokonuje Miami Heat",
+          "headline": "Celtics rozbijają Heat i odnoszą jedenaste zwycięstwo z rzędu",
           "recap": [
-            "Boston Celtics wygrywa 131:85, różnicą 46 pkt. Najlepszy w zwycięskiej drużynie był Jayson Tatum: 30 pkt, 4 zb., 9 as., 4 prz., 2 bl., 12/22 z gry, 5/11 za 3."
+            "Boston całkowicie zdominował spotkanie, prowadząc w pewnym momencie różnicą aż 50 punktów. Gospodarze schodzili na przerwę przy prowadzeniu 60:41, a trzecią kwartę rozpoczęli od efektownej serii 22:2. Miami nie było w stanie nawiązać walki z rozpędzonymi Celtics.",
+            "Najlepszym strzelcem wygranych był Jayson Tatum, który zdobył 30 punktów, a także miał 4 zbiórki i 9 asyst. Derrick White dołożył 20 punktów i 6 zbiórek. Dla zespołu z Miami Giannis Antetokounmpo zdobył 21 punktów i miał 7 zbiórek, z kolei Dru Smith dołożył 7 punktów, 4 zbiórki oraz 4 asysty.",
+            "W barwach Bostonu zagrał gorzej Paul George, zdobywając zaledwie 6 punktów przy skuteczności 2/10 z gry. U pokonanych zawiódł Bam Adebayo, który zdobył 10 punktów i miał 7 zbiórek, trafiając 3 z 10 rzutów z gry oraz popełniając 4 straty."
           ],
           "top": [
             {
@@ -271,7 +277,10 @@
               "home": "40"
             }
           ],
-          "events": [],
+          "events": [
+            "11. z rzędu wygrana Boston Celtics w sezonie zasadniczym",
+            "Pierwsza w karierze porażka trenera Erika Spoelstry w meczu bożonarodzeniowym po dziewięciu wygranych z rzędu"
+          ],
           "absent": []
         },
         {
@@ -300,9 +309,11 @@
               16
             ]
           },
-          "headline": "Philadelphia 76ers pokonuje Los Angeles Lakers",
+          "headline": "LeBron James poprowadził 76ers do wygranej nad Lakers",
           "recap": [
-            "Philadelphia 76ers wygrywa 126:104, różnicą 22 pkt. Najlepszy w zwycięskiej drużynie był LeBron James: 24 pkt, 12 zb., 6 as., 8/14 z gry, 2/3 za 3."
+            "W dalszej części spotkania goście stopniowo powiększali przewagę, osiągając maksymalnie 26 punktów zapasu i kontrolując przebieg rywalizacji do syreny końcowej.",
+            "LeBron James zanotował świetny występ w Filadelfii, zdobywając 24 punkty, 12 zbiórek oraz 6 asyst. VJ Edgecombe dołożył 21 punktów, 6 zbiórek i 4 asysty. W drużynie Lakers wyróżnił się Austin Reaves ze zdobyczą 25 punktów, 7 zbiórek i 6 asyst, a Collin Sexton miał 14 punktów, 4 zbiórki i 5 asyst.",
+            "Po stronie gospodarzy poniżej oczekiwań zagrał Jake LaRavia, który zdobył 5 punktów i miał 5 zbiórek, trafiając tylko 1 z 7 rzutów z gry oraz 1 z 5 prób za trzy punkty."
           ],
           "top": [
             {
@@ -365,7 +376,214 @@
               "home": "46"
             }
           ],
-          "events": [],
+          "events": [
+            "21. występ LeBrona Jamesa w meczu bożonarodzeniowym",
+            "Pierwsza seria dwóch porażek z rzędu Los Angeles Lakers w tym sezonie"
+          ],
+          "absent": []
+        },
+        {
+          "id": "401909100",
+          "away": {
+            "abbr": "OKC",
+            "name": "Oklahoma City Thunder",
+            "score": 114,
+            "record": "17-14",
+            "periods": [
+              26,
+              26,
+              28,
+              34
+            ]
+          },
+          "home": {
+            "abbr": "MIN",
+            "name": "Minnesota Timberwolves",
+            "score": 107,
+            "record": "21-11",
+            "periods": [
+              35,
+              21,
+              22,
+              29
+            ]
+          },
+          "headline": "Gilgeous-Alexander i McCain dają wygraną Thunder nad Timberwolves",
+          "recap": [
+            "Spotkanie miało niezwykle wyrównany przebieg i przyniosło aż 16 zmian prowadzenia. W czwartej kwarcie goście odskoczyli na 12 punktów i dowieźli wygraną do końca dzięki celnym rzutom wolnym.",
+            "Liderem Thunder był Shai Gilgeous-Alexander, który zdobył 38 punktów oraz miał 4 zbiórki i 7 asyst. Jared McCain dorzucił 31 punktów i 5 zbiórek. Dla Timberwolves Jaden McDaniels zdobył 22 punkty i miał 5 zbiórek, a LaMelo Ball dołożył 21 punktów i 6 zbiórek.",
+            "W barwach gospodarzy poniżej możliwości zagrał Rudy Gobert, który co prawda miał 13 zbiórek, 5 asyst oraz zdobył 10 punktów, ale przy skuteczności 3/7 z gry popełnił aż 6 strat."
+          ],
+          "top": [
+            {
+              "name": "Shai Gilgeous-Alexander",
+              "team": "OKC",
+              "line": "38 pkt, 4 zb., 7 as., 3 prz., 3 bl., 15/23 z gry, 2/5 za 3, 5 strat"
+            },
+            {
+              "name": "Jared McCain",
+              "team": "OKC",
+              "line": "31 pkt, 5 zb., 11/20 z gry, 5/9 za 3"
+            },
+            {
+              "name": "Jaden McDaniels",
+              "team": "MIN",
+              "line": "22 pkt, 5 zb., 10/19 z gry, 2/3 za 3"
+            },
+            {
+              "name": "LaMelo Ball",
+              "team": "MIN",
+              "line": "21 pkt, 6 zb., 4 as., 2 prz., 7/19 z gry, 3/8 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Rudy Gobert",
+              "team": "MIN",
+              "line": "10 pkt, 13 zb., 5 as., 3/7 z gry, 6 strat"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "47%",
+              "home": "44%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "32%",
+              "home": "44%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "42",
+              "home": "44"
+            },
+            {
+              "label": "Asysty",
+              "away": "26",
+              "home": "27"
+            },
+            {
+              "label": "Straty",
+              "away": "15",
+              "home": "18"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "44",
+              "home": "46"
+            }
+          ],
+          "events": [
+            "Powrót Donte DiVincenzo do gry po 8 miesiącach przerwy od czasu zerwania ścięgna Achillesa"
+          ],
+          "absent": [
+            "Jonathan Kuminga (MIN)"
+          ]
+        },
+        {
+          "id": "401909101",
+          "away": {
+            "abbr": "DEN",
+            "name": "Denver Nuggets",
+            "score": 116,
+            "record": "17-12",
+            "periods": [
+              24,
+              31,
+              37,
+              24
+            ]
+          },
+          "home": {
+            "abbr": "GS",
+            "name": "Golden State Warriors",
+            "score": 108,
+            "record": "15-16",
+            "periods": [
+              30,
+              29,
+              25,
+              24
+            ]
+          },
+          "headline": "Triple-double Jokicia daje Denver wygraną nad Golden State",
+          "recap": [
+            "Warriors schodzili na przerwę, prowadząc 59:55 i mając w meczu najwyżej 8 punktów przewagi. W trzeciej kwarcie Denver zdominowało rywalizację po serii 12:0, budując aż 17-punktowe prowadzenie i pewnie dowożąc zwycięstwo do końcowej syreny.",
+            "Nikola Jokic zanotował znakomite spotkanie, zdobywając 22 punkty, 14 zbiórek i 14 asyst. Jamal Murray dołożył dla Nuggets 27 punktów i 7 asyst. W zespole z Golden State Brandin Podziemski miał 16 punktów i 5 zbiórek, a Yaxel Lendeborg zdobył 15 punktów, dokładyjąc 7 zbiórek oraz 8 asyst.",
+            "Słabszy występ po stronie gości zaliczył Derrick Jones Jr., który zdobył 10 punktów i miał 8 zbiórek przy skuteczności 3/11 z gry. U gospodarzy Stephen Curry zdobył 23 punkty, lecz trafił tylko 6 z 13 rzutów z gry i zaliczył 6 strat."
+          ],
+          "top": [
+            {
+              "name": "Nikola Jokic",
+              "team": "DEN",
+              "line": "22 pkt, 14 zb., 14 as., 3 prz., 8/13 z gry, 0/3 za 3, 5 strat"
+            },
+            {
+              "name": "Jamal Murray",
+              "team": "DEN",
+              "line": "27 pkt, 7 as., 2 prz., 9/24 z gry, 5/14 za 3"
+            },
+            {
+              "name": "Yaxel Lendeborg",
+              "team": "GS",
+              "line": "15 pkt, 7 zb., 8 as., 6/11 z gry, 1/4 za 3"
+            },
+            {
+              "name": "Brandin Podziemski",
+              "team": "GS",
+              "line": "16 pkt, 5 zb., 2 prz., 5/11 z gry, 3/7 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Derrick Jones Jr.",
+              "team": "DEN",
+              "line": "10 pkt, 8 zb., 3 prz., 2 bl., 3/11 z gry, 1/3 za 3"
+            },
+            {
+              "name": "Stephen Curry",
+              "team": "GS",
+              "line": "23 pkt, 6/13 z gry, 4/10 za 3, 6 strat"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "49%",
+              "home": "45%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "29%",
+              "home": "29%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "45",
+              "home": "43"
+            },
+            {
+              "label": "Asysty",
+              "away": "29",
+              "home": "28"
+            },
+            {
+              "label": "Straty",
+              "away": "15",
+              "home": "20"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "58",
+              "home": "50"
+            }
+          ],
+          "events": [
+            "Triple-double: Nikola Jokic (22/14/14)",
+            "205. triple-double Nikoli Jokicia w karierze w sezonie zasadniczym"
+          ],
           "absent": []
         }
       ],
@@ -419,7 +637,7 @@
           "away": "Memphis Grizzlies"
         }
       ],
-      "complete": false
+      "complete": true
     },
     "football": {
       "ucl": {
