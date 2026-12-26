@@ -515,7 +515,11 @@
     "2026-12-25": {
       "tradingDay": false,
       "complete": true
+    },
+    "2026-12-26": {
+      "tradingDay": false,
+      "complete": true
     }
   },
-  "lastUpdated": "2026-12-25T20:20:30.647152Z"
+  "lastUpdated": "2026-12-26T02:08:28.497437Z"
 }
