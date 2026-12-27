@@ -99,9 +99,11 @@
               28
             ]
           },
-          "headline": "Washington Wizards pokonuje Portland Trail Blazers",
+          "headline": "Popis Dybantsy i Sarra daje Washington wygraną",
           "recap": [
-            "Washington Wizards wygrywa 123:113, różnicą 10 pkt. Najlepszy w zwycięskiej drużynie był Alex Sarr: 24 pkt, 10 zb., 4 prz., 4 bl., 10/18 z gry, 4/7 za 3."
+            "Washington pokonało Portland 123:113. Gospodarze kontrolowali przebieg spotkania i prowadzili już różnicą 18 punktów. Goście zdołali odpowiedzieć najwyższą serią 13 punktów z rzędu, jednak odrobili tylko część strat. Do przerwy Washington prowadziło 64:56 i pewnie utrzymało korzystny wynik do końcowej syreny.",
+            "Najlepszym strzelcem gospodarzy był AJ Dybantsa, który zdobył 25 punktów i miał 5 asyst. Alex Sarr dołożył 24 punkty oraz 10 zbiórek. Po stronie Portland wyróżnił się Ja Morant z 35 punktami, 8 zbiórkami i 9 asystami, a Donovan Clingan miał 22 punkty i 14 zbiórek.",
+            "Słabiej wypadł Deni Avdija, który zdobył tylko 9 punktów przy skuteczności 3/11 z gry. Portland przegrało mecz głównie przez niską skuteczność rzutów z dystansu (26% przy 42% Washington) oraz słabszą celność z gry (39% do 49%), mimo sporej przewagi w zbiórkach (57 do 43)."
           ],
           "top": [
             {
@@ -164,7 +166,10 @@
               "home": "44"
             }
           ],
-          "events": [],
+          "events": [
+            "AJ Dybantsa wyrównał rekord kariery (25 punktów)",
+            "Portland przegrało trzeci mecz z rzędu"
+          ],
           "absent": []
         },
         {
@@ -193,9 +198,11 @@
               18
             ]
           },
-          "headline": "Charlotte Hornets pokonuje Atlanta Hawks",
+          "headline": "Naz Reid daje Charlotte wygraną w zaciętej końcówce",
           "recap": [
-            "Charlotte Hornets wygrywa 111:107, różnicą 4 pkt. Najlepszy w zwycięskiej drużynie był Naz Reid: 31 pkt, 10 zb., 12/18 z gry, 3/7 za 3."
+            "Charlotte pokonało Atlantę 111:107 po emocjonującym starciu, w którym prowadzenie zmieniało się aż 21 razy. Hawks prowadzili najwyżej 9 punktami, ale Hornets zdołali odrobić straty. W zaciętej końcówce decydujący punkt na 108:107 zdobył Naz Reid na 1:05 przed końcem, a następnie przypieczętował wygraną rzutami wolnymi.",
+            "Bohaterem Hornets został Naz Reid, zdobywca 31 punktów, który miał także 10 zbiórek. Dennis Schroder dołożył 20 punktów i 5 asyst. Dla Atlanty 29 punktów i 8 zbiórek zdobył Onyeka Okongwu, a Dyson Daniels miał 22 punkty, 14 zbiórek i 4 asysty.",
+            "W ekipie z Atlanty zawiódł Nickeil Alexander-Walker, trafiając zaledwie 4 z 15 rzutów z gry i 1 z 8 za trzy. Mimo że gospodarze popełnili tylko 8 strat przy 16 rywali, o ich porażce zdecydowała słaba skuteczność rzutów trzypunktowych (27% wobec 46% Charlotte)."
           ],
           "top": [
             {
@@ -263,7 +270,11 @@
               "home": "64"
             }
           ],
-          "events": [],
+          "events": [
+            "Naz Reid ustanowił rekord sezonu (31 punktów)",
+            "Dyson Daniels ustanowił rekord sezonu (22 punkty)",
+            "Charlotte wygrało siódmy z ostatnich ośmiu meczów"
+          ],
           "absent": [
             "Aaron Wiggins (ATL)"
           ]
@@ -294,9 +305,11 @@
               31
             ]
           },
-          "headline": "Indiana Pacers pokonuje Utah Jazz",
+          "headline": "Pacers marnują przewagę ale wygrywają w Utah",
           "recap": [
-            "Indiana Pacers wygrywa 118:114, różnicą 4 pkt. Najlepszy w zwycięskiej drużynie był Kelly Oubre Jr.: 18 pkt, 8 zb., 5/8 z gry, 2/3 za 3."
+            "Indiana pokonała Utah 118:114, prowadząc od pierwszej do ostatniej minuty spotkania. Pacers wypracowali aż 20 punktów przewagi, lecz gospodarze zdołali zniwelować ten dystans do zaledwie jednego punktu. W zaciętej końcówce przyzwoitą skutecznością na linii rzutów wolnych wykazali się jednak Kelly Oubre Jr. i Pascal Siakam.",
+            "Najskuteczniejszy w barwach Pacers był Pascal Siakam, który zdobył 20 punktów oraz miał 5 zbiórek i 8 asyst. Kelly Oubre Jr. dodał 18 punktów i 8 zbiórek. W drużynie Jazz Lauri Markkanen zdobył 19 punktów i miał 8 zbiórek, a Cam Thomas dołożył 18 punktów i 5 asyst.",
+            "W zespole gości ze skutecznością zmagał się Andrew Nembhard, trafiając tylko 4 z 16 rzutów z gry (1/7 za trzy). O wygranej Indiany zadecydowała wyższa skuteczność rzutów z dystansu (43% przy 34% Jazz) oraz lepsza postawa na tablicach (48 do 39 w zbiórkach)."
           ],
           "top": [
             {
@@ -359,7 +372,9 @@
               "home": "44"
             }
           ],
-          "events": [],
+          "events": [
+            "Indiana wygrała trzy z czterech meczów na wyjeździe"
+          ],
           "absent": []
         },
         {
@@ -388,9 +403,11 @@
               32
             ]
           },
-          "headline": "Brooklyn Nets pokonuje New Orleans Pelicans",
+          "headline": "Julius Randle prowadzi Nets do wygranej nad Pelicans",
           "recap": [
-            "Brooklyn Nets wygrywa 113:110, różnicą 3 pkt. Najlepszy w zwycięskiej drużynie był Julius Randle: 33 pkt, 9 zb., 12/24 z gry, 3/8 za 3."
+            "Brooklyn pokonało New Orleans 113:110 w spotkaniu, w którym prowadzenie zmieniało się 14 razy. Pelicans po serii 11-3 wyszli w czwartej kwarcie na prowadzenie 102:101, ale Nets błyskawicznie odzyskali inicjatywę. W zaciętej końcówce punkty z rzutów wolnych zdobył Julius Randle, a rzut za trzy Saddiqa Beya na remis okazał się niecelny.",
+            "Najlepszym graczem spotkania był Julius Randle, który zdobył 33 punkty i miał 9 zbiórek. Trey Murphy III dołożył 27 punktów i 5 zbiórek. W barwach Pelicans wyróżnił się Zion Williamson, zdobywca 29 punktów, który miał też 4 zbiórki i 4 asysty.",
+            "W zespole z New Orleans słabą skutecznością wykazał się Michael Porter Jr., trafiając tylko 5 z 17 rzutów z gry (1/7 za trzy). Pelicans przegrali ze względu na słabą skuteczność z dystansu (25% przy 36% Nets) oraz mniejszą liczbę asyst (15 do 24)."
           ],
           "top": [
             {
@@ -453,7 +470,10 @@
               "home": "20"
             }
           ],
-          "events": [],
+          "events": [
+            "Brooklyn ustanowiło rekord klubu z co najmniej 10 celnymi rzutami za trzy w 31 meczach z rzędu",
+            "Pelicans przegrali siódmy mecz z rzędu i dziesiąty z ostatnich jedenastu"
+          ],
           "absent": []
         },
         {
@@ -482,9 +502,11 @@
               23
             ]
           },
-          "headline": "Orlando Magic pokonuje Toronto Raptors",
+          "headline": "Desmond Bane i Magic odrabiają trzynastopunktową stratę",
           "recap": [
-            "Orlando Magic wygrywa 94:84, różnicą 10 pkt. Najlepszy w zwycięskiej drużynie był Desmond Bane: 29 pkt, 6 as., 9/16 z gry, 3/9 za 3."
+            "Orlando pokonało Toronto 94:84. Raptors prowadzili do przerwy 53:43 po wygraniu drugiej kwarty różnicą 13 punktów. Po zmianie stron gospodarze zdominowali wydarzenia na parkiecie, wygrali trzecią kwartę 28:13 i odrobili całą 13-punktową stratę z nawiązką.",
+            "Liderem zwycięskiej drużyny był Desmond Bane, zdobywca 29 punktów, który miał także 6 asyst. Anthony Black dołożył 18 punktów, 7 zbiórek i 6 asyst. Po stronie Toronto wyróżnił się RJ Barrett z 28 punktami, 9 zbiórkami i 5 asystami.",
+            "W zespole z Toronto bardzo słabo zaprezentowali się obwodowi: Immanuel Quickley trafił 7 z 22 rzutów (0/9 za trzy), a Ja'Kobe Walter zaledwie 1 z 10 z gry. Raptors przegrali z powodu fatalnej skuteczności rzutów trzypunktowych, zdobywając z dystansu zaledwie 13% punktów przy 28% skuteczności Magic."
           ],
           "top": [
             {
@@ -557,7 +579,298 @@
               "home": "28"
             }
           ],
-          "events": [],
+          "events": [
+            "Kevin Porter Jr. doznał kontuzji biodra w pierwszej kwarcie",
+            "Toronto przegrało szósty z ostatnich ośmiu meczów"
+          ],
+          "absent": []
+        },
+        {
+          "id": "401910192",
+          "away": {
+            "abbr": "DET",
+            "name": "Detroit Pistons",
+            "score": 115,
+            "record": "18-13",
+            "periods": [
+              36,
+              27,
+              28,
+              24
+            ]
+          },
+          "home": {
+            "abbr": "CHI",
+            "name": "Chicago Bulls",
+            "score": 106,
+            "record": "13-18",
+            "periods": [
+              30,
+              28,
+              25,
+              23
+            ]
+          },
+          "headline": "Siedem trójek Joe daje Detroit wygraną w Chicago",
+          "recap": [
+            "Detroit pokonało Chicago 115:106. Pistons objęli prowadzenie pod koniec pierwszej kwarty i kontrolowali mecz aż do czwartej odsłony, kiedy Bulls po serii 8:0 wyrównali stan rywalizacji. Goście opanowali jednak sytuację w samej końcówce dzięki kluczowym rzutom trzypunktowym.",
+            "Bohaterem Pistons został Isaiah Joe, który zdobył 28 punktów, trafiając 7 z 13 rzutów za trzy. Ronald Holland II dołożył 16 punktów i 8 zbiórek. Po stronie gospodarzy Nic Claxton zdobył 18 punktów i miał 15 zbiórek przy perfekcyjnej skuteczności 7/7 z gry, a Matas Buzelis miał 15 punktów, 7 zbiórek i 6 asyst.",
+            "Słabiej rzutowo zaprezentował się Daniss Jenkins z Detroit (3/11 z gry), choć miał 13 asyst. O porażce Bulls przesądziła bardzo niska skuteczność rzutów za trzy punkty (19% przy 37% Pistons) oraz 14 strat przy 7 rywali."
+          ],
+          "top": [
+            {
+              "name": "Isaiah Joe",
+              "team": "DET",
+              "line": "28 pkt, 10/17 z gry, 7/13 za 3"
+            },
+            {
+              "name": "Nic Claxton",
+              "team": "CHI",
+              "line": "18 pkt, 15 zb., 7/7 z gry"
+            },
+            {
+              "name": "Ronald Holland II",
+              "team": "DET",
+              "line": "16 pkt, 8 zb., 2 bl., 7/8 z gry"
+            },
+            {
+              "name": "Matas Buzelis",
+              "team": "CHI",
+              "line": "15 pkt, 7 zb., 6 as., 5/7 z gry, 1/3 za 3, 5 strat"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Daniss Jenkins",
+              "team": "DET",
+              "line": "9 pkt, 4 zb., 13 as., 3/11 z gry, 0/3 za 3"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "48%",
+              "home": "51%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "37%",
+              "home": "19%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "32",
+              "home": "49"
+            },
+            {
+              "label": "Asysty",
+              "away": "30",
+              "home": "27"
+            },
+            {
+              "label": "Straty",
+              "away": "7",
+              "home": "14"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "50",
+              "home": "64"
+            }
+          ],
+          "events": [
+            "Isaiah Joe ustanowił rekord sezonu (28 punktów)",
+            "John Collins doznał kontuzji kostki w pierwszej minucie meczu"
+          ],
+          "absent": []
+        },
+        {
+          "id": "401910193",
+          "away": {
+            "abbr": "PHX",
+            "name": "Phoenix Suns",
+            "score": 109,
+            "record": "15-16",
+            "periods": [
+              29,
+              26,
+              34,
+              20
+            ]
+          },
+          "home": {
+            "abbr": "DAL",
+            "name": "Dallas Mavericks",
+            "score": 117,
+            "record": "19-11",
+            "periods": [
+              29,
+              23,
+              32,
+              33
+            ]
+          },
+          "headline": "Niesamowity Cooper Flagg odrabia straty i pokonuje Suns",
+          "recap": [
+            "Dallas pokonało Phoenix 117:109, mimo że pod koniec trzeciej kwarty traciło do rywali 14 punktów. Gospodarze popisali się znakomitym finiszem, kończąc mecz serią 15:2 i trafiając swoje ostatnie dziewięć rzutów z gry.",
+            "Wspaniały występ zanotował Cooper Flagg, zdobywca 41 punktów, który miał również 7 zbiórek oraz 15 asyst. Santi Aldama dołożył 18 punktów. Dla Suns 31 punktów zdobył Devin Booker, a Miles Bridges miał 16 punktów, 5 zbiórek i 4 asysty.",
+            "Phoenix przegrało pomimo wypracowania 49% skuteczności z gry. Dallas okazało się jednak jeszcze skuteczniejsze, trafiając 56% rzutów z pola, 43% za trzy (przy 37% Suns) i wygrywając walkę na tablicach w stosunku 39 do 31."
+          ],
+          "top": [
+            {
+              "name": "Cooper Flagg",
+              "team": "DAL",
+              "line": "41 pkt, 7 zb., 15 as., 13/23 z gry, 0/4 za 3, 6 strat"
+            },
+            {
+              "name": "Devin Booker",
+              "team": "PHX",
+              "line": "31 pkt, 5 zb., 4 as., 11/19 z gry, 4/10 za 3"
+            },
+            {
+              "name": "Miles Bridges",
+              "team": "PHX",
+              "line": "16 pkt, 5 zb., 4 as., 7/13 z gry, 2/4 za 3"
+            },
+            {
+              "name": "Santi Aldama",
+              "team": "DAL",
+              "line": "18 pkt, 6/8 z gry, 3/4 za 3"
+            }
+          ],
+          "weak": [],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "49%",
+              "home": "56%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "37%",
+              "home": "43%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "31",
+              "home": "39"
+            },
+            {
+              "label": "Asysty",
+              "away": "20",
+              "home": "28"
+            },
+            {
+              "label": "Straty",
+              "away": "11",
+              "home": "18"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "40",
+              "home": "46"
+            }
+          ],
+          "events": [
+            "41 punktów: Cooper Flagg (DAL)",
+            "Cooper Flagg (DAL): 7 zbiórek, 15 asyst",
+            "Dallas wygrało czwarty mecz z rzędu",
+            "Cooper Flagg został najmłodszym graczem w historii z 40 punktami i 15 asystami"
+          ],
+          "absent": []
+        },
+        {
+          "id": "401910194",
+          "away": {
+            "abbr": "MEM",
+            "name": "Memphis Grizzlies",
+            "score": 122,
+            "record": "22-11",
+            "periods": [
+              32,
+              36,
+              31,
+              23
+            ]
+          },
+          "home": {
+            "abbr": "LAC",
+            "name": "LA Clippers",
+            "score": 100,
+            "record": "6-24",
+            "periods": [
+              19,
+              28,
+              31,
+              22
+            ]
+          },
+          "headline": "Grizzlies rozbijają Clippers różnicą 22 punktów",
+          "recap": [
+            "Memphis pokonało na wyjeździe LA Clippers 122:100. Grizzlies szybko wyszli na prowadzenie i zdominowali pierwszą połowę, uzyskując w niej nawet 27 punktów przewagi. Do przerwy goście prowadzili 68:47 i bez jakichkolwiek problemów utrzymali bezpieczny dystans do samego końca.",
+            "Najwięcej punktów dla Grizzlies zdobył Taylor Hendricks (23 punkty i 4 zbiórki), natomiast Cam Spencer dołożył 20 punktów i miał 11 asyst. Dla wygranych 19 punktów zdobył Brandon Ingram, a Brook Lopez miał 14 punktów.",
+            "Clippers zaprezentowali się słabo w ataku, trafiając zaledwie 39% rzutów z gry i 23% za trzy. Memphis zdominowało mecz świetnym dzieleniem się piłką (31 asyst) przy zaledwie 10 popełnionych stratach."
+          ],
+          "top": [
+            {
+              "name": "Cam Spencer",
+              "team": "MEM",
+              "line": "20 pkt, 4 zb., 11 as., 3 prz., 7/14 z gry, 3/7 za 3"
+            },
+            {
+              "name": "Taylor Hendricks",
+              "team": "MEM",
+              "line": "23 pkt, 4 zb., 10/15 z gry"
+            },
+            {
+              "name": "Brook Lopez",
+              "team": "LAC",
+              "line": "14 pkt, 2 prz., 2 bl., 3/10 z gry, 1/6 za 3"
+            },
+            {
+              "name": "Jalen Pickett",
+              "team": "LAC",
+              "line": "7 pkt, 7 as., 2 prz., 2/5 z gry, 2/4 za 3"
+            }
+          ],
+          "weak": [],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "50%",
+              "home": "39%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "26%",
+              "home": "23%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "42",
+              "home": "48"
+            },
+            {
+              "label": "Asysty",
+              "away": "31",
+              "home": "20"
+            },
+            {
+              "label": "Straty",
+              "away": "10",
+              "home": "18"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "66",
+              "home": "42"
+            }
+          ],
+          "events": [
+            "Taylor Hendricks ustanowił rekord kariery (23 punkty)",
+            "Baba Miller ustanowił rekord kariery (10 zbiórek)",
+            "Memphis wygrało trzeci mecz z rzędu"
+          ],
           "absent": []
         }
       ],
@@ -635,7 +948,7 @@
           "away": "Memphis Grizzlies"
         }
       ],
-      "complete": false
+      "complete": true
     },
     "football": {
       "ucl": {
