@@ -807,6 +807,204 @@
           ],
           "events": [],
           "absent": []
+        },
+        {
+          "id": "401910201",
+          "away": {
+            "abbr": "POR",
+            "name": "Portland Trail Blazers",
+            "score": 97,
+            "record": "17-15",
+            "periods": [
+              14,
+              26,
+              25,
+              32
+            ]
+          },
+          "home": {
+            "abbr": "DET",
+            "name": "Detroit Pistons",
+            "score": 104,
+            "record": "19-13",
+            "periods": [
+              34,
+              31,
+              22,
+              17
+            ]
+          },
+          "headline": "Detroit Pistons pokonuje Portland Trail Blazers",
+          "recap": [
+            "Detroit Pistons wygrywa 104:97, różnicą 7 pkt. Najlepszy w zwycięskiej drużynie był Kevin Huerter: 19 pkt, 6 zb., 4 as., 2 bl., 7/11 z gry, 4/6 za 3."
+          ],
+          "top": [
+            {
+              "name": "Kevin Huerter",
+              "team": "DET",
+              "line": "19 pkt, 6 zb., 4 as., 2 bl., 7/11 z gry, 4/6 za 3"
+            },
+            {
+              "name": "Toumani Camara",
+              "team": "POR",
+              "line": "24 pkt, 11 zb., 8/20 z gry, 6/14 za 3"
+            },
+            {
+              "name": "Paul Reed",
+              "team": "DET",
+              "line": "15 pkt, 11 zb., 2 prz., 3 bl., 7/11 z gry"
+            },
+            {
+              "name": "Ja Morant",
+              "team": "POR",
+              "line": "12 pkt, 6 as., 2 prz., 4/8 z gry"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Deni Avdija",
+              "team": "POR",
+              "line": "13 pkt, 9 zb., 5 as., 4/12 z gry, 0/4 za 3, 7 strat"
+            },
+            {
+              "name": "Duncan Robinson",
+              "team": "DET",
+              "line": "12 pkt, 4 zb., 4/13 z gry, 4/10 za 3"
+            },
+            {
+              "name": "Isaiah Joe",
+              "team": "DET",
+              "line": "13 pkt, 5 zb., 4 prz., 3/11 z gry, 1/7 za 3"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "41%",
+              "home": "40%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "30%",
+              "home": "34%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "47",
+              "home": "48"
+            },
+            {
+              "label": "Asysty",
+              "away": "23",
+              "home": "29"
+            },
+            {
+              "label": "Straty",
+              "away": "24",
+              "home": "15"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "38",
+              "home": "44"
+            }
+          ],
+          "events": [],
+          "absent": []
+        },
+        {
+          "id": "401910202",
+          "away": {
+            "abbr": "ATL",
+            "name": "Atlanta Hawks",
+            "score": 96,
+            "record": "18-13",
+            "periods": [
+              19,
+              22,
+              31,
+              24
+            ]
+          },
+          "home": {
+            "abbr": "SA",
+            "name": "San Antonio Spurs",
+            "score": 132,
+            "record": "28-6",
+            "periods": [
+              28,
+              37,
+              38,
+              29
+            ]
+          },
+          "headline": "San Antonio Spurs pokonuje Atlanta Hawks",
+          "recap": [
+            "San Antonio Spurs wygrywa 132:96, różnicą 36 pkt. Najlepszy w zwycięskiej drużynie był Dylan Harper: 26 pkt, 4 zb., 8 as., 3 prz., 11/19 z gry, 4/9 za 3."
+          ],
+          "top": [
+            {
+              "name": "Dylan Harper",
+              "team": "SA",
+              "line": "26 pkt, 4 zb., 8 as., 3 prz., 11/19 z gry, 4/9 za 3"
+            },
+            {
+              "name": "Stephon Castle",
+              "team": "SA",
+              "line": "24 pkt, 4 zb., 4 as., 6/13 z gry, 3/9 za 3"
+            },
+            {
+              "name": "Jalen Wilson",
+              "team": "ATL",
+              "line": "16 pkt, 6 zb., 2/7 z gry, 2/5 za 3"
+            },
+            {
+              "name": "Onyeka Okongwu",
+              "team": "ATL",
+              "line": "12 pkt, 9 zb., 5/10 z gry, 2/3 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Nickeil Alexander-Walker",
+              "team": "ATL",
+              "line": "7 pkt, 1/14 z gry, 1/9 za 3"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "34%",
+              "home": "51%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "22%",
+              "home": "42%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "50",
+              "home": "55"
+            },
+            {
+              "label": "Asysty",
+              "away": "20",
+              "home": "34"
+            },
+            {
+              "label": "Straty",
+              "away": "9",
+              "home": "8"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "38",
+              "home": "42"
+            }
+          ],
+          "events": [],
+          "absent": []
         }
       ],
       "next": [
