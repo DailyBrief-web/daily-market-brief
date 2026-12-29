@@ -244,7 +244,195 @@
   "sports": {
     "nba": {
       "night": "2026-12-28",
-      "games": [],
+      "games": [
+        {
+          "id": "401910207",
+          "away": {
+            "abbr": "NO",
+            "name": "New Orleans Pelicans",
+            "score": 95,
+            "record": "8-26",
+            "periods": [
+              26,
+              26,
+              17,
+              26
+            ]
+          },
+          "home": {
+            "abbr": "TOR",
+            "name": "Toronto Raptors",
+            "score": 108,
+            "record": "13-19",
+            "periods": [
+              27,
+              28,
+              31,
+              22
+            ]
+          },
+          "headline": "Toronto Raptors pokonuje New Orleans Pelicans",
+          "recap": [
+            "Toronto Raptors wygrywa 108:95, różnicą 13 pkt. Najlepszy w zwycięskiej drużynie był Jakob Poeltl: 20 pkt, 9 zb., 4 as., 10/11 z gry."
+          ],
+          "top": [
+            {
+              "name": "Jakob Poeltl",
+              "team": "TOR",
+              "line": "20 pkt, 9 zb., 4 as., 10/11 z gry"
+            },
+            {
+              "name": "Immanuel Quickley",
+              "team": "TOR",
+              "line": "23 pkt, 4 zb., 10 as., 2 prz., 8/15 z gry, 3/8 za 3"
+            },
+            {
+              "name": "Saddiq Bey",
+              "team": "NO",
+              "line": "16 pkt, 6/11 z gry, 2/5 za 3"
+            },
+            {
+              "name": "Jalen Green",
+              "team": "NO",
+              "line": "14 pkt, 4/9 z gry"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Ja'Kobe Walter",
+              "team": "TOR",
+              "line": "9 pkt, 3/9 z gry, 3/8 za 3"
+            },
+            {
+              "name": "RJ Barrett",
+              "team": "TOR",
+              "line": "27 pkt, 4 zb., 5 as., 10/20 z gry, 1/4 za 3, 6 strat"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "47%",
+              "home": "47%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "39%",
+              "home": "28%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "38",
+              "home": "47"
+            },
+            {
+              "label": "Asysty",
+              "away": "21",
+              "home": "27"
+            },
+            {
+              "label": "Straty",
+              "away": "21",
+              "home": "17"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "48",
+              "home": "60"
+            }
+          ],
+          "events": [],
+          "absent": []
+        },
+        {
+          "id": "401910208",
+          "away": {
+            "abbr": "CLE",
+            "name": "Cleveland Cavaliers",
+            "score": 120,
+            "record": "15-18",
+            "periods": [
+              26,
+              30,
+              37,
+              27
+            ]
+          },
+          "home": {
+            "abbr": "BOS",
+            "name": "Boston Celtics",
+            "score": 134,
+            "record": "24-8",
+            "periods": [
+              31,
+              29,
+              35,
+              39
+            ]
+          },
+          "headline": "Boston Celtics pokonuje Cleveland Cavaliers",
+          "recap": [
+            "Boston Celtics wygrywa 134:120, różnicą 14 pkt. Najlepszy w zwycięskiej drużynie był Paul George: 20 pkt, 8 zb., 6 as., 5 prz., 8/16 z gry, 4/8 za 3."
+          ],
+          "top": [
+            {
+              "name": "Paul George",
+              "team": "BOS",
+              "line": "20 pkt, 8 zb., 6 as., 5 prz., 8/16 z gry, 4/8 za 3"
+            },
+            {
+              "name": "Payton Pritchard",
+              "team": "BOS",
+              "line": "28 pkt, 5 as., 10/16 z gry, 7/12 za 3"
+            },
+            {
+              "name": "Evan Mobley",
+              "team": "CLE",
+              "line": "21 pkt, 8 zb., 5 as., 6/12 z gry, 2/6 za 3"
+            },
+            {
+              "name": "James Harden",
+              "team": "CLE",
+              "line": "24 pkt, 5 zb., 4 as., 6/14 z gry, 3/8 za 3, 4 strat"
+            }
+          ],
+          "weak": [],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "46%",
+              "home": "50%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "36%",
+              "home": "41%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "39",
+              "home": "42"
+            },
+            {
+              "label": "Asysty",
+              "away": "24",
+              "home": "33"
+            },
+            {
+              "label": "Straty",
+              "away": "13",
+              "home": "13"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "44",
+              "home": "42"
+            }
+          ],
+          "events": [],
+          "absent": []
+        }
+      ],
       "next": [
         {
           "league": "NBA",
