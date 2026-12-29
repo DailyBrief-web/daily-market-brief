@@ -431,6 +431,105 @@
           ],
           "events": [],
           "absent": []
+        },
+        {
+          "id": "401910209",
+          "away": {
+            "abbr": "GS",
+            "name": "Golden State Warriors",
+            "score": 107,
+            "record": "16-17",
+            "periods": [
+              26,
+              21,
+              33,
+              27
+            ]
+          },
+          "home": {
+            "abbr": "PHX",
+            "name": "Phoenix Suns",
+            "score": 110,
+            "record": "16-16",
+            "periods": [
+              21,
+              39,
+              31,
+              19
+            ]
+          },
+          "headline": "Phoenix Suns pokonuje Golden State Warriors",
+          "recap": [
+            "Phoenix Suns wygrywa 110:107, różnicą 3 pkt. Najlepszy w zwycięskiej drużynie był Devin Booker: 32 pkt, 4 as., 12/19 z gry, 5/10 za 3."
+          ],
+          "top": [
+            {
+              "name": "Brandon Williams",
+              "team": "GS",
+              "line": "34 pkt, 5 zb., 5 as., 9/15 z gry, 3/5 za 3"
+            },
+            {
+              "name": "Devin Booker",
+              "team": "PHX",
+              "line": "32 pkt, 4 as., 12/19 z gry, 5/10 za 3"
+            },
+            {
+              "name": "Dejounte Murray",
+              "team": "PHX",
+              "line": "23 pkt, 6 as., 3 prz., 10/18 z gry, 3/6 za 3"
+            },
+            {
+              "name": "Georges Niang",
+              "team": "GS",
+              "line": "17 pkt, 5 zb., 7/9 z gry, 3/4 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Yaxel Lendeborg",
+              "team": "GS",
+              "line": "16 pkt, 4 zb., 4 as., 2 prz., 7/20 z gry, 1/7 za 3, 6 strat"
+            },
+            {
+              "name": "Gui Santos",
+              "team": "GS",
+              "line": "5 pkt, 8 as., 2/7 z gry"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "47%",
+              "home": "47%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "36%",
+              "home": "30%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "43",
+              "home": "37"
+            },
+            {
+              "label": "Asysty",
+              "away": "28",
+              "home": "25"
+            },
+            {
+              "label": "Straty",
+              "away": "17",
+              "home": "11"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "54",
+              "home": "48"
+            }
+          ],
+          "events": [],
+          "absent": []
         }
       ],
       "next": [
