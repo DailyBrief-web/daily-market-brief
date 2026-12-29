@@ -530,6 +530,102 @@
           ],
           "events": [],
           "absent": []
+        },
+        {
+          "id": "401910210",
+          "away": {
+            "abbr": "MIN",
+            "name": "Minnesota Timberwolves",
+            "score": 113,
+            "record": "22-12",
+            "periods": [
+              31,
+              37,
+              18,
+              27
+            ]
+          },
+          "home": {
+            "abbr": "DEN",
+            "name": "Denver Nuggets",
+            "score": 101,
+            "record": "18-13",
+            "periods": [
+              22,
+              27,
+              24,
+              28
+            ]
+          },
+          "headline": "Minnesota Timberwolves pokonuje Denver Nuggets",
+          "recap": [
+            "Minnesota Timberwolves wygrywa 113:101, różnicą 12 pkt. Najlepszy w zwycięskiej drużynie był Rudy Gobert: 17 pkt, 20 zb., 6 as., 5/7 z gry."
+          ],
+          "top": [
+            {
+              "name": "Rudy Gobert",
+              "team": "MIN",
+              "line": "17 pkt, 20 zb., 6 as., 5/7 z gry"
+            },
+            {
+              "name": "Nikola Jokic",
+              "team": "DEN",
+              "line": "32 pkt, 7 zb., 2 prz., 12/26 z gry, 4/8 za 3, 4 strat"
+            },
+            {
+              "name": "Jamal Murray",
+              "team": "DEN",
+              "line": "19 pkt, 4 zb., 9 as., 2 prz., 2 bl., 7/21 z gry, 1/5 za 3"
+            },
+            {
+              "name": "Jaden McDaniels",
+              "team": "MIN",
+              "line": "25 pkt, 4 zb., 4 as., 12/21 z gry, 1/3 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Cameron Johnson",
+              "team": "DEN",
+              "line": "0 pkt, 0/9 z gry, 0/7 za 3"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "49%",
+              "home": "39%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "31%",
+              "home": "37%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "56",
+              "home": "37"
+            },
+            {
+              "label": "Asysty",
+              "away": "36",
+              "home": "24"
+            },
+            {
+              "label": "Straty",
+              "away": "23",
+              "home": "13"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "58",
+              "home": "42"
+            }
+          ],
+          "events": [
+            "Rudy Gobert (MIN): 20 zbiórek, 6 asyst"
+          ],
+          "absent": []
         }
       ],
       "next": [
