@@ -271,9 +271,10 @@
               35
             ]
           },
-          "headline": "Atlanta Hawks pokonuje Chicago Bulls",
+          "headline": "Alexander-Walker daje Hawks wygraną jednym punktem",
           "recap": [
-            "Atlanta Hawks wygrywa 112:111, różnicą 1 pkt. Najlepszy w zwycięskiej drużynie był Dyson Daniels: 18 pkt, 15 zb., 7 as., 5 prz., 9/14 z gry."
+            "Chicago prowadziło do przerwy 50:44 i miało do 13 punktów przewagi, jednak Atlanta odpowiedziała serią 21:8 w trzeciej kwarcie. W zaciętej końcówce Norman Powell zdobył 10 punktów w ostatnich 23 sekundach, lecz rzuty wolne Nickeila Alexandera-Walkera przypieczętowały wygraną Hawks 112:111.",
+            "Dla zwycięzców Alexander-Walker rzucił 28 punktów, trafiając 6 z 15 rzutów za trzy. Dyson Daniels dołożył 18 punktów, 15 zbiórek, 7 asyst i 5 przechwytów. W drużynie z Chicago Josh Giddey zanotował 15 punktów, 11 zbiórek oraz 12 asyst, a Nic Claxton miał 12 punktów, 10 zbiórek i 5 asyst."
           ],
           "top": [
             {
@@ -331,7 +332,8 @@
             }
           ],
           "events": [
-            "Triple-double: Josh Giddey (15/11/12)"
+            "Triple-double: Josh Giddey (15/11/12)",
+            "C.J. McCollum wrócił do gry po opuszczeniu 17 meczów z powodu urazu łydki"
           ],
           "absent": []
         },
@@ -361,9 +363,11 @@
               23
             ]
           },
-          "headline": "Charlotte Hornets pokonuje Orlando Magic",
+          "headline": "Hornets wygrywają po raz piąty z rzędu",
           "recap": [
-            "Charlotte Hornets wygrywa 102:79, różnicą 23 pkt. Najlepszy w zwycięskiej drużynie był Naz Reid: 20 pkt, 10 zb., 5 as., 2 prz., 3 bl., 8/14 z gry, 4/7 za 3."
+            "Gospodarze objęli prowadzenie w pierwszej kwarcie i do przerwy prowadzili 50:46. W trzeciej odsłonie Charlotte wykonało serię 16:1, odskakując rywalom i pewnie kontrolując mecz aż do końcowej wygranej 102:79.",
+            "Najlepszym zawodnikiem Hornets był Naz Reid, który zdobył 20 punktów, miał 10 zbiórek, 5 asyst, 3 bloki oraz 2 przechwyty. Brandon Miller dodał 18 punktów i 7 zbiórek. Po stronie Orlando wyróżnił się Kevin Porter Jr., zdobywając 19 punktów z ławki, a Nikola Vucevic miał 11 punktów i 7 zbiórek.",
+            "W ekipie z Orlando zawiódł Desmond Bane, zdobywając tylko 3 punkty przy skuteczności 1 z 10 z gry (0 na 6 za trzy). Słabszy występ zaliczył też Tristan da Silva, który trafił 4 z 17 rzutów z gry (2 z 10 za trzy), rzucając 10 punktów."
           ],
           "top": [
             {
@@ -431,7 +435,10 @@
               "home": "48"
             }
           ],
-          "events": [],
+          "events": [
+            "Piąta z rzędu wygrana Charlotte Hornets",
+            "Dziewiąte zwycięstwo Hornets w ostatnich dziesięciu meczach"
+          ],
           "absent": []
         },
         {
@@ -460,9 +467,10 @@
               40
             ]
           },
-          "headline": "Indiana Pacers pokonuje LA Clippers",
+          "headline": "Oubre Jr trafia za trzy, Pacers odrabiają 23 punkty",
           "recap": [
-            "Indiana Pacers wygrywa 120:118, różnicą 2 pkt. Najlepszy w zwycięskiej drużynie był Pascal Siakam: 26 pkt, 11/16 z gry, 2/3 za 3."
+            "Clippers zdominowali drugą kwartę i schodzili na przerwę prowadząc 67:48, a ich przewaga sięgała 23 punktów. Indiana przeprowadziła kapitalny pościg w czwartej kwarcie, zdobywając w niej 40 punktów. W zaciętej końcówce Kelly Oubre Jr. trafił rzut za trzy punkty na 7,7 sekundy przed końcem, dając Pacers wygraną 120:118.",
+            "Liderem Pacers był Pascal Siakam, który rzucił 26 punktów przy skuteczności 11 z 16 z gry, a Obi Toppin dołożył 18 punktów i 4 asysty. W barwach zespołu z Los Angeles najlepsi byli debiutanci: Keaton Wagler zdobył 21 punktów, natomiast Baba Miller rzucił 19 punktów i miał 5 zbiórek."
           ],
           "top": [
             {
@@ -519,7 +527,110 @@
               "home": "54"
             }
           ],
-          "events": [],
+          "events": [
+            "Rzut na zwycięstwo Kelly'ego Oubre Jr. na 7,7 sekundy przed końcem"
+          ],
+          "absent": []
+        },
+        {
+          "id": "401910214",
+          "away": {
+            "abbr": "MIA",
+            "name": "Miami Heat",
+            "score": 99,
+            "record": "20-13",
+            "periods": [
+              17,
+              26,
+              34,
+              22
+            ]
+          },
+          "home": {
+            "abbr": "DAL",
+            "name": "Dallas Mavericks",
+            "score": 115,
+            "record": "20-11",
+            "periods": [
+              41,
+              28,
+              23,
+              23
+            ]
+          },
+          "headline": "Cooper Flagg zdobywa triple-double, Mavericks pokonują Heat",
+          "recap": [
+            "Dallas zdominowało pierwszą połowę, prowadząc do przerwy 69:43, a przewaga gospodarzy sięgała 28 punktów. Miami zdołało zmniejszyć straty do trzech punktów w czwartej kwarcie, jednak akcja Santiego Aldamy oraz trójka Najiego Marshalla pozwoliły Mavericks przypieczętować zwycięstwo 115:99.",
+            "Fenomenalny mecz rozegrał Cooper Flagg, zdobywając 39 punktów, 11 zbiórek i 10 asyst. Santi Aldama rzucił dla zwycięzców 24 punkty i miał 5 zbiórek. Po stronie Miami wyróżnił się Myron Gardner z 17 punktami i 7 zbiórkami oraz Davion Mitchell, który zdobył 11 punktów i miał 9 asyst.",
+            "W zespole z Miami poniżej oczekiwań zagrał Giannis Antetokounmpo, zdobywając 12 punktów przy skuteczności 4 z 15 z gry oraz popełniając 5 strat."
+          ],
+          "top": [
+            {
+              "name": "Cooper Flagg",
+              "team": "DAL",
+              "line": "39 pkt, 11 zb., 10 as., 3 prz., 3 bl., 13/29 z gry, 5/8 za 3"
+            },
+            {
+              "name": "Santi Aldama",
+              "team": "DAL",
+              "line": "24 pkt, 5 zb., 9/16 z gry, 4/6 za 3"
+            },
+            {
+              "name": "Myron Gardner",
+              "team": "MIA",
+              "line": "17 pkt, 7 zb., 3 prz., 5/9 z gry, 5/9 za 3"
+            },
+            {
+              "name": "Davion Mitchell",
+              "team": "MIA",
+              "line": "11 pkt, 4 zb., 9 as., 4/8 z gry, 2/4 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Giannis Antetokounmpo",
+              "team": "MIA",
+              "line": "12 pkt, 9 zb., 4 as., 2 prz., 4/15 z gry, 5 strat"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "46%",
+              "home": "48%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "46%",
+              "home": "53%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "35",
+              "home": "43"
+            },
+            {
+              "label": "Asysty",
+              "away": "26",
+              "home": "25"
+            },
+            {
+              "label": "Straty",
+              "away": "21",
+              "home": "18"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "28",
+              "home": "42"
+            }
+          ],
+          "events": [
+            "Triple-double: Cooper Flagg (39/11/10)",
+            "Piąta wygrana z rzędu Dallas Mavericks",
+            "Czwarta porażka z rzędu Miami Heat",
+            "Uraz prawego bicepsa Coopera Flagga w czwartej kwarcie"
+          ],
           "absent": []
         },
         {
@@ -548,9 +659,11 @@
               28
             ]
           },
-          "headline": "San Antonio Spurs pokonuje Memphis Grizzlies",
+          "headline": "Wembanyama błyszczy, szóste z rzędu zwycięstwo Spurs",
           "recap": [
-            "San Antonio Spurs wygrywa 123:104, różnicą 19 pkt. Najlepszy w zwycięskiej drużynie był Victor Wembanyama: 25 pkt, 9 zb., 4 as., 7 bl., 8/16 z gry, 3/8 za 3, 4 strat."
+            "San Antonio zdemolowało rywali w pierwszej połowie, schodząc na przerwę przy prowadzeniu 65:35 i budując przewagę sięgającą 32 punktów. Memphis zmniejszyło dystans do 18 punktów po trzech kwartach, lecz Spurs odpowiedzieli serią 10:0 na początku czwartej części i wygrali 123:104.",
+            "Victor Wembanyama poprowadził Spurs, zdobywając 25 punktów, 9 zbiórek, 4 asysty oraz 7 bloków. Stephon Castle dołożył 19 punktów, 6 zbiórek i 8 asyst. W zespole z Memphis wyróżnił się Cedric Coward z 19 punktami i 6 zbiórkami oraz Jaylen Wells, który uzyskał 15 punktów i 7 zbiórek.",
+            "Słaby mecz rozegrał Devin Vassell, zdobywając zaledwie 8 punktów przy skuteczności 4 z 13 z gry (0 na 5 za trzy). W barwach Grizzlies skutecznością nie grzeszył Cam Spencer, trafiając 3 z 10 rzutów i kończąc mecz z 12 punktami."
           ],
           "top": [
             {
@@ -618,8 +731,12 @@
               "home": "38"
             }
           ],
-          "events": [],
-          "absent": []
+          "events": [
+            "Szóste z rzędu zwycięstwo San Antonio Spurs"
+          ],
+          "absent": [
+            "Kris Murray (MEM)"
+          ]
         },
         {
           "id": "401910216",
@@ -647,9 +764,11 @@
               28
             ]
           },
-          "headline": "Oklahoma City Thunder pokonuje Milwaukee Bucks",
+          "headline": "Shai Gilgeous-Alexander rzuca 40 punktów w powrocie",
           "recap": [
-            "Oklahoma City Thunder wygrywa 116:104, różnicą 12 pkt. Najlepszy w zwycięskiej drużynie był Shai Gilgeous-Alexander: 40 pkt, 9 as., 3 prz., 17/25 z gry, 3/3 za 3."
+            "Gospodarze wypracowali 15-punktową przewagę do przerwy (62:47), a w trzeciej kwarcie prowadzili już 74:51. Bucks odpowiedzieli serią 13:0, a w czwartej kwarcie zbliżyli się na siedem punktów (95:88), jednak Oklahoma City zdołała odeprzeć atak i zwyciężyć 116:104.",
+            "Powracający po urazie Shai Gilgeous-Alexander zdobył aż 40 punktów i miał 9 asyst oraz 3 przechwyty. Isaiah Hartenstein dołożył 16 punktów i 8 zbiórek. Dla Bucks najwięcej punktów rzucił Brayden Burries (24 punkty, 5 zbiórek), a Tyler Herro dołożył 21 punktów i 7 zbiórek.",
+            "W barwach Milwaukee skuteczności zabrakło Nate'owi Amentowi, który zdobył 11 punktów, trafiając tylko 3 z 10 rzutów z gry."
           ],
           "top": [
             {
@@ -713,9 +832,335 @@
             }
           ],
           "events": [
-            "40 punktów: Shai Gilgeous-Alexander (OKC)"
+            "40 punktów: Shai Gilgeous-Alexander (OKC)",
+            "Czwarte zwycięstwo z rzędu Oklahoma City Thunder",
+            "Jedenasta porażka z rzędu Milwaukee Bucks"
           ],
           "absent": []
+        },
+        {
+          "id": "401910217",
+          "away": {
+            "abbr": "BKN",
+            "name": "Brooklyn Nets",
+            "score": 118,
+            "record": "12-21",
+            "periods": [
+              28,
+              30,
+              34,
+              26
+            ]
+          },
+          "home": {
+            "abbr": "POR",
+            "name": "Portland Trail Blazers",
+            "score": 132,
+            "record": "18-15",
+            "periods": [
+              29,
+              42,
+              29,
+              32
+            ]
+          },
+          "headline": "Deni Avdija rzuca 34 punkty, Blazers pokonują Nets",
+          "recap": [
+            "Portland objęło prowadzenie na stałe w drugiej kwarcie i schodziło na przerwę z zaliczką 71:58. Gospodarze kontrolowali przebieg spotkania w drugiej połowie, utrzymując bezpieczny dystans i ostatecznie wygrywając z Nets 132:118.",
+            "Najlepszy na parkiecie Deni Avdija zdobył 34 punkty, miał 9 zbiórek i 7 asyst. Powracający do gry Damian Lillard rzucił 24 punkty. Dla ekipy z Brooklynu Julius Randle zapisał na swoim koncie 26 punktów, 6 zbiórek i 4 asysty, a Danny Wolf zdobył 14 punktów.",
+            "Po stronie Nets zawiódł Mikel Brown Jr., trafiając jedynie 4 z 16 rzutów z gry i kończąc mecz z 13 punktami. Słabo rzucał również Day'Ron Sharpe, który przy 5 punktach zanotował skuteczność 2 z 12. W drużynie gospodarzy niski wskaźnik skuteczności miał Toumani Camara (3 z 9 z gry, 8 punktów)."
+          ],
+          "top": [
+            {
+              "name": "Deni Avdija",
+              "team": "POR",
+              "line": "34 pkt, 9 zb., 7 as., 13/18 z gry, 3/7 za 3, 4 strat"
+            },
+            {
+              "name": "Damian Lillard",
+              "team": "POR",
+              "line": "24 pkt, 8/16 z gry, 3/11 za 3"
+            },
+            {
+              "name": "Julius Randle",
+              "team": "BKN",
+              "line": "26 pkt, 6 zb., 4 as., 2 prz., 10/20 z gry, 3/5 za 3"
+            },
+            {
+              "name": "Danny Wolf",
+              "team": "BKN",
+              "line": "14 pkt, 5/6 z gry, 3/4 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Mikel Brown Jr.",
+              "team": "BKN",
+              "line": "13 pkt, 4/16 z gry, 3/8 za 3"
+            },
+            {
+              "name": "Day'Ron Sharpe",
+              "team": "BKN",
+              "line": "5 pkt, 9 zb., 5 as., 2/12 z gry, 1/3 za 3"
+            },
+            {
+              "name": "Toumani Camara",
+              "team": "POR",
+              "line": "8 pkt, 4 zb., 4 as., 2 prz., 3/9 z gry, 2/6 za 3"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "42%",
+              "home": "58%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "54%",
+              "home": "36%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "39",
+              "home": "44"
+            },
+            {
+              "label": "Asysty",
+              "away": "26",
+              "home": "30"
+            },
+            {
+              "label": "Straty",
+              "away": "12",
+              "home": "13"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "34",
+              "home": "64"
+            }
+          ],
+          "events": [
+            "Przerwanie serii czterech porażek z rzędu przez Portland Trail Blazers",
+            "Powrót Damiana Lillarda po opuszczeniu 14 meczów"
+          ],
+          "absent": [
+            "Vit Krejci (POR)"
+          ]
+        },
+        {
+          "id": "401910218",
+          "away": {
+            "abbr": "PHI",
+            "name": "Philadelphia 76ers",
+            "score": 128,
+            "record": "22-11",
+            "periods": [
+              33,
+              29,
+              38,
+              28
+            ]
+          },
+          "home": {
+            "abbr": "SAC",
+            "name": "Sacramento Kings",
+            "score": 85,
+            "record": "4-27",
+            "periods": [
+              11,
+              21,
+              25,
+              28
+            ]
+          },
+          "headline": "LeBron James z triple-double, Sixers demolują Kings",
+          "recap": [
+            "Philadelphia od pierwszych minut znokautowała rywali, wygrywając pierwszą kwartę 33:11 i schodząc na przerwę przy wyniku 62:32. Przewaga gości wzrosła w czwartej kwarcie aż do 51 punktów, a spotkanie zakończyło się pogromem 128:85.",
+            "LeBron James poprowadził Sixers, zapisując 16 punktów, 10 zbiórek i 11 asyst, a Tyrese Maxey zdobył 18 punktów i dołożył 9 asyst. W zespole Kings wyróżnili się Malik Monk z 14 punktami, 6 zbiórkami i 8 asystami oraz Dylan Cardwell, który miał 8 punktów i 9 zbiórek.",
+            "Liderzy Kings całkowicie zawiedli: Domantas Sabonis zdobył tylko 5 punktów (2 z 10 z gry), Zach LaVine rzucił 7 punktów (2 z 9 z gry), a De'Andre Hunter zdobył zaledwie 4 punkty, trafiając 1 z 8 rzutów."
+          ],
+          "top": [
+            {
+              "name": "LeBron James",
+              "team": "PHI",
+              "line": "16 pkt, 10 zb., 11 as., 3 prz., 6/10 z gry, 3/6 za 3"
+            },
+            {
+              "name": "Tyrese Maxey",
+              "team": "PHI",
+              "line": "18 pkt, 9 as., 2 prz., 6/11 z gry, 3/7 za 3"
+            },
+            {
+              "name": "Dylan Cardwell",
+              "team": "SAC",
+              "line": "8 pkt, 9 zb., 4/5 z gry"
+            },
+            {
+              "name": "Malik Monk",
+              "team": "SAC",
+              "line": "14 pkt, 6 zb., 8 as., 5/18 z gry, 2/8 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "De'Andre Hunter",
+              "team": "SAC",
+              "line": "4 pkt, 1/8 z gry, 1/5 za 3"
+            },
+            {
+              "name": "Domantas Sabonis",
+              "team": "SAC",
+              "line": "5 pkt, 11 zb., 2/10 z gry"
+            },
+            {
+              "name": "Zach LaVine",
+              "team": "SAC",
+              "line": "7 pkt, 5 zb., 2/9 z gry, 1/5 za 3"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "47%",
+              "home": "32%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "38%",
+              "home": "25%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "52",
+              "home": "56"
+            },
+            {
+              "label": "Asysty",
+              "away": "33",
+              "home": "22"
+            },
+            {
+              "label": "Straty",
+              "away": "7",
+              "home": "19"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "50",
+              "home": "40"
+            }
+          ],
+          "events": [
+            "Triple-double: LeBron James (16/10/11)",
+            "LeBron James najstarszym zawodnikiem w historii NBA z triple-double",
+            "Piąta porażka z rzędu Sacramento Kings"
+          ],
+          "absent": []
+        },
+        {
+          "id": "401910219",
+          "away": {
+            "abbr": "HOU",
+            "name": "Houston Rockets",
+            "score": 113,
+            "record": "22-10",
+            "periods": [
+              27,
+              32,
+              24,
+              30
+            ]
+          },
+          "home": {
+            "abbr": "LAL",
+            "name": "Los Angeles Lakers",
+            "score": 131,
+            "record": "25-8",
+            "periods": [
+              36,
+              24,
+              34,
+              37
+            ]
+          },
+          "headline": "Popis Doncica po powrocie, Lakers rozbijają Rockets",
+          "recap": [
+            "Gospodarze musieli na początku odrobić 3 punkty straty, a prowadzenie w meczu zmieniało się trzykrotnie. Lakers szybko jednak przejęli kontrolę i zbudowali w pewnym momencie 22-punktowe prowadzenie, w czym pomogła im najwyższa seria 13 punktów z rzędu. O losach spotkania zadecydowała trzecia kwarta, wygrana przez Los Angeles 34:24. Zwycięzcy wygrali też walkę pod koszem, zdobywając 54 punkty z pomalowanego przy 42 punktach rywali.",
+            "Liderem Los Angeles był Luka Doncic, który rzucił 40 punktów, trafiając 13 z 26 rzutów z gry oraz 6 z 16 za trzy, a do tego miał 10 asyst i 2 przechwyty. Świetnie wspierał go Quentin Grimes, który zdobył 21 punktów i miał 6 zbiórek, trafiając 7 z 8 rzutów z gry oraz bezbłędne 7 na 7 z dystansu. W zespole z Houston wyróżnili się Alperen Sengun, zdobywca 28 punktów, który miał 8 zbiórek i 6 asyst, oraz Reed Sheppard, który rzucił 23 punkty, trafiając 7 z 9 rzutów za trzy i dokładając 2 przechwyty.",
+            "Zawiódł Kevin Durant, który zdobył zaledwie 16 punktów i miał 5 asyst, trafiając tylko 4 z 13 rzutów z gry oraz spudłował wszystkie 5 prób za trzy. Słabsza postawa lidera przełożyła się na niższą skuteczność z gry Houston (48% przy 57% Lakers) i 19 strat zespołu przy 17 rywali, co przełożyło się również na przegraną walkę o zbiórki w stosunku 35 do 39."
+          ],
+          "top": [
+            {
+              "name": "Luka Doncic",
+              "team": "LAL",
+              "line": "40 pkt, 10 as., 2 prz., 13/26 z gry, 6/16 za 3"
+            },
+            {
+              "name": "Alperen Sengun",
+              "team": "HOU",
+              "line": "28 pkt, 8 zb., 6 as., 8/13 z gry, 6 strat"
+            },
+            {
+              "name": "Reed Sheppard",
+              "team": "HOU",
+              "line": "23 pkt, 2 prz., 8/12 z gry, 7/9 za 3"
+            },
+            {
+              "name": "Quentin Grimes",
+              "team": "LAL",
+              "line": "21 pkt, 6 zb., 7/8 z gry, 7/7 za 3, 4 strat"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Kevin Durant",
+              "team": "HOU",
+              "line": "16 pkt, 5 as., 4/13 z gry, 0/5 za 3"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "48%",
+              "home": "57%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "43%",
+              "home": "43%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "35",
+              "home": "39"
+            },
+            {
+              "label": "Asysty",
+              "away": "27",
+              "home": "32"
+            },
+            {
+              "label": "Straty",
+              "away": "19",
+              "home": "17"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "42",
+              "home": "54"
+            }
+          ],
+          "events": [
+            "40 punktów: Luka Doncic (LAL)",
+            "Luka Doncic zanotował 11. mecz z co najmniej 40 punktami w swoich pierwszych 26 występach sezonu, co jest pierwszym takim wyczynem w NBA od czasu Jamesa Hardena w sezonie 2019-20",
+            "Siódmego zwycięstwo Lakers w ostatnich dziewięciu meczach",
+            "Druga z rzędu porażka Rockets i piąta w ostatnich ośmiu spotkaniach"
+          ],
+          "absent": [
+            "Tari Eason (HOU)"
+          ]
         }
       ],
       "next": [
@@ -756,7 +1201,7 @@
           "away": "Houston Rockets"
         }
       ],
-      "complete": false
+      "complete": true
     },
     "football": {
       "ucl": {
