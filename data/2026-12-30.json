@@ -433,6 +433,289 @@
           ],
           "events": [],
           "absent": []
+        },
+        {
+          "id": "401910213",
+          "away": {
+            "abbr": "LAC",
+            "name": "LA Clippers",
+            "score": 118,
+            "record": "6-26",
+            "periods": [
+              30,
+              37,
+              30,
+              21
+            ]
+          },
+          "home": {
+            "abbr": "IND",
+            "name": "Indiana Pacers",
+            "score": 120,
+            "record": "15-18",
+            "periods": [
+              30,
+              18,
+              32,
+              40
+            ]
+          },
+          "headline": "Indiana Pacers pokonuje LA Clippers",
+          "recap": [
+            "Indiana Pacers wygrywa 120:118, różnicą 2 pkt. Najlepszy w zwycięskiej drużynie był Pascal Siakam: 26 pkt, 11/16 z gry, 2/3 za 3."
+          ],
+          "top": [
+            {
+              "name": "Pascal Siakam",
+              "team": "IND",
+              "line": "26 pkt, 11/16 z gry, 2/3 za 3"
+            },
+            {
+              "name": "Baba Miller",
+              "team": "LAC",
+              "line": "19 pkt, 5 zb., 7/9 z gry, 1/3 za 3"
+            },
+            {
+              "name": "Obi Toppin",
+              "team": "IND",
+              "line": "18 pkt, 4 as., 6/9 z gry, 4/7 za 3"
+            },
+            {
+              "name": "Keaton Wagler",
+              "team": "LAC",
+              "line": "21 pkt, 6/9 z gry, 4/6 za 3"
+            }
+          ],
+          "weak": [],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "47%",
+              "home": "51%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "35%",
+              "home": "47%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "46",
+              "home": "37"
+            },
+            {
+              "label": "Asysty",
+              "away": "24",
+              "home": "32"
+            },
+            {
+              "label": "Straty",
+              "away": "15",
+              "home": "7"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "44",
+              "home": "54"
+            }
+          ],
+          "events": [],
+          "absent": []
+        },
+        {
+          "id": "401910215",
+          "away": {
+            "abbr": "SA",
+            "name": "San Antonio Spurs",
+            "score": 123,
+            "record": "29-6",
+            "periods": [
+              24,
+              41,
+              29,
+              29
+            ]
+          },
+          "home": {
+            "abbr": "MEM",
+            "name": "Memphis Grizzlies",
+            "score": 104,
+            "record": "22-13",
+            "periods": [
+              17,
+              18,
+              41,
+              28
+            ]
+          },
+          "headline": "San Antonio Spurs pokonuje Memphis Grizzlies",
+          "recap": [
+            "San Antonio Spurs wygrywa 123:104, różnicą 19 pkt. Najlepszy w zwycięskiej drużynie był Victor Wembanyama: 25 pkt, 9 zb., 4 as., 7 bl., 8/16 z gry, 3/8 za 3, 4 strat."
+          ],
+          "top": [
+            {
+              "name": "Victor Wembanyama",
+              "team": "SA",
+              "line": "25 pkt, 9 zb., 4 as., 7 bl., 8/16 z gry, 3/8 za 3, 4 strat"
+            },
+            {
+              "name": "Stephon Castle",
+              "team": "SA",
+              "line": "19 pkt, 6 zb., 8 as., 6/9 z gry, 2/3 za 3"
+            },
+            {
+              "name": "Cedric Coward",
+              "team": "MEM",
+              "line": "19 pkt, 6 zb., 4 as., 2 prz., 7/15 z gry, 1/6 za 3"
+            },
+            {
+              "name": "Jaylen Wells",
+              "team": "MEM",
+              "line": "15 pkt, 7 zb., 4/7 z gry, 3/3 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Devin Vassell",
+              "team": "SA",
+              "line": "8 pkt, 7 as., 2 bl., 4/13 z gry, 0/5 za 3"
+            },
+            {
+              "name": "Cam Spencer",
+              "team": "MEM",
+              "line": "12 pkt, 5 zb., 8 as., 3/10 z gry, 1/4 za 3"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "49%",
+              "home": "35%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "41%",
+              "home": "29%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "48",
+              "home": "47"
+            },
+            {
+              "label": "Asysty",
+              "away": "33",
+              "home": "23"
+            },
+            {
+              "label": "Straty",
+              "away": "9",
+              "home": "5"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "42",
+              "home": "38"
+            }
+          ],
+          "events": [],
+          "absent": []
+        },
+        {
+          "id": "401910216",
+          "away": {
+            "abbr": "MIL",
+            "name": "Milwaukee Bucks",
+            "score": 104,
+            "record": "5-29",
+            "periods": [
+              25,
+              22,
+              30,
+              27
+            ]
+          },
+          "home": {
+            "abbr": "OKC",
+            "name": "Oklahoma City Thunder",
+            "score": 116,
+            "record": "19-14",
+            "periods": [
+              30,
+              32,
+              26,
+              28
+            ]
+          },
+          "headline": "Oklahoma City Thunder pokonuje Milwaukee Bucks",
+          "recap": [
+            "Oklahoma City Thunder wygrywa 116:104, różnicą 12 pkt. Najlepszy w zwycięskiej drużynie był Shai Gilgeous-Alexander: 40 pkt, 9 as., 3 prz., 17/25 z gry, 3/3 za 3."
+          ],
+          "top": [
+            {
+              "name": "Shai Gilgeous-Alexander",
+              "team": "OKC",
+              "line": "40 pkt, 9 as., 3 prz., 17/25 z gry, 3/3 za 3"
+            },
+            {
+              "name": "Brayden Burries",
+              "team": "MIL",
+              "line": "24 pkt, 5 zb., 4 as., 3 prz., 7/14 z gry, 3/7 za 3"
+            },
+            {
+              "name": "Isaiah Hartenstein",
+              "team": "OKC",
+              "line": "16 pkt, 8 zb., 4 as., 7/8 z gry, 2/3 za 3"
+            },
+            {
+              "name": "Tyler Herro",
+              "team": "MIL",
+              "line": "21 pkt, 7 zb., 4 as., 8/15 z gry, 5/9 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Nate Ament",
+              "team": "MIL",
+              "line": "11 pkt, 5 zb., 3/10 z gry, 3/7 za 3"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "46%",
+              "home": "52%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "41%",
+              "home": "42%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "38",
+              "home": "34"
+            },
+            {
+              "label": "Asysty",
+              "away": "28",
+              "home": "28"
+            },
+            {
+              "label": "Straty",
+              "away": "15",
+              "home": "10"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "34",
+              "home": "42"
+            }
+          ],
+          "events": [
+            "40 punktów: Shai Gilgeous-Alexander (OKC)"
+          ],
+          "absent": []
         }
       ],
       "next": [
