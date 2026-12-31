@@ -244,7 +244,307 @@
   "sports": {
     "nba": {
       "night": "2026-12-30",
-      "games": [],
+      "games": [
+        {
+          "id": "401910220",
+          "away": {
+            "abbr": "NO",
+            "name": "New Orleans Pelicans",
+            "score": 97,
+            "record": "8-27",
+            "periods": [
+              23,
+              34,
+              14,
+              26
+            ]
+          },
+          "home": {
+            "abbr": "DET",
+            "name": "Detroit Pistons",
+            "score": 115,
+            "record": "20-13",
+            "periods": [
+              31,
+              23,
+              34,
+              27
+            ]
+          },
+          "headline": "Detroit Pistons pokonuje New Orleans Pelicans",
+          "recap": [
+            "Detroit Pistons wygrywa 115:97, różnicą 18 pkt. Najlepszy w zwycięskiej drużynie był Isaiah Joe: 20 pkt, 4 zb., 4 as., 4 prz., 5/11 z gry, 1/5 za 3."
+          ],
+          "top": [
+            {
+              "name": "Isaiah Joe",
+              "team": "DET",
+              "line": "20 pkt, 4 zb., 4 as., 4 prz., 5/11 z gry, 1/5 za 3"
+            },
+            {
+              "name": "Derik Queen",
+              "team": "NO",
+              "line": "15 pkt, 10 zb., 6 as., 3 prz., 5/7 z gry, 4 strat"
+            },
+            {
+              "name": "Bennedict Mathurin",
+              "team": "NO",
+              "line": "20 pkt, 4/9 z gry, 2/5 za 3"
+            },
+            {
+              "name": "Daniss Jenkins",
+              "team": "DET",
+              "line": "15 pkt, 4 zb., 7 as., 5/12 z gry, 3/8 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Zion Williamson",
+              "team": "NO",
+              "line": "17 pkt, 5 zb., 2 prz., 5/15 z gry, 5 strat"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "43%",
+              "home": "48%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "27%",
+              "home": "42%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "41",
+              "home": "39"
+            },
+            {
+              "label": "Asysty",
+              "away": "20",
+              "home": "28"
+            },
+            {
+              "label": "Straty",
+              "away": "20",
+              "home": "15"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "54",
+              "home": "42"
+            }
+          ],
+          "events": [],
+          "absent": []
+        },
+        {
+          "id": "401910221",
+          "away": {
+            "abbr": "WSH",
+            "name": "Washington Wizards",
+            "score": 100,
+            "record": "12-22",
+            "periods": [
+              26,
+              32,
+              16,
+              26
+            ]
+          },
+          "home": {
+            "abbr": "TOR",
+            "name": "Toronto Raptors",
+            "score": 113,
+            "record": "14-19",
+            "periods": [
+              36,
+              28,
+              24,
+              25
+            ]
+          },
+          "headline": "Toronto Raptors pokonuje Washington Wizards",
+          "recap": [
+            "Toronto Raptors wygrywa 113:100, różnicą 13 pkt. Najlepszy w zwycięskiej drużynie był RJ Barrett: 35 pkt, 5 zb., 6 as., 12/20 z gry, 2/7 za 3."
+          ],
+          "top": [
+            {
+              "name": "RJ Barrett",
+              "team": "TOR",
+              "line": "35 pkt, 5 zb., 6 as., 12/20 z gry, 2/7 za 3"
+            },
+            {
+              "name": "Alex Sarr",
+              "team": "WSH",
+              "line": "24 pkt, 4 zb., 2 bl., 10/13 z gry, 2/3 za 3"
+            },
+            {
+              "name": "Jakob Poeltl",
+              "team": "TOR",
+              "line": "19 pkt, 9 zb., 9/14 z gry"
+            },
+            {
+              "name": "Trae Young",
+              "team": "WSH",
+              "line": "17 pkt, 9 as., 4/11 z gry, 2/8 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Ja'Kobe Walter",
+              "team": "TOR",
+              "line": "9 pkt, 4 zb., 3 prz., 3/10 z gry, 1/7 za 3"
+            },
+            {
+              "name": "Tre Johnson",
+              "team": "WSH",
+              "line": "12 pkt, 5 as., 2 prz., 4/12 z gry, 2/7 za 3"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "46%",
+              "home": "51%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "32%",
+              "home": "29%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "29",
+              "home": "44"
+            },
+            {
+              "label": "Asysty",
+              "away": "25",
+              "home": "28"
+            },
+            {
+              "label": "Straty",
+              "away": "14",
+              "home": "12"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "36",
+              "home": "60"
+            }
+          ],
+          "events": [],
+          "absent": [
+            "Kyshawn George (WSH)"
+          ]
+        },
+        {
+          "id": "401910222",
+          "away": {
+            "abbr": "BOS",
+            "name": "Boston Celtics",
+            "score": 115,
+            "record": "25-8",
+            "periods": [
+              28,
+              29,
+              38,
+              20
+            ]
+          },
+          "home": {
+            "abbr": "CHI",
+            "name": "Chicago Bulls",
+            "score": 100,
+            "record": "13-20",
+            "periods": [
+              26,
+              25,
+              32,
+              17
+            ]
+          },
+          "headline": "Boston Celtics pokonuje Chicago Bulls",
+          "recap": [
+            "Boston Celtics wygrywa 115:100, różnicą 15 pkt. Najlepszy w zwycięskiej drużynie był Jayson Tatum: 24 pkt, 6 zb., 10 as., 6/14 z gry, 2/8 za 3, 4 strat."
+          ],
+          "top": [
+            {
+              "name": "Jayson Tatum",
+              "team": "BOS",
+              "line": "24 pkt, 6 zb., 10 as., 6/14 z gry, 2/8 za 3, 4 strat"
+            },
+            {
+              "name": "Paul George",
+              "team": "BOS",
+              "line": "25 pkt, 5 zb., 2 prz., 9/15 z gry, 4/7 za 3"
+            },
+            {
+              "name": "Nic Claxton",
+              "team": "CHI",
+              "line": "7 pkt, 12 zb., 2/4 z gry"
+            },
+            {
+              "name": "Matas Buzelis",
+              "team": "CHI",
+              "line": "16 pkt, 7 zb., 5/13 z gry, 3/9 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Derrick White",
+              "team": "BOS",
+              "line": "5 pkt, 2/12 z gry, 1/8 za 3"
+            },
+            {
+              "name": "Josh Giddey",
+              "team": "CHI",
+              "line": "8 pkt, 5 zb., 6 as., 2/10 z gry, 1/5 za 3"
+            },
+            {
+              "name": "Neemias Queta",
+              "team": "BOS",
+              "line": "11 pkt, 5 zb., 2 bl., 3/9 z gry"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "43%",
+              "home": "35%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "37%",
+              "home": "29%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "50",
+              "home": "46"
+            },
+            {
+              "label": "Asysty",
+              "away": "19",
+              "home": "20"
+            },
+            {
+              "label": "Straty",
+              "away": "14",
+              "home": "14"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "38",
+              "home": "32"
+            }
+          ],
+          "events": [],
+          "absent": []
+        }
+      ],
       "next": [
         {
           "league": "NBA",
