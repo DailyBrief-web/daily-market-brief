@@ -271,9 +271,11 @@
               27
             ]
           },
-          "headline": "Detroit Pistons pokonuje New Orleans Pelicans",
+          "headline": "Detroit demoluje Pelicans po kapitalnej trzeciej kwarcie",
           "recap": [
-            "Detroit Pistons wygrywa 115:97, różnicą 18 pkt. Najlepszy w zwycięskiej drużynie był Isaiah Joe: 20 pkt, 4 zb., 4 as., 4 prz., 5/11 z gry, 1/5 za 3."
+            "Prowadzenie New Orleans do przerwy 57:54 rozmyło się na początku trzeciej kwarty, w której Detroit zanotowało serię 20:5. Gospodarze zdominowali tę odsłonę 34:14, odrabiając stratę i budując przewagę sięgającą 23 punktów. Pistons wygrali mecz 115:97, trafiając 48% rzutów z gry.",
+            "Najlepszym strzelcem wygranych był Isaiah Joe, który zdobył 20 punktów, a do tego miał 4 zbiórki, 4 asysty i 4 przechwyty. Daniss Jenkins dołożył 15 punktów oraz 7 asyst. Po stronie pokonanych wyróżnił się Derik Queen, zdobywca 15 punktów, który miał też 10 zbiórek i 6 asyst, oraz Bennedict Mathurin z 20 punktami.",
+            "Słabszy występ zanotował Zion Williamson, który zdobył 17 punktów i miał 5 zbiórek, ale trafił zaledwie 5 z 15 rzutów z gry i popełnił 5 strat. Zespół z Nowego Orleanu popełnił aż 20 strat przy słabej skuteczności z dystansu wynoszącej 27%."
           ],
           "top": [
             {
@@ -336,7 +338,10 @@
               "home": "42"
             }
           ],
-          "events": [],
+          "events": [
+            "New Orleans Pelicans ponieśli dziewiątą porażkę z rzędu.",
+            "Detroit Pistons odnieśli trzecie zwycięstwo z rzędu."
+          ],
           "absent": []
         },
         {
@@ -365,9 +370,11 @@
               25
             ]
           },
-          "headline": "Toronto Raptors pokonuje Washington Wizards",
+          "headline": "Rekord sezonu Barretta daje wygraną Toronto nad Wizards",
           "recap": [
-            "Toronto Raptors wygrywa 113:100, różnicą 13 pkt. Najlepszy w zwycięskiej drużynie był RJ Barrett: 35 pkt, 5 zb., 6 as., 12/20 z gry, 2/7 za 3."
+            "Toronto kontrolowało przebieg spotkania, prowadząc do przerwy 64:58 i budując w trakcie meczu przewagę dochodzącą do 19 punktów. Po trzech kwartach Raptors prowadzili 88:74 i utrzymali dwucyfrową przewagę do samego końca, wygrywając 113:100. Gospodarze wyraźnie zdominowali rywali w punktach z pomalowanego, wygrywając tę statystykę 60 do 36.",
+            "Liderem zwycięskiej drużyny był RJ Barrett, który zdobył 35 punktów, trafiając 12 z 20 rzutów z gry, a także miał 5 zbiórek i 6 asyst. Jakob Poeltl dołożył 19 punktów oraz 9 zbiórek. W barwach Waszyngtonu wyróżnił się Alex Sarr z dorobkiem 24 punktów, a Trae Young zdobył 17 punktów i miał 9 asyst.",
+            "Mniej udany występ zaliczył Tre Johnson z Wizards, który zdobył 12 punktów i miał 5 asyst, trafiając jedynie 4 z 12 rzutów z gry. Słabszą skuteczność miał też Ja'Kobe Walter z Toronto, zdobywca 9 punktów przy skuteczności 3 z 10 z gry."
           ],
           "top": [
             {
@@ -435,7 +442,10 @@
               "home": "60"
             }
           ],
-          "events": [],
+          "events": [
+            "RJ Barrett ustanowił rekord sezonu, zdobywając 35 punktów.",
+            "RJ Barrett zanotował trzeci z rzędu mecz z dorobkiem co najmniej 25 punktów."
+          ],
           "absent": [
             "Kyshawn George (WSH)"
           ]
@@ -466,9 +476,11 @@
               17
             ]
           },
-          "headline": "Boston Celtics pokonuje Chicago Bulls",
+          "headline": "Trzynasta wygrana z rzędu Celtics po zrywie w Chicago",
           "recap": [
-            "Boston Celtics wygrywa 115:100, różnicą 15 pkt. Najlepszy w zwycięskiej drużynie był Jayson Tatum: 24 pkt, 6 zb., 10 as., 6/14 z gry, 2/8 za 3, 4 strat."
+            "Boston Celtics kontynuują świetną serię po wygranej w Chicago 115:100. Choć po prowadzeniu do przerwy 57:51 Celtics pozwolili rywalom na serię 13:0 i chwilowe objęcie prowadzenia w trzeciej kwarcie, odpowiedzieli zrywem 21:7. Przed czwartą odsłoną Boston prowadził 95:83 i ostatecznie przypieczętował wygraną, osiągając maksymalne prowadzenie wynoszące 18 punktów.",
+            "Najwięcej punktów dla wygranych rzucił Paul George, zdobywca 25 punktów, który miał też 5 zbiórek. Jayson Tatum dołożył 24 punkty oraz miał 6 zbiórek i 10 asyst. W zespole z Chicago 16 punktów i 7 zbiórek miał Matas Buzelis, a Nic Claxton dołożył 12 zbiórek.",
+            "Słaby występ zanotował Derrick White z Bostonu, zdobywając zaledwie 5 punktów przy skuteczności 2 z 12 z gry. Po stronie Bulls zawiódł Josh Giddey, zdobywca 8 punktów (2 z 10 z gry), który miał 5 zbiórek i 6 asyst, co wpisało się w słabą skuteczność gospodarzy z gry na poziomie 35%."
           ],
           "top": [
             {
@@ -541,7 +553,9 @@
               "home": "32"
             }
           ],
-          "events": [],
+          "events": [
+            "Boston Celtics odnieśli 13. z rzędu zwycięstwo w sezonie regularnym."
+          ],
           "absent": []
         },
         {
@@ -570,9 +584,11 @@
               33
             ]
           },
-          "headline": "Phoenix Suns pokonuje Philadelphia 76ers",
+          "headline": "Rzuty Bookera i Gillespiego ratują Suns w końcówce",
           "recap": [
-            "Phoenix Suns wygrywa 123:117, różnicą 6 pkt. Najlepszy w zwycięskiej drużynie był Miles Bridges: 33 pkt, 6 zb., 6 as., 11/14 z gry, 6/8 za 3."
+            "Mecz w Phoenix przyniósł zaciętą końcówkę i aż 16 zmian prowadzenia. Choć Philadelphia prowadziła do przerwy 58:55, a Jaylen Brown dał jej prowadzenie 115:113 na minutę przed końcem, gospodarze odpowiedzieli w kluczowych momentach. Collin Gillespie trafił trójkę na 51 sekund przed końcem, a chwilę później Devin Booker przypieczętował wygraną Suns rzutem z dystansu na 18 sekund przed syreną, ustalając wynik na 123:117.",
+            "Najlepszymi graczami Suns byli Devin Booker, zdobywca 36 punktów (miał też 6 asyst), oraz Miles Bridges, który zdobył 33 punkty przy skuteczności 11 z 14 z gry, dokładając 6 zbiórek i 6 asyst. Po stronie 76ers błyszczał Jaylen Brown z 36 punktami i 6 zbiórkami, a Tyrese Maxey zdobył 34 punkty oraz miał 5 zbiórek i 8 asyst.",
+            "Słabszy występ zaliczył Dejounte Murray z Phoenix, zdobywając zaledwie 9 punktów przy skuteczności 2 z 9 z gry. Mimo porażki Philadelphia uzyskała ogólną skuteczność z gry 52%, lecz Phoenix odpowiedziało znakomitą skutecznością rzutów z dystansu na poziomie 52%."
           ],
           "top": [
             {
@@ -635,7 +651,9 @@
               "home": "32"
             }
           ],
-          "events": [],
+          "events": [
+            "Miles Bridges ustanowił rekord sezonu, zdobywając 33 punkty."
+          ],
           "absent": []
         },
         {
@@ -664,9 +682,11 @@
               22
             ]
           },
-          "headline": "New York Knicks pokonuje Utah Jazz",
+          "headline": "Zryw w czwartej kwarcie daje Knicks wygraną nad Jazz",
           "recap": [
-            "New York Knicks wygrywa 115:111, różnicą 4 pkt. Najlepszy w zwycięskiej drużynie był Karl-Anthony Towns: 20 pkt, 13 zb., 8 as., 6/8 z gry."
+            "New York Knicks rozpoczęli mecz od kapitalnej pierwszej kwarty z 44 punktami i zbudowali 20-punktowe prowadzenie, wygrywając pierwszą połowę 67:57. Utah Jazz odpowiedzieli po przerwie i wyszli na 7-punktowe prowadzenie. W czwartej kwarcie Knicks odpowiedzieli serią 13:0, a w zaciętej końcówce po trójce Lauriego Markkanena na 109:108 dla Knicks, Jalen Brunson trafił kluczowy rzut z wyskoku, zapewniając wygraną 115:111.",
+            "Najwięcej punktów dla New York zdobył OG Anunoby, który miał 25 punktów i 8 zbiórek. Wszechstronnym występem wykazał się Karl-Anthony Towns, zdobywca 20 punktów, który miał 13 zbiórek i 8 asyst. Po stronie Jazz wyróżnił się Svi Mykhailiuk z 23 punktami i 6 zbiórkami oraz Lauri Markkanen, który dołożył 24 punkty i 8 zbiórek.",
+            "Słabszą skuteczność zaprezentował Jalen Brunson, trafiając 8 z 24 rzutów z gry. W zespole z Utah Keyonte George zdobył 19 punktów i miał 11 asyst oraz 4 zbiórki, lecz trafił tylko 3 z 12 rzutów z gry i zanotował 5 strat."
           ],
           "top": [
             {
@@ -734,7 +754,9 @@
               "home": "32"
             }
           ],
-          "events": [],
+          "events": [
+            "Trener Knicks Mike Brown został wyrzucony z boiska w trzeciej kwarcie."
+          ],
           "absent": [
             "Jaxson Hayes (UTAH)"
           ]
@@ -765,9 +787,11 @@
               23
             ]
           },
-          "headline": "Golden State Warriors pokonuje Houston Rockets",
+          "headline": "Warriors pokonują Rockets po pudle w ostatniej sekundzie",
           "recap": [
-            "Golden State Warriors wygrywa 106:105, różnicą 1 pkt. Najlepszy w zwycięskiej drużynie był Brandin Podziemski: 26 pkt, 4 zb., 10/21 z gry, 6/11 za 3."
+            "Spotkanie w San Francisco było niezwykle wyrównane i przyniosło 16 zmian prowadzenia. Przed ostatnią kwartą Houston miało punkt przewagi (84:83), a o losach spotkania zadecydowała zacięta końcówka. Brandon Williams zdobył kluczowe punkty dla gospodarzy, a po trafieniu Alperena Senguna na 32 sekundy przed końcem wynik wynosił 106:105 dla Warriors. W ostatniej akcji meczu rzut Jabari Smitha Jr. z syreną okazał się niecelny.",
+            "Liderem zespołu gospodarzy był Brandin Podziemski, który zdobył 26 punktów i miał 4 zbiórki, wspierany przez Yaxela Lendeborga, który dołożył 19 punktów i 7 zbiórek. Dla Rockets znakomity mecz rozegrał Jabari Smith Jr., zdobywca 28 punktów przy skuteczności 11 z 17 z gry. Amen Thompson miał 15 punktów, 7 zbiórek oraz 5 asyst.",
+            "Słaby występ rzutowy zanotował Marcus Smart z Houston, który zdobył 10 punktów, ale trafił zaledwie 3 z 12 rzutów z gry (2 z 11 za trzy). Po stronie Golden State mały wkład w atak miał Malevy Leons, zdobywając 4 punkty (2 z 7 z gry), choć miał 8 zbiórek."
           ],
           "top": [
             {
@@ -835,7 +859,10 @@
               "home": "40"
             }
           ],
-          "events": [],
+          "events": [
+            "Brandin Podziemski doznał urazu lewego biodra i przedwcześnie opuścił boisko.",
+            "Jabari Smith Jr. przekroczył granicę 600 trafionych rzutów za trzy punkty w karierze."
+          ],
           "absent": [
             "Tari Eason (HOU)",
             "Gary Payton II (GS)"
@@ -898,7 +925,7 @@
           "away": "New York Knicks"
         }
       ],
-      "complete": false
+      "complete": true
     },
     "football": {
       "ucl": {
