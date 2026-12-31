@@ -543,6 +543,303 @@
           ],
           "events": [],
           "absent": []
+        },
+        {
+          "id": "401910223",
+          "away": {
+            "abbr": "PHI",
+            "name": "Philadelphia 76ers",
+            "score": 117,
+            "record": "22-12",
+            "periods": [
+              33,
+              25,
+              32,
+              27
+            ]
+          },
+          "home": {
+            "abbr": "PHX",
+            "name": "Phoenix Suns",
+            "score": 123,
+            "record": "17-16",
+            "periods": [
+              26,
+              29,
+              35,
+              33
+            ]
+          },
+          "headline": "Phoenix Suns pokonuje Philadelphia 76ers",
+          "recap": [
+            "Phoenix Suns wygrywa 123:117, różnicą 6 pkt. Najlepszy w zwycięskiej drużynie był Miles Bridges: 33 pkt, 6 zb., 6 as., 11/14 z gry, 6/8 za 3."
+          ],
+          "top": [
+            {
+              "name": "Miles Bridges",
+              "team": "PHX",
+              "line": "33 pkt, 6 zb., 6 as., 11/14 z gry, 6/8 za 3"
+            },
+            {
+              "name": "Jaylen Brown",
+              "team": "PHI",
+              "line": "36 pkt, 6 zb., 3 prz., 14/21 z gry, 3/7 za 3"
+            },
+            {
+              "name": "Tyrese Maxey",
+              "team": "PHI",
+              "line": "34 pkt, 5 zb., 8 as., 2 prz., 12/23 z gry, 1/8 za 3"
+            },
+            {
+              "name": "Devin Booker",
+              "team": "PHX",
+              "line": "36 pkt, 6 as., 11/20 z gry, 5/9 za 3, 7 strat"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Dejounte Murray",
+              "team": "PHX",
+              "line": "9 pkt, 2/9 z gry, 1/3 za 3"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "52%",
+              "home": "49%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "33%",
+              "home": "52%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "37",
+              "home": "41"
+            },
+            {
+              "label": "Asysty",
+              "away": "20",
+              "home": "24"
+            },
+            {
+              "label": "Straty",
+              "away": "11",
+              "home": "14"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "40",
+              "home": "32"
+            }
+          ],
+          "events": [],
+          "absent": []
+        },
+        {
+          "id": "401910224",
+          "away": {
+            "abbr": "NY",
+            "name": "New York Knicks",
+            "score": 115,
+            "record": "17-16",
+            "periods": [
+              44,
+              23,
+              17,
+              31
+            ]
+          },
+          "home": {
+            "abbr": "UTAH",
+            "name": "Utah Jazz",
+            "score": 111,
+            "record": "9-25",
+            "periods": [
+              29,
+              28,
+              32,
+              22
+            ]
+          },
+          "headline": "New York Knicks pokonuje Utah Jazz",
+          "recap": [
+            "New York Knicks wygrywa 115:111, różnicą 4 pkt. Najlepszy w zwycięskiej drużynie był Karl-Anthony Towns: 20 pkt, 13 zb., 8 as., 6/8 z gry."
+          ],
+          "top": [
+            {
+              "name": "Karl-Anthony Towns",
+              "team": "NY",
+              "line": "20 pkt, 13 zb., 8 as., 6/8 z gry"
+            },
+            {
+              "name": "Svi Mykhailiuk",
+              "team": "UTAH",
+              "line": "23 pkt, 6 zb., 7/10 z gry, 7/9 za 3"
+            },
+            {
+              "name": "OG Anunoby",
+              "team": "NY",
+              "line": "25 pkt, 8 zb., 2 bl., 10/17 z gry, 3/8 za 3"
+            },
+            {
+              "name": "Lauri Markkanen",
+              "team": "UTAH",
+              "line": "24 pkt, 8 zb., 2 prz., 7/16 z gry, 5/11 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Jalen Brunson",
+              "team": "NY",
+              "line": "23 pkt, 4 zb., 6 as., 8/24 z gry, 1/7 za 3"
+            },
+            {
+              "name": "Keyonte George",
+              "team": "UTAH",
+              "line": "19 pkt, 4 zb., 11 as., 3/12 z gry, 2/8 za 3, 5 strat"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "48%",
+              "home": "42%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "31%",
+              "home": "35%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "41",
+              "home": "43"
+            },
+            {
+              "label": "Asysty",
+              "away": "27",
+              "home": "27"
+            },
+            {
+              "label": "Straty",
+              "away": "13",
+              "home": "17"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "42",
+              "home": "32"
+            }
+          ],
+          "events": [],
+          "absent": [
+            "Jaxson Hayes (UTAH)"
+          ]
+        },
+        {
+          "id": "401910225",
+          "away": {
+            "abbr": "HOU",
+            "name": "Houston Rockets",
+            "score": 105,
+            "record": "22-11",
+            "periods": [
+              30,
+              24,
+              30,
+              21
+            ]
+          },
+          "home": {
+            "abbr": "GS",
+            "name": "Golden State Warriors",
+            "score": 106,
+            "record": "17-17",
+            "periods": [
+              30,
+              27,
+              26,
+              23
+            ]
+          },
+          "headline": "Golden State Warriors pokonuje Houston Rockets",
+          "recap": [
+            "Golden State Warriors wygrywa 106:105, różnicą 1 pkt. Najlepszy w zwycięskiej drużynie był Brandin Podziemski: 26 pkt, 4 zb., 10/21 z gry, 6/11 za 3."
+          ],
+          "top": [
+            {
+              "name": "Jabari Smith Jr.",
+              "team": "HOU",
+              "line": "28 pkt, 3 bl., 11/17 z gry, 4/6 za 3"
+            },
+            {
+              "name": "Brandin Podziemski",
+              "team": "GS",
+              "line": "26 pkt, 4 zb., 10/21 z gry, 6/11 za 3"
+            },
+            {
+              "name": "Amen Thompson",
+              "team": "HOU",
+              "line": "15 pkt, 7 zb., 5 as., 5/9 z gry"
+            },
+            {
+              "name": "Yaxel Lendeborg",
+              "team": "GS",
+              "line": "19 pkt, 7 zb., 2 prz., 2 bl., 6/11 z gry, 1/5 za 3, 5 strat"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Malevy Leons",
+              "team": "GS",
+              "line": "4 pkt, 8 zb., 2/7 z gry"
+            },
+            {
+              "name": "Marcus Smart",
+              "team": "HOU",
+              "line": "10 pkt, 3 prz., 3/12 z gry, 2/11 za 3"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "41%",
+              "home": "41%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "29%",
+              "home": "32%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "46",
+              "home": "51"
+            },
+            {
+              "label": "Asysty",
+              "away": "28",
+              "home": "22"
+            },
+            {
+              "label": "Straty",
+              "away": "10",
+              "home": "15"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "46",
+              "home": "40"
+            }
+          ],
+          "events": [],
+          "absent": [
+            "Tari Eason (HOU)",
+            "Gary Payton II (GS)"
+          ]
         }
       ],
       "next": [
