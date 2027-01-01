@@ -1,14 +1,68 @@
 {
-  "complete": false,
+  "complete": true,
   "date": "2027-01-01",
   "tradingDay": true,
-  "title": "Brak kluczowych doniesień rynkowych",
-  "politicaUS": [],
-  "politicaPolska": [],
-  "politicaEurope": [],
-  "economyUS": [],
-  "economyEU": [],
-  "economyIntl": [],
+  "title": "USA zakazują chińskich aut, inflacja w Polsce rośnie",
+  "politicaUS": [
+    {
+      "title": "USA wprowadzają 15-letni zakaz importu chińskich samochodów",
+      "text": "Prezydent Donald Trump podpisał ustawę zabraniającą importu chińskich pojazdów do Stanów Zjednoczonych co najmniej do 2042 roku. Decyzja ta została uzasadniona względami bezpieczeństwa narodowego oraz koniecznością ochrony miejsc pracy w rodzimym sektorze motoryzacyjnym. Nowe przepisy mają dać amerykańskim koncernom samochodowym przewagę konkurencyjną i czas na rozbudowę własnej infrastruktury technologicznej. W odpowiedzi na działania Waszyngtonu władze w Pekinie zapowiedziały podjęcie odpowiednich kroków odwetowych w dogodnym terminie. Regulacja ta całkowicie zamyka amerykański rynek dla chińskich producentów pojazdów elektrycznych i spalinowych na co najmniej piętnaście lat."
+    },
+    {
+      "title": "Biały Dom rozważa użycie przepisów z czasów zimnej wojny",
+      "text": "Administracja Białego Domu analizuje możliwość wykorzystania ustawodawstwa z okresu zimnej wojny do nałożenia sankcji na podmioty współpracujące z rządem Kuby. Działania te mają na celu przeprowadzenie śledztw federalnych oraz uderzenie w zagranicznych sojuszników władz w Hawanie. Prezydent Donald Trump potwierdził, że otrzymał raporty wywiadowcze dotyczące potencjalnego zagrożenia ze strony kubańskich dronów w rejonie rezydencji Mar-a-Lago. W związku z zaostrzeniem sytuacji prezydent skierował do Kongresu zawiadomienie w ramach ustawy o uprawnieniach wojennych przed planowanym głosowaniem w Izbie Reprezentantów. Amerykańskie władze dążą do całkowitego ograniczenia wpływów politycznych i gospodarczych kubańskiego reżimu."
+    }
+  ],
+  "politicaPolska": [
+    {
+      "title": "Karol Nawrocki wygłosił noworoczne orędzie do narodu",
+      "text": "Prezydent Karol Nawrocki skierował do Polaków tradycyjne orędzie noworoczne, w którym skrytykował dotychczasowe działania rządu. Głowa państwa zaapelowała do parlamentu o podjęcie bezwzględnych kroków w celu obniżenia cen energii elektrycznej dla gospodarstw domowych. Prezydent zwrócił również uwagę na rosnące zadłużenie państwa i wezwał do zagwarantowania pełnej uczciwości nadchodzących procesów wyborczych. W swoim wystąpieniu podkreślił rolę Trybunału Konstytucyjnego jako instytucji chroniącej prawa i wolności obywatelskie przed decyzjami polityków. Orędzie zawierało także apel o zaprzestanie politycznych licytacji i skupienie się na realnych problemach gospodarczych kraju."
+    },
+    {
+      "title": "Sąd Najwyższy wydał przełomową decyzję dla wcześniejszych emerytów",
+      "text": "Sąd Najwyższy wydał wyrok otwierający drogę do odzyskania zaniżonych świadczeń emerytalnych z Zakładu Ubezpieczeń Społecznych. Rozstrzygnięcie to dotyczy osób, które przeszły na wcześniejszą emeryturę i złożyły wniosek o ponowne przeliczenie kapitału. Zgodnie z orzeczeniem emeryci mogą ubiegać się o podwyższenie miesięcznej wypłaty nawet o tysiąc złotych. Prawnicy wskazują, że poszkodowani świadczeniobiorcy muszą złożyć odpowiednie wnioski przed wejściem w życie nowej ustawy regulującej ten obszar. Wcześniej składane skargi nadzwyczajne zostały poddane analizie przez skład siedmiu sędziów Izby Pracy i Ubezpieczeń Społecznych."
+    }
+  ],
+  "politicaEurope": [
+    {
+      "title": "Bułgaria podsumowuje dwadzieścia lat członkostwa w Unii Europejskiej",
+      "text": "Bułgaria obchodzi dwudziestą rocznicę przystąpienia do Unii Europejskiej, do której dołączyła oficjalnie 1 stycznia 2007 roku razem z Rumunią. Dwie dekady obecności we wspólnocie przyniosły krajowi dostęp do funduszy spójności oraz otwarcie europejskiego rynku pracy. Władze w Sofii podkreślają, że integracja znacząco wpłynęła na modernizację infrastruktury oraz wzrost gospodarczy państwa. Mimo osiągniętych sukcesów kraj wciąż zmaga się z wyzwaniami dotyczącymi wyrównania poziomu życia do średniej unijnej. Podsumowanie dwudziestolecia stało się pretekstem do debaty publicznej na temat bilansu zysków i strat wynikających z członkostwa."
+    },
+    {
+      "title": "Litwa przejmuje półroczne przewodnictwo w Radzie Unii Europejskiej",
+      "text": "Litwa oficjalnie objęła przewodnictwo w Radzie Unii Europejskiej na pierwszą połowę nadchodzącego roku. Głównymi priorytetami litewskiej prezydencji będą kwestie związane z wzmocnieniem obronności regionu oraz dalszym wsparciem dla Ukrainy. Władze w Wilnie planują skupić się na negocjacjach nowego budżetu ogólnego Unii Europejskiej oraz wdrożeniu systemu ETS2. Litewski rząd zapowiedział również podjęcie działań na rzecz poprawy bezpieczeństwa energetycznego państw członkowskich. Przejęcie sterów w Radzie UE nakłada na Wilno obowiązek koordynowania prac legislacyjnych między wszystkimi krajami wspólnoty."
+    }
+  ],
+  "economyUS": [
+    {
+      "title": "Inwestorzy oczekują potrójnej podwyżki stóp procentowych w USA",
+      "text": "Analitycy rynkowi oraz inwestorzy spodziewają się, że amerykańska Rezerwa Federalna przeprowadzi trzy podwyżki stóp procentowych do czerwca. Narastające ryzyko inflacyjne oraz gwałtowny wzrost cen ropy naftowej skłaniają bank centralny do zaostrzenia polityki pieniężnej. Decyzje Fed mogą stanąć w sprzeczności z oczekiwaniami Białego Domu dotyczącymi utrzymywania niskich kosztów kredytu. Zastępca szefa doradców ekonomicznych Kevin Hassett wskazał, że prezydent wspiera kandydaturę Kevina Warsha na nowego przewodniczącego Rezerwy Federalnej. Mimo napięć politycznych gospodarka USA ma szansę utrzymać tempo wzrostu gospodarczego na poziomie bliskim trzech procent."
+    },
+    {
+      "title": "Wzrost zatrudnienia w USA przyspiesza mimo obaw inflacyjnych",
+      "text": "Najnowszy raport z amerykańskiego rynku pracy wykazał przyspieszenie tempa zatrudnienia w sektorze pozarolniczym w październiku. Dobre wyniki gospodarcze dają solidne podstawy na kolejny rok, jednak analitycy zwracają uwagę na nowe zagrożenia fiskalne. Wśród głównych wyzwań dla amerykańskiej gospodarki wymienia się utrzymującą się inflację oraz wysokie rentowności obligacji skarbowych. Wprowadzane zmiany w polityce imigracyjnej wpływają na dostępność siły roboczej w wybranych sektorach przemysłu i usług. Eksperci prognozują, że kluczowe dla dalszego rozwoju będą decyzje podatkowe oraz kształt nowego budżetu federalnego."
+    }
+  ],
+  "economyEU": [
+    {
+      "title": "Inflacja w Polsce wzrosła do 3,2 procent",
+      "text": "Główny Urząd Statystyczny poinformował, że wskaźnik inflacji konsumenckiej w Polsce wzrósł w grudniu do poziomu 3,2 procent w skali roku. Zwiększenie dynamiki cen było spowodowane przede wszystkim podwyżkami w kategorii energii oraz żywności. Ekonomiści oceniają, że przyspieszenie inflacji wyklucza możliwość szybkiego rozpoczęcia cyklu obniżek stóp procentowych przez Radę Polityki Pieniężnej. Zgodnie z ankietą Narodowego Banku Polskiego stopy procentowe mogą pozostać na podwyższonym poziomie przez cały nadchodzący rok. Wzrost kosztów utrzymania wciąż uderza w siłę nabywczą oszczędności gromadzonych przez polskie gospodarstwa domowe."
+    },
+    {
+      "title": "Magazyny gazu w Unii Europejskiej zapełnione w połowie",
+      "text": "Poziom napełnienia podziemnych magazynów gazu w państwach Unii Europejskiej spadł do 54,6 procent pojemności pod koniec sezonu zimowego. Stan zapasów błękitnego paliwa jest stale monitorowany przez Komisję Europejską w kontekście stabilności dostaw energii. Jednocześnie państwa członkowskie przygotowują się do wprowadzenia nowych regulacji w ramach rozszerzonego systemu handlu emisjami ETS2. Prezes Polskiego Funduszu Rozwoju wskazał na konieczność budowy własnych technologii i marek dla zapewnienia konkurencyjności unijnej gospodarki. Europejski sektor energetyczny staje przed wyzwaniem bilansowania zapasów przed kolejnym sezonem grzewczym."
+    }
+  ],
+  "economyIntl": [
+    {
+      "title": "Trump podnosi cła na samochody z Kanady do 35 procent",
+      "text": "Prezydent Donald Trump podjął decyzję o podwyższeniu stawek celnych na importowane samochody z Kanady z 25 do 35 procent. Działanie to wpisuje się w nową falę polityki protekcjonistycznej mającej na celu ochronę amerykańskiego przemysłu motoryzacyjnego. Decyzja Białego Domu wywołała natychmiastowe napięcia w relacjach handlowych z władzami w Ottawie. W tym samym czasie Pekin zagroził podjęciem działań odwetowych po podpisaniu przez USA zakazu sprzedaży chińskich pojazdów. Wzmocnienie barier celnych przez Waszyngton uderza również w dostawców części samochodowych z Korei Południowej."
+    },
+    {
+      "title": "Unia Europejska i Indonezja ogłosiły umowę o wolnym handlu",
+      "text": "Unia Europejska oraz Indonezja oficjalnie sfinalizowały negocjacje i ogłosiły podpisanie przełomowego porozumienia o wolnym handlu. Umowa ma na celu zniesienie większości barier taryfowych oraz ułatwienie przepływu towarów i usług między Europą a Azją Południowo-Wschodnią. Porozumienie otwiera europejskim przedsiębiorstwom dostęp do bogatych zasobów surowcowych oraz rozwijającego się rynku indonezyjskiego. Indonezyjski minister handlu podkreślił, że pakt przyczyni się do przyciągnięcia nowych inwestycji zagranicznych w sektorze technologicznym. Z kolei Indie zakończyły negocjacje nad własnymi umowami handlowymi, wzmacniając swoją pozycję w globalnym handlu."
+    }
+  ],
   "indices": [
     {
       "name": "S&P 500",
@@ -159,7 +213,28 @@
       "price": "$1,051.37"
     }
   },
-  "marketNews": [],
+  "marketNews": [
+    {
+      "title": "Hims & Hers spada o 69 procent mimo wzrostu przychodów",
+      "text": "Akcje spółki Hims & Hers Health, amerykańskiego dostawcy usług telemedycznych i leków na receptę, kosztują około 12 dolarów. Przegląd wyników finansowych wykazał 30-procentowy wzrost sprzedaży rok do roku, jednak inwestorzy wyprzedają walory z powodu presji na marże operacyjne. Spadek kursu o 69 procent od szczytu wywołał obawy o długoterminową rentowność modelu biznesowego firmy. Analitycy zwracają uwagę na rosnące koszty pozyskania klienta oraz konkurencję w sektorze sprzedaży leków GLP-1. Mimo niskiej wyceny wskaźnikowej rynki pozostają ostrożne wobec dalszych perspektyw finansowych tej platformy zdrowotnej."
+    },
+    {
+      "title": "Akcje Lyft notowane przy niskiej wycenie wskaźnikowej",
+      "text": "Papiery wartościowe Lyft, amerykańskiej firmy oferującej przewozy pasażerskie przez aplikację mobilną, są wyceniane na poziomie 8-krotności przyszłych zysków. Mimo niskich wskaźników rynkowych aż 21 procent akcji spółki znajduje się obecnie w krótkiej pozycji, co świadczy o dużej niepewności inwestorów. Część analityków rozważa zakup walorów po spadkach, wskazując na potencjał poprawy rentowności przewozów. Spółka zmaga się z silną konkurencją ze strony marki Uber oraz rosnącymi kosztami ubezpieczeń kierowców. Inwestorzy czekają na publikację najbliższego raportu kwartalnego, aby ocenić przepływy pieniężne przedsiębiorstwa."
+    },
+    {
+      "title": "Conagra Brands oczekuje wysokiej zmienności po publikacji wyników",
+      "text": "Inwestorzy na rynku opcji prognozują około 6-procentową zmianę kursu akcji Conagra Brands po ogłoszeniu wyników za drugi kwartał. Przedsiębiorstwo Conagra Brands jest jednym z największych producentów żywności pakowanej i mrożonek w Stanach Zjednoczonych. Publikacja raportu finansowego zaplanowana na przyszły tydzień da odpowiedź na pytanie o wpływ inflacji na wolumen sprzedaży produktów. Analitycy przyglądają się marżom zysku oraz zdolności firmy do przenoszenia wyższych kosztów surowców na konsumentów. Kurs spółki spożywczej pozostaje pod wpływem zmian nawyków zakupowych klientów sieci detalicznych."
+    },
+    {
+      "title": "UPS oferuje stopę dywidendy na poziomie bliskim 6 procent",
+      "text": "Koncern kurierski United Parcel Service wygenerował stopę dywidendy sięgającą prawie 6 procent w skali roku. United Parcel Service to amerykańskie przedsiębiorstwo logistyczne zajmujące się globalną dostawą przesyłek i zarządzaniem łańcuchem dostaw. Wypłata dywidendy pochłania obecnie niemal 90 procent prognozowanych skorygowanych zysków spółki, co budzi pytania o jej trwałość. Zwiększony udział wypłat w zyskach wynika ze spadku wolumenu paczek oraz wzrostu kosztów operacyjnych i pracowniczych. Inwestorzy analizują, czy zarząd podmiotu logistycznego zdoła utrzymać dotychczasową politykę podziału zysku bez cięcia wypłat."
+    },
+    {
+      "title": "Tesla przygotowuje się do przełomowego ruchu rynkowego",
+      "text": "Producent pojazdów elektrycznych Tesla zbliża się do ogłoszenia kluczowych decyzji strategicznych dotyczących nowej gamy modeli samochodów. Inwestorzy oczekują szczegółów na temat rozwoju technologii autonomicznej jazdy oraz prezentacji taniego modelu auta dla masowego odbiorcy. Analitycy wskazują, że nadchodzące ruchy spółki mogą znacząco wpłynąć na jej wycenę giełdową po okresie zmienności. Koncern kierowany przez Elona Muska stawia na dalszą automatyzację linii produkcyjnych w swoich fabrykach. Rynek bacznie obserwuje wskaźniki rentowności oraz poziom sprzedaży pojazdów na kluczowym rynku chińskim i europejskim."
+    }
+  ],
   "sports": {
     "nba": {
       "night": "2026-12-31",
@@ -781,18 +856,18 @@
           },
           "headline": "Los Angeles Lakers pokonuje New Orleans Pelicans",
           "recap": [
-            "Los Angeles Lakers wygrywa 116:111, różnicą 5 pkt. Najlepszy w zwycięskiej drużynie był Luka Doncic: 36 pkt, 8 zb., 11 as., 13/27 z gry, 5/13 za 3, 4 strat."
+            "Los Angeles Lakers wygrywa 116:111, różnicą 5 pkt. Najlepszy w zwycięskiej drużynie był Austin Reaves: 33 pkt, 8 as., 2 prz., 8/15 z gry, 4/8 za 3, 5 strat."
           ],
           "top": [
+            {
+              "name": "Austin Reaves",
+              "team": "LAL",
+              "line": "33 pkt, 8 as., 2 prz., 8/15 z gry, 4/8 za 3, 5 strat"
+            },
             {
               "name": "Luka Doncic",
               "team": "LAL",
               "line": "36 pkt, 8 zb., 11 as., 13/27 z gry, 5/13 za 3, 4 strat"
-            },
-            {
-              "name": "Austin Reaves",
-              "team": "LAL",
-              "line": "33 pkt, 7 as., 2 prz., 8/15 z gry, 4/8 za 3, 5 strat"
             },
             {
               "name": "Jeremiah Fears",
@@ -845,7 +920,9 @@
             }
           ],
           "events": [],
-          "absent": []
+          "absent": [
+            "Michael Porter Jr. (NO)"
+          ]
         },
         {
           "id": "401910233",
@@ -935,7 +1012,118 @@
           "events": [
             "40 punktów: Shai Gilgeous-Alexander (OKC)"
           ],
-          "absent": []
+          "absent": [
+            "Tim Hardaway Jr. (MIA)",
+            "Cason Wallace (OKC)"
+          ]
+        },
+        {
+          "id": "401910234",
+          "away": {
+            "abbr": "NY",
+            "name": "New York Knicks",
+            "score": 102,
+            "record": "17-17",
+            "periods": [
+              25,
+              27,
+              29,
+              21
+            ]
+          },
+          "home": {
+            "abbr": "PHX",
+            "name": "Phoenix Suns",
+            "score": 121,
+            "record": "18-16",
+            "periods": [
+              33,
+              38,
+              23,
+              27
+            ]
+          },
+          "headline": "Devin Booker zdobywa 37 punktów i napędza Phoenix",
+          "recap": [
+            "Phoenix przejęło kontrolę nad meczem, odrabiając początkową 3-punktową stratę i budując przewagę sięgającą 22 punktów. Gospodarze zanotowali najdłuższą serię 10 punktów z rzędu i już do przerwy prowadzili 71:52. Koszykarze Knicks nie potrafili odrobić dystansu w drugiej połowie, a Suns pewnie dowieźli wygraną, kończąc mecz wynikiem 121:102.",
+            "Liderem Suns był Devin Booker, który zdobył 37 punktów (12/24 z gry, 2/7 za 3), a także miał 6 zbiórek i 9 asyst. Bardzo dobre wsparcie z ławki dał Jamaree Bouyea, zdobywca 16 punktów i 4 zbiórek przy bezbłędnej skuteczności 6/6 z gry (4/4 za 3). W ekipie z New York wyróżnił się Karl-Anthony Towns z 24 punktami i 20 zbiórkami oraz 2 blokami i 2 przechwytami, choć zanotował też 6 strat. Jalen Brunson również zdobył 24 punkty i miał 6 asyst, trafiając jednak tylko 8 z 23 strzałów.",
+            "W zespole zwycięzców słabiej zagrał Miles Bridges, który uzyskał 12 punktów, 5 zbiórek i 5 asyst, trafiając jedynie 4 z 15 rzutów z gry oraz 2 z 9 za trzy. Collin Gillespie dołożył 8 punktów i 4 asysty przy skuteczności 2/10 z pola. Mimo to Suns przeważali w zbiórkach (48 do 35) oraz lepiej dzielili się piłką, zaliczając 28 asyst przy 18 rywali, co przełożyło się na 49% skuteczności z gry gospodarzy."
+          ],
+          "top": [
+            {
+              "name": "Devin Booker",
+              "team": "PHX",
+              "line": "37 pkt, 6 zb., 9 as., 12/24 z gry, 2/7 za 3"
+            },
+            {
+              "name": "Karl-Anthony Towns",
+              "team": "NY",
+              "line": "24 pkt, 20 zb., 2 prz., 2 bl., 6/13 z gry, 6 strat"
+            },
+            {
+              "name": "Jamaree Bouyea",
+              "team": "PHX",
+              "line": "16 pkt, 4 zb., 6/6 z gry, 4/4 za 3"
+            },
+            {
+              "name": "Jalen Brunson",
+              "team": "NY",
+              "line": "24 pkt, 6 as., 8/23 z gry, 1/5 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Collin Gillespie",
+              "team": "PHX",
+              "line": "8 pkt, 4 as., 2 prz., 2/10 z gry, 2/9 za 3"
+            },
+            {
+              "name": "Miles Bridges",
+              "team": "PHX",
+              "line": "12 pkt, 5 zb., 5 as., 2 prz., 4/15 z gry, 2/9 za 3"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "44%",
+              "home": "49%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "35%",
+              "home": "35%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "35",
+              "home": "48"
+            },
+            {
+              "label": "Asysty",
+              "away": "18",
+              "home": "28"
+            },
+            {
+              "label": "Straty",
+              "away": "13",
+              "home": "12"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "44",
+              "home": "44"
+            }
+          ],
+          "events": [
+            "Karl-Anthony Towns (NY): 20 zbiórek, 3 asyst",
+            "Phoenix Suns wygrali osiem z ostatnich 10 meczów, w tym trzy z rzędu",
+            "New York Knicks przegrali pięć z ostatnich siedmiu spotkań",
+            "Karl-Anthony Towns zanotował 32. z rzędu double-double od początku sezonu"
+          ],
+          "absent": [
+            "Dejounte Murray (PHX)"
+          ]
         }
       ],
       "next": [
