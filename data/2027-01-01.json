@@ -2,7 +2,7 @@
   "complete": false,
   "date": "2027-01-01",
   "tradingDay": true,
-  "title": "Brak nowych doniesień rynkowych",
+  "title": "Brak kluczowych doniesień rynkowych",
   "politicaUS": [],
   "politicaPolska": [],
   "politicaEurope": [],
@@ -751,6 +751,190 @@
             }
           ],
           "events": [],
+          "absent": []
+        },
+        {
+          "id": "401910232",
+          "away": {
+            "abbr": "LAL",
+            "name": "Los Angeles Lakers",
+            "score": 116,
+            "record": "26-8",
+            "periods": [
+              32,
+              37,
+              21,
+              26
+            ]
+          },
+          "home": {
+            "abbr": "NO",
+            "name": "New Orleans Pelicans",
+            "score": 111,
+            "record": "8-28",
+            "periods": [
+              28,
+              31,
+              19,
+              33
+            ]
+          },
+          "headline": "Los Angeles Lakers pokonuje New Orleans Pelicans",
+          "recap": [
+            "Los Angeles Lakers wygrywa 116:111, różnicą 5 pkt. Najlepszy w zwycięskiej drużynie był Luka Doncic: 36 pkt, 8 zb., 11 as., 13/27 z gry, 5/13 za 3, 4 strat."
+          ],
+          "top": [
+            {
+              "name": "Luka Doncic",
+              "team": "LAL",
+              "line": "36 pkt, 8 zb., 11 as., 13/27 z gry, 5/13 za 3, 4 strat"
+            },
+            {
+              "name": "Austin Reaves",
+              "team": "LAL",
+              "line": "33 pkt, 7 as., 2 prz., 8/15 z gry, 4/8 za 3, 5 strat"
+            },
+            {
+              "name": "Jeremiah Fears",
+              "team": "NO",
+              "line": "27 pkt, 6 zb., 4 as., 5 prz., 12/22 z gry, 0/4 za 3"
+            },
+            {
+              "name": "Derik Queen",
+              "team": "NO",
+              "line": "20 pkt, 10 zb., 2 prz., 9/14 z gry"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Jalen Green",
+              "team": "NO",
+              "line": "24 pkt, 8/12 z gry, 3/5 za 3, 7 strat"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "48%",
+              "home": "48%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "33%",
+              "home": "20%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "35",
+              "home": "44"
+            },
+            {
+              "label": "Asysty",
+              "away": "26",
+              "home": "17"
+            },
+            {
+              "label": "Straty",
+              "away": "18",
+              "home": "17"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "46",
+              "home": "68"
+            }
+          ],
+          "events": [],
+          "absent": []
+        },
+        {
+          "id": "401910233",
+          "away": {
+            "abbr": "MIA",
+            "name": "Miami Heat",
+            "score": 109,
+            "record": "20-14",
+            "periods": [
+              24,
+              30,
+              33,
+              22
+            ]
+          },
+          "home": {
+            "abbr": "OKC",
+            "name": "Oklahoma City Thunder",
+            "score": 114,
+            "record": "20-14",
+            "periods": [
+              23,
+              33,
+              30,
+              28
+            ]
+          },
+          "headline": "Oklahoma City Thunder pokonuje Miami Heat",
+          "recap": [
+            "Oklahoma City Thunder wygrywa 114:109, różnicą 5 pkt. Najlepszy w zwycięskiej drużynie był Shai Gilgeous-Alexander: 40 pkt, 7 as., 12/30 z gry, 2/7 za 3."
+          ],
+          "top": [
+            {
+              "name": "Shai Gilgeous-Alexander",
+              "team": "OKC",
+              "line": "40 pkt, 7 as., 12/30 z gry, 2/7 za 3"
+            },
+            {
+              "name": "Giannis Antetokounmpo",
+              "team": "MIA",
+              "line": "27 pkt, 13 zb., 8 as., 8/18 z gry, 5 strat"
+            },
+            {
+              "name": "Jared McCain",
+              "team": "OKC",
+              "line": "24 pkt, 6 zb., 8/16 z gry, 6/11 za 3"
+            },
+            {
+              "name": "Davion Mitchell",
+              "team": "MIA",
+              "line": "12 pkt, 7 as., 2 bl., 4/6 z gry"
+            }
+          ],
+          "weak": [],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "49%",
+              "home": "44%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "45%",
+              "home": "46%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "40",
+              "home": "37"
+            },
+            {
+              "label": "Asysty",
+              "away": "24",
+              "home": "24"
+            },
+            {
+              "label": "Straty",
+              "away": "16",
+              "home": "10"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "28",
+              "home": "34"
+            }
+          ],
+          "events": [
+            "40 punktów: Shai Gilgeous-Alexander (OKC)"
+          ],
           "absent": []
         }
       ],
