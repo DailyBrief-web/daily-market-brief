@@ -265,9 +265,11 @@
               21
             ]
           },
-          "headline": "San Antonio Spurs pokonuje Charlotte Hornets",
+          "headline": "Wembanyama bije rekord Gervina i prowadzi Spurs",
           "recap": [
-            "San Antonio Spurs wygrywa 115:93, różnicą 22 pkt. Najlepszy w zwycięskiej drużynie był Stephon Castle: 28 pkt, 14 as., 3 prz., 7/16 z gry, 4/10 za 3."
+            "Hornets schodzili na przerwę przy prowadzeniu 58:55 po wyrównanej pierwszej połowie, w której dochodziło do 16 zmian prowadzenia. Spurs przejęli inicjatywę w trzeciej kwarcie, a na początku czwartej odsłony powiększyli przewagę do 16 punktów po serii efektownych akcji. San Antonio kontrolowało przebieg spotkania do samego końca, uciekając rywalom na maksymalnie 24 punkty i wygrywając różnicą 22 oczek.",
+            "Liderem zwycięzców był Victor Wembanyama, który zdobył 31 pkt, miał 13 zb. oraz dołożył 4 bl. (12/22 z gry, 3/7 za 3, 4 straty). Świetnie wspierał go Stephon Castle, zdobywając 28 pkt i dokładając 14 as. oraz 3 prz. W zespole z Charlotte wyróżnił się Grayson Allen z dorobkiem 18 pkt, a Christian Anderson dołożył 14 pkt i 4 as.",
+            "Po stronie gospodarzy zawiódł Brandon Miller, zdobywając 14 pkt przy skuteczności 4/15 z gry i 1/7 za 3. Naz Reid zdobył 15 pkt, trafiając zaledwie 5 z 15 rzutów z gry. W ekipie z San Antonio ze skutecznością zmagał się Dylan Harper, który zdobył tylko 6 pkt, trafiając 2/11 z gry oraz 0/4 za 3."
           ],
           "top": [
             {
@@ -340,7 +342,11 @@
               "home": "42"
             }
           ],
-          "events": [],
+          "events": [
+            "Victor Wembanyama zaliczył 19. z rzędu mecz z co najmniej 25 punktami, pobijając klubowy rekord George'a Gervina",
+            "Siódme zwycięstwo z rzędu Spurs",
+            "Koniec serii pięciu wygranych z rzędu Hornets"
+          ],
           "absent": []
         },
         {
@@ -369,9 +375,11 @@
               35
             ]
           },
-          "headline": "Atlanta Hawks pokonuje Milwaukee Bucks",
+          "headline": "Popis Alexandera-Walkera pogrąża rozbitych Milwaukee Bucks",
           "recap": [
-            "Atlanta Hawks wygrywa 128:111, różnicą 17 pkt. Najlepszy w zwycięskiej drużynie był Nickeil Alexander-Walker: 32 pkt, 5 zb., 9 as., 10/18 z gry, 6/7 za 3."
+            "Bucks rozpoczęli mecz od prowadzenia 10:0, ale Hawks szybko odpowiedzieli zrywem 14:3. Atlanta objęła prowadzenie pod koniec pierwszej kwarty i kontrolowała mecz przez trzy kolejne odsłony. Gospodarze zbudowali przewagę sięgającą 20 punktów i przypieczętowali przekonujące zwycięstwo 128:111.",
+            "Nickeil Alexander-Walker poprowadził Hawks, zdobywając 32 pkt oraz dokładając 5 zb. i 9 as. przy skuteczności 6/7 za 3. Dyson Daniels miał 10 pkt, 11 zb., 4 as. i 7 prz. W zespole z Milwaukee wyróżnił się Kel'el Ware, zdobywając 29 pkt i 13 zb. (12/18 z gry), a debiutant Brayden Burries dołożył 26 pkt i 5 as.",
+            "W ekipie z Milwaukee wyraźnie zawiódł Tyler Herro, który zdobył 13 pkt i miał 6 as., ale trafił zaledwie 4 z 16 rzutów z gry oraz 0 z 7 prób trzypunktowych. Skutecznością nie zachwycił również AJ Green, zdobywając 9 pkt (3/9 z gry)."
           ],
           "top": [
             {
@@ -439,7 +447,11 @@
               "home": "54"
             }
           ],
-          "events": [],
+          "events": [
+            "Dwunasta z rzędu porażka Milwaukee Bucks",
+            "Hawks pozostają niepokonani (16-0) w meczach, w których prowadzą po trzech kwartach",
+            "Czwarta wygrana z rzędu Hawks w starciach z Bucks"
+          ],
           "absent": []
         },
         {
@@ -468,9 +480,11 @@
               34
             ]
           },
-          "headline": "Cleveland Cavaliers pokonuje LA Clippers",
+          "headline": "Donovan Mitchell rzuca 42 punkty w wygranej Cavaliers",
           "recap": [
-            "Cleveland Cavaliers wygrywa 135:123, różnicą 12 pkt. Najlepszy w zwycięskiej drużynie był Donovan Mitchell: 42 pkt, 9 as., 2 prz., 16/26 z gry, 3/9 za 3."
+            "Cavaliers mocno rozpoczęli spotkanie, prowadząc 35:24 po pierwszej kwarcie. Clippers zdołali zniwelować straty przed przerwą do stanu 63:65, jednak w trzeciej kwarcie gospodarce ponownie zdominowali wydarzenia na parkiecie. Przewaga Cleveland wzrosła maksymalnie do 22 punktów, zapewniając wygraną 135:123.",
+            "Bohaterem spotkania został Donovan Mitchell, zdobywając 42 pkt i dokładając 9 as. (16/26 z gry). Evan Mobley miał 21 pkt, 10 zb. i 3 bl. W barwach z LA Darius Garland zdobył 23 pkt i 4 as., a Yanic Konan Niederhauser dołożył 21 pkt i 9 zb.",
+            "Słabsze zawody rozegrał Brandon Ingram z Clippers, zdobywając 10 pkt i 5 zb. przy skuteczności 4/12 z gry i 0/4 za 3. W zespole zwycięzców powściągliwy występ zanotował Sam Merrill, zdobywając 8 pkt i 6 zb. (3/9 z gry)."
           ],
           "top": [
             {
@@ -539,7 +553,8 @@
             }
           ],
           "events": [
-            "42 punktów: Donovan Mitchell (CLE)"
+            "42 punktów: Donovan Mitchell (CLE)",
+            "Czwarta z rzędu porażka LA Clippers"
           ],
           "absent": []
         },
@@ -569,9 +584,11 @@
               38
             ]
           },
-          "headline": "Orlando Magic pokonuje Indiana Pacers",
+          "headline": "Orlando Magic rozbijają Pacers różnicą 25 punktów",
           "recap": [
-            "Orlando Magic wygrywa 135:110, różnicą 25 pkt. Najlepszy w zwycięskiej drużynie był Nikola Vucevic: 13 pkt, 9 zb., 4 as., 5/6 z gry, 3/3 za 3."
+            "Magic przejęli pełną kontrolę od pierwszej kwarty, wypracowując dwudziestopunktowe prowadzenie już w połowie drugiej odsłony. Zespół z Orlando wygrywał do przerwy 61:46, a po zmianie stron tylko powiększał dystans, osiągając najwyższą przewagę wynoszącą 35 punktów i pewnie wygrywając 135:110.",
+            "Anthony Black zdobył dla zwycięzców 17 pkt, miał 7 zb. i 3 prz., podczas gdy Nikola Vucevic dołożył 13 pkt, 9 zb. i 4 as. (5/6 z gry). Desmond Bane zdobył 22 pkt. W drużynie z Indiany Aaron Nesmith zdobył 20 pkt (8/9 z gry), a Ivica Zubac miał 13 pkt i 10 zb.",
+            "W barwach Pacers kompletnie zawiódł Pascal Siakam, który zdobył zaledwie 9 pkt i miał 4 zb., trafiając bardzo skromne 2 z 11 oddanych rzutów z gry."
           ],
           "top": [
             {
@@ -663,9 +680,11 @@
               31
             ]
           },
-          "headline": "Denver Nuggets pokonuje Minnesota Timberwolves",
+          "headline": "Jamal Murray i Cam Johnson prowadzą Nuggets w Minnesocie",
           "recap": [
-            "Denver Nuggets wygrywa 123:114, różnicą 9 pkt. Najlepszy w zwycięskiej drużynie był Cameron Johnson: 27 pkt, 5 zb., 6 as., 2 prz., 8/13 z gry, 4/7 za 3."
+            "Pierwsza połowa zakończyła się remisem 53:53. W trzeciej kwarcie, mimo kłopotów z faulami Nikoli Jokicia, Nuggets przejęli inicjatywę i odskoczyli na 10 punktów. W czwartej odsłonie Denver powiększyło prowadzenie do 14 oczek i zamknęło spotkanie wygraną 123:114.",
+            "Jamal Murray zdobył 32 pkt, miał 4 zb. oraz dołożył 8 as., a Cameron Johnson zdobył 27 pkt, 5 zb. i 6 as. (8/13 z gry). Dla Timberwolves Rudy Gobert miał 20 pkt, 16 zb. i 4 bl., natomiast Cody Williams zdobył 19 pkt i 5 as.",
+            "LaMelo Ball z Minnesota Timberwolves zdobył co prawda 23 pkt i dołożył 4 as., ale mocno pudłował, trafiając zaledwie 8 z 24 rzutów z gry (4/11 za 3)."
           ],
           "top": [
             {
@@ -728,7 +747,10 @@
               "home": "68"
             }
           ],
-          "events": [],
+          "events": [
+            "Piąta z rzędu porażka Minnesota Timberwolves na własnym parkiecie",
+            "Rudy Gobert zaliczył siódmy z rzędu mecz z double-double"
+          ],
           "absent": [
             "Terrence Shannon Jr. (MIN)",
             "Bones Hyland (MIN)"
@@ -760,9 +782,11 @@
               29
             ]
           },
-          "headline": "Brooklyn Nets pokonuje Sacramento Kings",
+          "headline": "Nets rozbijają Kings dzięki świetnej skuteczności za trzy",
           "recap": [
-            "Brooklyn Nets wygrywa 129:105, różnicą 24 pkt. Najlepszy w zwycięskiej drużynie był Julius Randle: 19 pkt, 5 zb., 5 as., 6/13 z gry, 1/6 za 3."
+            "Kings rozpoczęli od prowadzenia różnicą 9 punktów, ale Brooklyn odpowiedział imponującą serią 20:0 i na przerwę schodził przy wyniku 66:52. W drugiej połowie Nets sukcesywnie powiększali przewagę, która w pewnym momencie wyniosła 24 punkty, odnosząc pewne zwycięstwo 129:105.",
+            "Trey Murphy III zdobył dla Nets 23 pkt i dołożył 4 zb., trafiając 7 z 12 rzutów trzypunktowych. Julius Randle miał 19 pkt, 5 zb. i 5 as. W zespole Kings Zach LaVine zdobył 29 pkt i 6 zb. (11/16 z gry), a Darius Acuff Jr. miał 25 pkt i 5 as.",
+            "Poniżej oczekiwań zagrał skrzydłowy Kings Keegan Murray, który zdobył zaledwie 6 pkt i miał 4 zb., trafiając 3 z 8 rzutów z gry."
           ],
           "top": [
             {
@@ -825,7 +849,9 @@
               "home": "52"
             }
           ],
-          "events": [],
+          "events": [
+            "Szósta z rzędu porażka Kings"
+          ],
           "absent": []
         },
         {
@@ -854,9 +880,11 @@
               33
             ]
           },
-          "headline": "Los Angeles Lakers pokonuje New Orleans Pelicans",
+          "headline": "Luka Doncic i Austin Reaves ratują wygraną Lakers",
           "recap": [
-            "Los Angeles Lakers wygrywa 116:111, różnicą 5 pkt. Najlepszy w zwycięskiej drużynie był Austin Reaves: 33 pkt, 8 as., 2 prz., 8/15 z gry, 4/8 za 3, 5 strat."
+            "Lakers prowadzili do przerwy 69:59 i zbudowali przewagę sięgającą 19 punktów. Gospodarze zdołali jednak odrobić większość strat i doprowadzić do zaciętej końcówki, zmniejszając dystans do stanu 102:97. Kluczową trójkę na 22 sekundy przed końcem trafił Austin Reaves, przypieczętowując wygraną Lakers 116:111.",
+            "Luka Doncic zdobył dla Lakers 36 pkt, miał 8 zb. i dołożył 11 as. Austin Reaves zdobył 33 pkt oraz 8 as. W barwach Pelicans Jeremiah Fears zdobył 27 pkt, 6 zb. i 5 prz., a Derik Queen miał 20 pkt i 10 zb.",
+            "Mimo wysokiej zdobyczy punktowej w zespole z Nowego Orleanu zawiódł Jalen Green, który zdobył 24 pkt (8/12 z gry), ale popełnił aż 7 strat."
           ],
           "top": [
             {
@@ -919,7 +947,10 @@
               "home": "68"
             }
           ],
-          "events": [],
+          "events": [
+            "Dziesiąta z rzędu porażka Pelicans",
+            "Trzecia wygrana z rzędu Lakers"
+          ],
           "absent": [
             "Michael Porter Jr. (NO)"
           ]
@@ -950,9 +981,11 @@
               28
             ]
           },
-          "headline": "Oklahoma City Thunder pokonuje Miami Heat",
+          "headline": "Shai Gilgeous-Alexander rzuca 40 punktów i daje wygraną",
           "recap": [
-            "Oklahoma City Thunder wygrywa 114:109, różnicą 5 pkt. Najlepszy w zwycięskiej drużynie był Shai Gilgeous-Alexander: 40 pkt, 7 as., 12/30 z gry, 2/7 za 3."
+            "Spotkanie miało bardzo wyrównany przebieg i przyniosło aż 23 zmiany prowadzenia, a do przerwy Thunder prowadzili minimalnie 56:54. W zaciętej końcówce Heat doprowadzili do stanu 110:109, ale ostatnie słowo należało do gospodarzy, którzy wygrali 114:109 po kluczowych punktach Shaia Gilgeous-Alexandra.",
+            "Shai Gilgeous-Alexander błyszczał na parkiecie, zdobywając 40 pkt i dokładając 7 as. Jared McCain zdobył 24 pkt i 6 zb. Dla Heat Giannis Antetokounmpo zanotował 27 pkt, 13 zb. i 8 as., a Davion Mitchell dołożył 12 pkt i 7 as.",
+            "Heat musieli uznać wyższość rywali między innymi przez popełnione błędy w posiadaniu – zrobili 16 strat przy zaledwie 10 stratach gospodarzy, z czego sam Giannis Antetokounmpo miał 5 strat."
           ],
           "top": [
             {
@@ -1010,7 +1043,10 @@
             }
           ],
           "events": [
-            "40 punktów: Shai Gilgeous-Alexander (OKC)"
+            "40 punktów: Shai Gilgeous-Alexander (OKC)",
+            "Piąta z rzędu wygrana Oklahoma City Thunder",
+            "Piąta z rzędu porażka Miami Heat",
+            "Drugi z rzędu mecz Shaia Gilgeous-Alexandra z co najmniej 40 punktami"
           ],
           "absent": [
             "Tim Hardaway Jr. (MIA)",
@@ -1043,11 +1079,11 @@
               27
             ]
           },
-          "headline": "Devin Booker zdobywa 37 punktów i napędza Phoenix",
+          "headline": "Devin Booker rzuca 37 punktów, Suns rozbijają Knicks",
           "recap": [
-            "Phoenix przejęło kontrolę nad meczem, odrabiając początkową 3-punktową stratę i budując przewagę sięgającą 22 punktów. Gospodarze zanotowali najdłuższą serię 10 punktów z rzędu i już do przerwy prowadzili 71:52. Koszykarze Knicks nie potrafili odrobić dystansu w drugiej połowie, a Suns pewnie dowieźli wygraną, kończąc mecz wynikiem 121:102.",
-            "Liderem Suns był Devin Booker, który zdobył 37 punktów (12/24 z gry, 2/7 za 3), a także miał 6 zbiórek i 9 asyst. Bardzo dobre wsparcie z ławki dał Jamaree Bouyea, zdobywca 16 punktów i 4 zbiórek przy bezbłędnej skuteczności 6/6 z gry (4/4 za 3). W ekipie z New York wyróżnił się Karl-Anthony Towns z 24 punktami i 20 zbiórkami oraz 2 blokami i 2 przechwytami, choć zanotował też 6 strat. Jalen Brunson również zdobył 24 punkty i miał 6 asyst, trafiając jednak tylko 8 z 23 strzałów.",
-            "W zespole zwycięzców słabiej zagrał Miles Bridges, który uzyskał 12 punktów, 5 zbiórek i 5 asyst, trafiając jedynie 4 z 15 rzutów z gry oraz 2 z 9 za trzy. Collin Gillespie dołożył 8 punktów i 4 asysty przy skuteczności 2/10 z pola. Mimo to Suns przeważali w zbiórkach (48 do 35) oraz lepiej dzielili się piłką, zaliczając 28 asyst przy 18 rywali, co przełożyło się na 49% skuteczności z gry gospodarzy."
+            "Phoenix Suns od początku narzucili swój styl gry, prowadząc po pierwszej kwarcie 33:25 i powiększając przewagę do stanu 71:52 przed przerwą. Choć w spotkaniu doszło do siedmiu zmian prowadzenia, a koszykarze z Nowego Jorku najwyżej prowadzili różnicą trzech punktów, gospodarze odpowiedzieli najwyższą serią dziesięciu punktów z rzędu. Suns wypracowali w pewnym momencie aż 22 punkty przewagi i spokojnie odnieśli zwycięstwo 121:102.",
+            "Świetny mecz rozegrał Devin Booker, który zdobył 37 punktów, dokładając 6 zbiórek i 9 asyst przy skuteczności 12/24 z gry oraz 2/7 za trzy. Ogromnym wsparciem z ławki okazał się Jamaree Bouyea, autor 16 punktów i 4 zbiórek, który trafił wszystkie swoje rzuty (6/6 z gry, w tym 4/4 z dystansu). W ekipie gości wyróżnił się Karl-Anthony Towns, zdobywca 24 punktów, który miał też 20 zbiórek, 2 przechwyty i 2 bloki, popełniając przy tym 6 strat. Jalen Brunson również rzucił 24 punkty i dołożył 6 asyst, trafił jednak tylko 8 z 23 prób z gry.",
+            "Gorszy dzień w rzutach z dystansu mieli przedstawiciele obwodu Phoenix. Collin Gillespie uzyskał 8 punktów i miał 4 asysty, trafiając zaledwie 2 z 10 rzutów z pola oraz 2 z 9 za trzy. Podobnie skuteczność szwankowała u Milesa Bridgesa – zdobył 12 punktów, miał 5 zbiórek i 5 asyst, ale zanotował tylko 4/15 z gry (2/9 zza łuku). Mimo to Suns wyraźnie dominowali w drużynowych zbiórkach (48 przy 35 Knicks) oraz asystach (28 do 18), a całe spotkanie zakończyli ze skutecznością 49% z gry."
           ],
           "top": [
             {
@@ -1117,9 +1153,10 @@
           ],
           "events": [
             "Karl-Anthony Towns (NY): 20 zbiórek, 3 asyst",
-            "Phoenix Suns wygrali osiem z ostatnich 10 meczów, w tym trzy z rzędu",
-            "New York Knicks przegrali pięć z ostatnich siedmiu spotkań",
-            "Karl-Anthony Towns zanotował 32. z rzędu double-double od początku sezonu"
+            "Phoenix Suns wygrali 8 z ostatnich 10 meczów, w tym 3 z rzędu",
+            "New York Knicks przegrali 5 z ostatnich 7 spotkań",
+            "Karl-Anthony Towns zanotował 32. z rzędu double-double od początku sezonu",
+            "Jamaree Bouyea zdobył 16 punktów, ustanawiając swój rekord sezonu"
           ],
           "absent": [
             "Dejounte Murray (PHX)"
@@ -1164,7 +1201,7 @@
           "away": "Boston Celtics"
         }
       ],
-      "complete": false
+      "complete": true
     },
     "football": {
       "ucl": {
