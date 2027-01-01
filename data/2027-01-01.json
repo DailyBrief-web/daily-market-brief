@@ -1,0 +1,1161 @@
+{
+  "complete": false,
+  "date": "2027-01-01",
+  "tradingDay": true,
+  "title": "Brak nowych doniesień rynkowych",
+  "politicaUS": [],
+  "politicaPolska": [],
+  "politicaEurope": [],
+  "economyUS": [],
+  "economyEU": [],
+  "economyIntl": [],
+  "indices": [
+    {
+      "name": "S&P 500",
+      "value": "7 265,61",
+      "change": "-0,90%",
+      "type": "down"
+    },
+    {
+      "name": "NASDAQ",
+      "value": "24 493,17",
+      "change": "-0,96%",
+      "type": "down"
+    },
+    {
+      "name": "Dow Jones",
+      "value": "49 520,78",
+      "change": "-0,88%",
+      "type": "down"
+    },
+    {
+      "name": "DAX",
+      "value": "26 585,06",
+      "change": "+0,35%",
+      "type": "up"
+    }
+  ],
+  "myStocks": {
+    "NVDA": {
+      "change": "-1.33%",
+      "price": "$134.85"
+    },
+    "ASML": {
+      "change": "-0.98%",
+      "price": "$1,354.29"
+    },
+    "AMD": {
+      "change": "-1.41%",
+      "price": "$466.37"
+    },
+    "OSCR": {
+      "change": "-1.11%",
+      "price": "$24.11"
+    },
+    "AMZN": {
+      "change": "-0.67%",
+      "price": "$270.02"
+    },
+    "ELF": {
+      "change": "-0.32%",
+      "price": "$95.95"
+    },
+    "NOW": {
+      "change": "+0.75%",
+      "price": "$81.63"
+    },
+    "GOOG": {
+      "change": "-0.26%",
+      "price": "$277.68"
+    },
+    "TTWO": {
+      "change": "-0.45%",
+      "price": "$204.85"
+    },
+    "BTC": {
+      "change": "-3.11%",
+      "price": "$49,266.24"
+    },
+    "XRP": {
+      "change": "-3.45%",
+      "price": "$0.74"
+    },
+    "META": {
+      "change": "-0.29%",
+      "price": "$703.13"
+    },
+    "SOFI": {
+      "change": "-0.39%",
+      "price": "$12.65"
+    }
+  },
+  "worldStocks": {
+    "TSM": {
+      "change": "-0.67%",
+      "price": "$339.09"
+    },
+    "NVO": {
+      "change": "-0.33%",
+      "price": "$39.70"
+    },
+    "TM": {
+      "change": "-0.09%",
+      "price": "$222.23"
+    },
+    "SAP": {
+      "change": "-0.70%",
+      "price": "$205.24"
+    },
+    "BABA": {
+      "change": "+0.75%",
+      "price": "$82.19"
+    },
+    "AZN": {
+      "change": "-0.12%",
+      "price": "$175.45"
+    },
+    "AAPL": {
+      "change": "-0.78%",
+      "price": "$337.33"
+    },
+    "MSFT": {
+      "change": "-1.05%",
+      "price": "$457.31"
+    },
+    "TSLA": {
+      "change": "+0.63%",
+      "price": "$389.99"
+    },
+    "AVGO": {
+      "change": "-1.74%",
+      "price": "$386.85"
+    },
+    "LLY": {
+      "change": "-0.93%",
+      "price": "$1,326.73"
+    },
+    "JPM": {
+      "change": "-0.95%",
+      "price": "$305.29"
+    },
+    "WMT": {
+      "change": "-0.07%",
+      "price": "$123.21"
+    },
+    "PLTR": {
+      "change": "-1.12%",
+      "price": "$210.54"
+    },
+    "NFLX": {
+      "change": "+0.10%",
+      "price": "$62.34"
+    },
+    "ORCL": {
+      "change": "-2.10%",
+      "price": "$111.04"
+    },
+    "COST": {
+      "change": "-0.23%",
+      "price": "$1,051.37"
+    }
+  },
+  "marketNews": [],
+  "sports": {
+    "nba": {
+      "night": "2026-12-31",
+      "games": [
+        {
+          "id": "401910226",
+          "away": {
+            "abbr": "SA",
+            "name": "San Antonio Spurs",
+            "score": 115,
+            "record": "30-6",
+            "periods": [
+              24,
+              31,
+              27,
+              33
+            ]
+          },
+          "home": {
+            "abbr": "CHA",
+            "name": "Charlotte Hornets",
+            "score": 93,
+            "record": "14-19",
+            "periods": [
+              29,
+              29,
+              14,
+              21
+            ]
+          },
+          "headline": "San Antonio Spurs pokonuje Charlotte Hornets",
+          "recap": [
+            "San Antonio Spurs wygrywa 115:93, różnicą 22 pkt. Najlepszy w zwycięskiej drużynie był Stephon Castle: 28 pkt, 14 as., 3 prz., 7/16 z gry, 4/10 za 3."
+          ],
+          "top": [
+            {
+              "name": "Stephon Castle",
+              "team": "SA",
+              "line": "28 pkt, 14 as., 3 prz., 7/16 z gry, 4/10 za 3"
+            },
+            {
+              "name": "Victor Wembanyama",
+              "team": "SA",
+              "line": "31 pkt, 13 zb., 4 bl., 12/22 z gry, 3/7 za 3, 4 strat"
+            },
+            {
+              "name": "Grayson Allen",
+              "team": "CHA",
+              "line": "18 pkt, 7/14 z gry, 3/7 za 3"
+            },
+            {
+              "name": "Christian Anderson",
+              "team": "CHA",
+              "line": "14 pkt, 4 as., 5/10 z gry, 2/5 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Dylan Harper",
+              "team": "SA",
+              "line": "6 pkt, 6 zb., 7 as., 2/11 z gry, 0/4 za 3"
+            },
+            {
+              "name": "Brandon Miller",
+              "team": "CHA",
+              "line": "14 pkt, 7 zb., 4/15 z gry, 1/7 za 3"
+            },
+            {
+              "name": "Naz Reid",
+              "team": "CHA",
+              "line": "15 pkt, 7 zb., 4 as., 5/15 z gry, 1/5 za 3"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "49%",
+              "home": "42%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "37%",
+              "home": "35%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "43",
+              "home": "36"
+            },
+            {
+              "label": "Asysty",
+              "away": "31",
+              "home": "20"
+            },
+            {
+              "label": "Straty",
+              "away": "10",
+              "home": "15"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "44",
+              "home": "42"
+            }
+          ],
+          "events": [],
+          "absent": []
+        },
+        {
+          "id": "401910227",
+          "away": {
+            "abbr": "MIL",
+            "name": "Milwaukee Bucks",
+            "score": 111,
+            "record": "5-30",
+            "periods": [
+              26,
+              20,
+              34,
+              31
+            ]
+          },
+          "home": {
+            "abbr": "ATL",
+            "name": "Atlanta Hawks",
+            "score": 128,
+            "record": "20-13",
+            "periods": [
+              31,
+              25,
+              37,
+              35
+            ]
+          },
+          "headline": "Atlanta Hawks pokonuje Milwaukee Bucks",
+          "recap": [
+            "Atlanta Hawks wygrywa 128:111, różnicą 17 pkt. Najlepszy w zwycięskiej drużynie był Nickeil Alexander-Walker: 32 pkt, 5 zb., 9 as., 10/18 z gry, 6/7 za 3."
+          ],
+          "top": [
+            {
+              "name": "Nickeil Alexander-Walker",
+              "team": "ATL",
+              "line": "32 pkt, 5 zb., 9 as., 10/18 z gry, 6/7 za 3"
+            },
+            {
+              "name": "Kel'el Ware",
+              "team": "MIL",
+              "line": "29 pkt, 13 zb., 4 as., 2 bl., 12/18 z gry, 5/6 za 3"
+            },
+            {
+              "name": "Brayden Burries",
+              "team": "MIL",
+              "line": "26 pkt, 5 as., 10/17 z gry, 4/7 za 3"
+            },
+            {
+              "name": "Dyson Daniels",
+              "team": "ATL",
+              "line": "10 pkt, 11 zb., 4 as., 7 prz., 5/13 z gry"
+            }
+          ],
+          "weak": [
+            {
+              "name": "AJ Green",
+              "team": "MIL",
+              "line": "9 pkt, 3/9 z gry, 3/7 za 3"
+            },
+            {
+              "name": "Tyler Herro",
+              "team": "MIL",
+              "line": "13 pkt, 6 as., 4/16 z gry, 0/7 za 3"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "45%",
+              "home": "50%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "41%",
+              "home": "46%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "41",
+              "home": "49"
+            },
+            {
+              "label": "Asysty",
+              "away": "30",
+              "home": "34"
+            },
+            {
+              "label": "Straty",
+              "away": "14",
+              "home": "9"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "38",
+              "home": "54"
+            }
+          ],
+          "events": [],
+          "absent": []
+        },
+        {
+          "id": "401910228",
+          "away": {
+            "abbr": "LAC",
+            "name": "LA Clippers",
+            "score": 123,
+            "record": "6-27",
+            "periods": [
+              24,
+              39,
+              22,
+              38
+            ]
+          },
+          "home": {
+            "abbr": "CLE",
+            "name": "Cleveland Cavaliers",
+            "score": 135,
+            "record": "16-18",
+            "periods": [
+              35,
+              30,
+              36,
+              34
+            ]
+          },
+          "headline": "Cleveland Cavaliers pokonuje LA Clippers",
+          "recap": [
+            "Cleveland Cavaliers wygrywa 135:123, różnicą 12 pkt. Najlepszy w zwycięskiej drużynie był Donovan Mitchell: 42 pkt, 9 as., 2 prz., 16/26 z gry, 3/9 za 3."
+          ],
+          "top": [
+            {
+              "name": "Donovan Mitchell",
+              "team": "CLE",
+              "line": "42 pkt, 9 as., 2 prz., 16/26 z gry, 3/9 za 3"
+            },
+            {
+              "name": "Evan Mobley",
+              "team": "CLE",
+              "line": "21 pkt, 10 zb., 4 as., 2 prz., 3 bl., 10/13 z gry"
+            },
+            {
+              "name": "Yanic Konan Niederhauser",
+              "team": "LAC",
+              "line": "21 pkt, 9 zb., 8/11 z gry"
+            },
+            {
+              "name": "Darius Garland",
+              "team": "LAC",
+              "line": "23 pkt, 4 as., 8/15 z gry, 3/6 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Brandon Ingram",
+              "team": "LAC",
+              "line": "10 pkt, 5 zb., 4/12 z gry, 0/4 za 3"
+            },
+            {
+              "name": "Sam Merrill",
+              "team": "CLE",
+              "line": "8 pkt, 6 zb., 3/9 z gry, 2/8 za 3"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "49%",
+              "home": "57%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "39%",
+              "home": "39%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "36",
+              "home": "42"
+            },
+            {
+              "label": "Asysty",
+              "away": "25",
+              "home": "29"
+            },
+            {
+              "label": "Straty",
+              "away": "13",
+              "home": "11"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "52",
+              "home": "72"
+            }
+          ],
+          "events": [
+            "42 punktów: Donovan Mitchell (CLE)"
+          ],
+          "absent": []
+        },
+        {
+          "id": "401910229",
+          "away": {
+            "abbr": "ORL",
+            "name": "Orlando Magic",
+            "score": 135,
+            "record": "18-15",
+            "periods": [
+              32,
+              29,
+              36,
+              38
+            ]
+          },
+          "home": {
+            "abbr": "IND",
+            "name": "Indiana Pacers",
+            "score": 110,
+            "record": "15-19",
+            "periods": [
+              19,
+              27,
+              26,
+              38
+            ]
+          },
+          "headline": "Orlando Magic pokonuje Indiana Pacers",
+          "recap": [
+            "Orlando Magic wygrywa 135:110, różnicą 25 pkt. Najlepszy w zwycięskiej drużynie był Nikola Vucevic: 13 pkt, 9 zb., 4 as., 5/6 z gry, 3/3 za 3."
+          ],
+          "top": [
+            {
+              "name": "Nikola Vucevic",
+              "team": "ORL",
+              "line": "13 pkt, 9 zb., 4 as., 5/6 z gry, 3/3 za 3"
+            },
+            {
+              "name": "Anthony Black",
+              "team": "ORL",
+              "line": "17 pkt, 7 zb., 3 prz., 7/12 z gry, 2/4 za 3"
+            },
+            {
+              "name": "Aaron Nesmith",
+              "team": "IND",
+              "line": "20 pkt, 8/9 z gry"
+            },
+            {
+              "name": "Ivica Zubac",
+              "team": "IND",
+              "line": "13 pkt, 10 zb., 4 as., 5/11 z gry"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Pascal Siakam",
+              "team": "IND",
+              "line": "9 pkt, 4 zb., 2/11 z gry"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "57%",
+              "home": "51%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "48%",
+              "home": "28%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "41",
+              "home": "35"
+            },
+            {
+              "label": "Asysty",
+              "away": "40",
+              "home": "34"
+            },
+            {
+              "label": "Straty",
+              "away": "13",
+              "home": "15"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "50",
+              "home": "60"
+            }
+          ],
+          "events": [],
+          "absent": []
+        },
+        {
+          "id": "401910230",
+          "away": {
+            "abbr": "DEN",
+            "name": "Denver Nuggets",
+            "score": 123,
+            "record": "19-13",
+            "periods": [
+              32,
+              21,
+              38,
+              32
+            ]
+          },
+          "home": {
+            "abbr": "MIN",
+            "name": "Minnesota Timberwolves",
+            "score": 114,
+            "record": "22-13",
+            "periods": [
+              25,
+              28,
+              30,
+              31
+            ]
+          },
+          "headline": "Denver Nuggets pokonuje Minnesota Timberwolves",
+          "recap": [
+            "Denver Nuggets wygrywa 123:114, różnicą 9 pkt. Najlepszy w zwycięskiej drużynie był Cameron Johnson: 27 pkt, 5 zb., 6 as., 2 prz., 8/13 z gry, 4/7 za 3."
+          ],
+          "top": [
+            {
+              "name": "Cameron Johnson",
+              "team": "DEN",
+              "line": "27 pkt, 5 zb., 6 as., 2 prz., 8/13 z gry, 4/7 za 3"
+            },
+            {
+              "name": "Rudy Gobert",
+              "team": "MIN",
+              "line": "20 pkt, 16 zb., 4 as., 4 bl., 9/13 z gry"
+            },
+            {
+              "name": "Jamal Murray",
+              "team": "DEN",
+              "line": "32 pkt, 4 zb., 8 as., 11/24 z gry, 3/8 za 3, 6 strat"
+            },
+            {
+              "name": "Cody Williams",
+              "team": "MIN",
+              "line": "19 pkt, 5 as., 8/12 z gry, 3/7 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "LaMelo Ball",
+              "team": "MIN",
+              "line": "23 pkt, 4 as., 3 prz., 8/24 z gry, 4/11 za 3"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "51%",
+              "home": "46%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "42%",
+              "home": "31%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "39",
+              "home": "52"
+            },
+            {
+              "label": "Asysty",
+              "away": "28",
+              "home": "32"
+            },
+            {
+              "label": "Straty",
+              "away": "12",
+              "home": "17"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "50",
+              "home": "68"
+            }
+          ],
+          "events": [],
+          "absent": [
+            "Terrence Shannon Jr. (MIN)",
+            "Bones Hyland (MIN)"
+          ]
+        },
+        {
+          "id": "401910231",
+          "away": {
+            "abbr": "BKN",
+            "name": "Brooklyn Nets",
+            "score": 129,
+            "record": "13-21",
+            "periods": [
+              25,
+              41,
+              31,
+              32
+            ]
+          },
+          "home": {
+            "abbr": "SAC",
+            "name": "Sacramento Kings",
+            "score": 105,
+            "record": "4-28",
+            "periods": [
+              31,
+              21,
+              24,
+              29
+            ]
+          },
+          "headline": "Brooklyn Nets pokonuje Sacramento Kings",
+          "recap": [
+            "Brooklyn Nets wygrywa 129:105, różnicą 24 pkt. Najlepszy w zwycięskiej drużynie był Julius Randle: 19 pkt, 5 zb., 5 as., 6/13 z gry, 1/6 za 3."
+          ],
+          "top": [
+            {
+              "name": "Zach LaVine",
+              "team": "SAC",
+              "line": "29 pkt, 6 zb., 11/16 z gry, 3/7 za 3"
+            },
+            {
+              "name": "Julius Randle",
+              "team": "BKN",
+              "line": "19 pkt, 5 zb., 5 as., 6/13 z gry, 1/6 za 3"
+            },
+            {
+              "name": "Trey Murphy III",
+              "team": "BKN",
+              "line": "23 pkt, 4 zb., 8/15 z gry, 7/12 za 3"
+            },
+            {
+              "name": "Darius Acuff Jr.",
+              "team": "SAC",
+              "line": "25 pkt, 5 as., 10/23 z gry, 1/7 za 3, 4 strat"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Keegan Murray",
+              "team": "SAC",
+              "line": "6 pkt, 4 zb., 2 bl., 3/8 z gry"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "49%",
+              "home": "46%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "42%",
+              "home": "26%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "34",
+              "home": "47"
+            },
+            {
+              "label": "Asysty",
+              "away": "30",
+              "home": "20"
+            },
+            {
+              "label": "Straty",
+              "away": "8",
+              "home": "16"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "42",
+              "home": "52"
+            }
+          ],
+          "events": [],
+          "absent": []
+        }
+      ],
+      "next": [
+        {
+          "league": "NBA",
+          "kickoff": "2027-01-01T23:00+01:00",
+          "home": "Washington Wizards",
+          "away": "San Antonio Spurs"
+        },
+        {
+          "league": "NBA",
+          "kickoff": "2027-01-02T01:30+01:00",
+          "home": "Detroit Pistons",
+          "away": "Orlando Magic"
+        },
+        {
+          "league": "NBA",
+          "kickoff": "2027-01-02T01:30+01:00",
+          "home": "Toronto Raptors",
+          "away": "LA Clippers"
+        },
+        {
+          "league": "NBA",
+          "kickoff": "2027-01-02T02:00+01:00",
+          "home": "Milwaukee Bucks",
+          "away": "Philadelphia 76ers"
+        },
+        {
+          "league": "NBA",
+          "kickoff": "2027-01-02T02:30+01:00",
+          "home": "Houston Rockets",
+          "away": "Dallas Mavericks"
+        },
+        {
+          "league": "NBA",
+          "kickoff": "2027-01-02T03:30+01:00",
+          "home": "Utah Jazz",
+          "away": "Boston Celtics"
+        }
+      ],
+      "complete": false
+    },
+    "football": {
+      "ucl": {
+        "matches": [],
+        "last": [],
+        "next": [
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-19T18:45+01:00",
+            "home": "Bodo/Glimt",
+            "away": "Atlético Madryt"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-19T18:45+01:00",
+            "home": "Galatasaray",
+            "away": "Feyenoord Rotterdam"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-19T21:00+01:00",
+            "home": "AEK Ateny",
+            "away": "AS Roma"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-19T21:00+01:00",
+            "home": "Aston Villa",
+            "away": "Borussia Dortmund"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-19T21:00+01:00",
+            "home": "FC Porto",
+            "away": "Slavia Praga"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-19T21:00+01:00",
+            "home": "Inter Mediolan",
+            "away": "Liverpool"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-19T21:00+01:00",
+            "home": "Lille",
+            "away": "Slovan Bratislava"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-19T21:00+01:00",
+            "home": "Real Madryt",
+            "away": "LASK Linz"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-19T21:00+01:00",
+            "home": "VfB Stuttgart",
+            "away": "Club Brugge"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-20T18:45+01:00",
+            "home": "Fenerbahce",
+            "away": "Villarreal"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-20T18:45+01:00",
+            "home": "Sabah FK",
+            "away": "Napoli"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-20T21:00+01:00",
+            "home": "Como",
+            "away": "Paris Saint-Germain"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-20T21:00+01:00",
+            "home": "Lens",
+            "away": "Manchester City"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-20T21:00+01:00",
+            "home": "Manchester United",
+            "away": "Bayern Monachium"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-20T21:00+01:00",
+            "home": "RB Leipzig",
+            "away": "Szachtar Donieck"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-20T21:00+01:00",
+            "home": "Real Betis",
+            "away": "Arsenal"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-20T21:00+01:00",
+            "home": "Sporting",
+            "away": "FC Barcelona"
+          },
+          {
+            "league": "Liga Mistrzów",
+            "kickoff": "2027-01-20T21:00+01:00",
+            "home": "Viking FK",
+            "away": "PSV Eindhoven"
+          }
+        ],
+        "table": [
+          {
+            "pos": 1,
+            "team": "Real Madryt",
+            "played": 6,
+            "pts": 18
+          },
+          {
+            "pos": 2,
+            "team": "FC Barcelona",
+            "played": 6,
+            "pts": 15
+          },
+          {
+            "pos": 3,
+            "team": "Paris Saint-Germain",
+            "played": 6,
+            "pts": 14
+          },
+          {
+            "pos": 4,
+            "team": "Como",
+            "played": 6,
+            "pts": 13
+          },
+          {
+            "pos": 5,
+            "team": "Real Betis",
+            "played": 6,
+            "pts": 13
+          },
+          {
+            "pos": 6,
+            "team": "Borussia Dortmund",
+            "played": 6,
+            "pts": 13
+          },
+          {
+            "pos": 7,
+            "team": "Liverpool",
+            "played": 6,
+            "pts": 12
+          },
+          {
+            "pos": 8,
+            "team": "Sporting",
+            "played": 6,
+            "pts": 11
+          }
+        ]
+      },
+      "clubs": {
+        "real": {
+          "name": "Real Madryt",
+          "last": {
+            "league": "La Liga",
+            "kickoff": "2026-12-20T21:00+01:00",
+            "home": "Deportivo",
+            "away": "Real Madryt",
+            "id": "401882763",
+            "homeScore": 0,
+            "awayScore": 3,
+            "goals": [
+              {
+                "side": "away",
+                "who": "Kylian Mbappé",
+                "min": "20'",
+                "note": "rzut karny"
+              },
+              {
+                "side": "away",
+                "who": "Kylian Mbappé",
+                "min": "65'",
+                "note": ""
+              },
+              {
+                "side": "away",
+                "who": "Jude Bellingham",
+                "min": "78'",
+                "note": ""
+              }
+            ],
+            "red": [],
+            "recap": [
+              "W meczu La Liga Real Madryt pokonał na wyjeździe Deportivo 3:0. Wynik spotkania otworzył Kylian Mbappé w 20. minucie z rzutu karnego.",
+              "Real Madryt utrzymał posiadanie piłki na poziomie 55,6%, przy 44,4% po stronie Deportivo. Obie drużyny oddały po 14 strzałów, z czego gospodarze oddali 7 strzałów celnych, a goście 6. W meczu nie pokazano czerwonych kartek."
+            ],
+            "stats": [
+              {
+                "label": "Posiadanie piłki",
+                "home": "44.4%",
+                "away": "55.6%"
+              },
+              {
+                "label": "Strzały",
+                "home": "14",
+                "away": "14"
+              },
+              {
+                "label": "Strzały celne",
+                "home": "7",
+                "away": "6"
+              }
+            ]
+          },
+          "next": [
+            {
+              "league": "La Liga",
+              "kickoff": "2027-01-03T16:15+01:00",
+              "home": "Real Madryt",
+              "away": "Getafe"
+            },
+            {
+              "league": "Puchar Króla",
+              "kickoff": "2027-01-06T21:00+01:00",
+              "home": "CE Europa",
+              "away": "Real Madryt"
+            },
+            {
+              "league": "La Liga",
+              "kickoff": "2027-01-09T21:00+01:00",
+              "home": "Real Madryt",
+              "away": "Levante"
+            }
+          ],
+          "news": []
+        },
+        "barca": {
+          "name": "FC Barcelona",
+          "last": {
+            "league": "La Liga",
+            "kickoff": "2026-12-19T21:00+01:00",
+            "home": "FC Barcelona",
+            "away": "Real Sociedad",
+            "id": "401882762",
+            "homeScore": 3,
+            "awayScore": 0,
+            "goals": [
+              {
+                "side": "home",
+                "who": "Raphinha",
+                "min": "1'",
+                "note": ""
+              },
+              {
+                "side": "home",
+                "who": "Raphinha",
+                "min": "5'",
+                "note": ""
+              },
+              {
+                "side": "home",
+                "who": "João Cancelo",
+                "min": "51'",
+                "note": ""
+              }
+            ],
+            "red": [
+              {
+                "side": "home",
+                "who": "Gerard Martín",
+                "min": "38'"
+              }
+            ],
+            "recap": [
+              "FC Barcelona pokonała u siebie Real Sociedad 3:0 w spotkaniu La Liga. Gospodarze znakomicie rozpoczęli mecz za sprawą Raphinhi, który zdobył bramki w 1. i 5. minucie. W 38. minucie czerwoną kartkę otrzymał zawodnik Barcelony Gerard Martín, jednak w 51. minucie João Cancelo ustalił wynik meczu na 3:0.",
+              "FC Barcelona dominowała w posiadaniu piłki (61,3% wobec 38,7% Realu Sociedad) i oddała łącznie 20 strzałów (7 celnych). Zespół z San Sebastián odpowiedział 11 strzałami, z których 4 były celne."
+            ],
+            "stats": [
+              {
+                "label": "Posiadanie piłki",
+                "home": "61.3%",
+                "away": "38.7%"
+              },
+              {
+                "label": "Strzały",
+                "home": "20",
+                "away": "11"
+              },
+              {
+                "label": "Strzały celne",
+                "home": "7",
+                "away": "4"
+              }
+            ]
+          },
+          "next": [
+            {
+              "league": "La Liga",
+              "kickoff": "2027-01-02T21:00+01:00",
+              "home": "Espanyol",
+              "away": "FC Barcelona"
+            },
+            {
+              "league": "Puchar Króla",
+              "kickoff": "2027-01-07T21:00+01:00",
+              "home": "Sporting Gijón",
+              "away": "FC Barcelona"
+            },
+            {
+              "league": "La Liga",
+              "kickoff": "2027-01-10T21:00+01:00",
+              "home": "Osasuna",
+              "away": "FC Barcelona"
+            }
+          ],
+          "news": []
+        }
+      },
+      "laliga": [
+        {
+          "pos": 1,
+          "team": "FC Barcelona",
+          "played": 18,
+          "pts": 51
+        },
+        {
+          "pos": 2,
+          "team": "Real Madryt",
+          "played": 18,
+          "pts": 43
+        },
+        {
+          "pos": 3,
+          "team": "Atlético Madryt",
+          "played": 18,
+          "pts": 38
+        },
+        {
+          "pos": 4,
+          "team": "Real Betis",
+          "played": 17,
+          "pts": 31
+        },
+        {
+          "pos": 5,
+          "team": "Sevilla",
+          "played": 17,
+          "pts": 29
+        },
+        {
+          "pos": 6,
+          "team": "Athletic Club",
+          "played": 17,
+          "pts": 27
+        }
+      ],
+      "complete": true
+    }
+  }
+}
