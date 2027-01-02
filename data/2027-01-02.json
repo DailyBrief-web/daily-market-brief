@@ -168,6 +168,300 @@
           "absent": [
             "Kyshawn George (WSH)"
           ]
+        },
+        {
+          "id": "401910236",
+          "away": {
+            "abbr": "ORL",
+            "name": "Orlando Magic",
+            "score": 104,
+            "record": "18-16",
+            "periods": [
+              23,
+              31,
+              32,
+              18
+            ]
+          },
+          "home": {
+            "abbr": "DET",
+            "name": "Detroit Pistons",
+            "score": 119,
+            "record": "21-13",
+            "periods": [
+              34,
+              31,
+              32,
+              22
+            ]
+          },
+          "headline": "Detroit Pistons pokonuje Orlando Magic",
+          "recap": [
+            "Detroit Pistons wygrywa 119:104, różnicą 15 pkt. Najlepszy w zwycięskiej drużynie był Daniss Jenkins: 25 pkt, 10/16 z gry, 5/9 za 3."
+          ],
+          "top": [
+            {
+              "name": "Wendell Carter Jr.",
+              "team": "ORL",
+              "line": "20 pkt, 6 zb., 2 bl., 7/12 z gry, 4/6 za 3"
+            },
+            {
+              "name": "Daniss Jenkins",
+              "team": "DET",
+              "line": "25 pkt, 10/16 z gry, 5/9 za 3"
+            },
+            {
+              "name": "Ausar Thompson",
+              "team": "DET",
+              "line": "14 pkt, 10 zb., 6 as., 6/8 z gry"
+            },
+            {
+              "name": "Kevin Porter Jr.",
+              "team": "ORL",
+              "line": "20 pkt, 5 as., 3 prz., 7/13 z gry, 4/5 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Duncan Robinson",
+              "team": "DET",
+              "line": "10 pkt, 4 zb., 4/13 z gry, 2/7 za 3"
+            },
+            {
+              "name": "Jalen Suggs",
+              "team": "ORL",
+              "line": "12 pkt, 4 zb., 6 as., 3/9 z gry, 2/4 za 3"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "46%",
+              "home": "52%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "38%",
+              "home": "43%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "36",
+              "home": "44"
+            },
+            {
+              "label": "Asysty",
+              "away": "28",
+              "home": "34"
+            },
+            {
+              "label": "Straty",
+              "away": "12",
+              "home": "7"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "36",
+              "home": "54"
+            }
+          ],
+          "events": [],
+          "absent": []
+        },
+        {
+          "id": "401910237",
+          "away": {
+            "abbr": "LAC",
+            "name": "LA Clippers",
+            "score": 95,
+            "record": "6-28",
+            "periods": [
+              29,
+              18,
+              25,
+              23
+            ]
+          },
+          "home": {
+            "abbr": "TOR",
+            "name": "Toronto Raptors",
+            "score": 130,
+            "record": "15-19",
+            "periods": [
+              33,
+              27,
+              28,
+              42
+            ]
+          },
+          "headline": "Toronto Raptors pokonuje LA Clippers",
+          "recap": [
+            "Toronto Raptors wygrywa 130:95, różnicą 35 pkt. Najlepszy w zwycięskiej drużynie był Collin Murray-Boyles: 28 pkt, 5 zb., 9 prz., 11/15 z gry."
+          ],
+          "top": [
+            {
+              "name": "Collin Murray-Boyles",
+              "team": "TOR",
+              "line": "28 pkt, 5 zb., 9 prz., 11/15 z gry"
+            },
+            {
+              "name": "RJ Barrett",
+              "team": "TOR",
+              "line": "25 pkt, 5 zb., 5 as., 9/16 z gry, 1/4 za 3"
+            },
+            {
+              "name": "Keaton Wagler",
+              "team": "LAC",
+              "line": "27 pkt, 4 zb., 8/18 z gry, 6/11 za 3, 4 strat"
+            },
+            {
+              "name": "Aaron Gordon",
+              "team": "LAC",
+              "line": "9 pkt, 9 zb., 2/4 z gry"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Allen Graves",
+              "team": "TOR",
+              "line": "8 pkt, 14 zb., 4 as., 3/15 z gry, 1/8 za 3"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "41%",
+              "home": "48%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "32%",
+              "home": "39%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "42",
+              "home": "48"
+            },
+            {
+              "label": "Asysty",
+              "away": "22",
+              "home": "34"
+            },
+            {
+              "label": "Straty",
+              "away": "20",
+              "home": "9"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "44",
+              "home": "52"
+            }
+          ],
+          "events": [],
+          "absent": []
+        },
+        {
+          "id": "401910238",
+          "away": {
+            "abbr": "PHI",
+            "name": "Philadelphia 76ers",
+            "score": 113,
+            "record": "23-12",
+            "periods": [
+              29,
+              24,
+              30,
+              30
+            ]
+          },
+          "home": {
+            "abbr": "MIL",
+            "name": "Milwaukee Bucks",
+            "score": 101,
+            "record": "5-31",
+            "periods": [
+              19,
+              32,
+              29,
+              21
+            ]
+          },
+          "headline": "Philadelphia 76ers pokonuje Milwaukee Bucks",
+          "recap": [
+            "Philadelphia 76ers wygrywa 113:101, różnicą 12 pkt. Najlepszy w zwycięskiej drużynie był Tyrese Maxey: 28 pkt, 4 zb., 5 as., 2 prz., 8/14 z gry, 3/9 za 3."
+          ],
+          "top": [
+            {
+              "name": "Tyrese Maxey",
+              "team": "PHI",
+              "line": "28 pkt, 4 zb., 5 as., 2 prz., 8/14 z gry, 3/9 za 3"
+            },
+            {
+              "name": "Tyler Herro",
+              "team": "MIL",
+              "line": "35 pkt, 4 zb., 13/19 z gry, 6/9 za 3"
+            },
+            {
+              "name": "Joel Embiid",
+              "team": "PHI",
+              "line": "26 pkt, 8 zb., 9/14 z gry"
+            },
+            {
+              "name": "Kel'el Ware",
+              "team": "MIL",
+              "line": "17 pkt, 11 zb., 7/14 z gry, 1/4 za 3"
+            }
+          ],
+          "weak": [
+            {
+              "name": "Brayden Burries",
+              "team": "MIL",
+              "line": "8 pkt, 9 zb., 2 prz., 2/10 z gry, 0/5 za 3"
+            },
+            {
+              "name": "AJ Green",
+              "team": "MIL",
+              "line": "12 pkt, 4 as., 4/12 z gry, 3/11 za 3"
+            }
+          ],
+          "stats": [
+            {
+              "label": "Skuteczność z gry",
+              "away": "53%",
+              "home": "42%"
+            },
+            {
+              "label": "Skuteczność za 3",
+              "away": "29%",
+              "home": "27%"
+            },
+            {
+              "label": "Zbiórki",
+              "away": "36",
+              "home": "43"
+            },
+            {
+              "label": "Asysty",
+              "away": "25",
+              "home": "17"
+            },
+            {
+              "label": "Straty",
+              "away": "10",
+              "home": "12"
+            },
+            {
+              "label": "Punkty z pomalowanego",
+              "away": "50",
+              "home": "38"
+            }
+          ],
+          "events": [
+            "Triple-double: LeBron James (17/11/11)"
+          ],
+          "absent": []
         }
       ],
       "next": [
